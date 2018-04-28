@@ -37,4 +37,4 @@ testes com diversas distros GNU/Linux bem como BSDs, preferencialmente sem _syst
 ## NOX (noX / framebuffer)
 o **_antix_** na versão core não tem Xorg bem como qq outra desde que via _netinstall_.
 
-- [siduction NOX](https://forum.siduction.org/index.php?PHPSESSID=avjtsvlod7jp0fhctejlbmlri6&page=8)
+- [siduction noX](https://forum.siduction.org/index.php?PHPSESSID=avjtsvlod7jp0fhctejlbmlri6&page=8)
