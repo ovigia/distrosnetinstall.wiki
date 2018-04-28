@@ -1,6 +1,6 @@
 # virtualização
 três métodos a testar
-* [lxc+lxd](#lxc-lxd)
+* [lxc e lxd](#lxc-e-lxd)
 * [kvm](#kvm)
 * [vbox](#vbox)
 
