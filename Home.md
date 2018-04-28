@@ -17,7 +17,9 @@ testes com diversas distros GNU/Linux bem como BSDs, preferencialmente sem _syst
   - [manjaro](https://manjaro.org/)
 
 ## BSDs
-- [Freebsd](./bsd)
+- [bsd based](./bsd)
+  - [freebsd](https://www.freebsd.org/)
+  - [openbsd](https://www.openbsd.org/)
 
 ## ambientes gráficos
 - [i3wm](https://i3wm.org/)
