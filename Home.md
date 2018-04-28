@@ -5,26 +5,26 @@ testes com diversas distros GNU/Linux bem como BSDs, preferencialmente sem _syst
 
 ## distros GNU/Linux
 - [Debian](./debian_based)
-  - [MXLinux]()
-  - [Antix]()
+  - [MXLinux](https://mxlinux.org/)
+  - [Antix](https://antixlinux.com/); [antiX 17 - What's New](https://youtu.be/jpdl1ES1zOg)
   - [*buntu netinstall]()
 
-- [void]()
+- [void](https://www.voidlinux.eu/)
 
-- [arch]()
-  - [antergos]()
-  - [manjaro]()
+- [archlabs](https://archlabslinux.com/)
+- [antergos](https://antergos.com/)
+- [manjaro](https://manjaro.org/)
 
 ## BSDs
-- [Freebsd]()
+- [Freebsd](https://www.freebsd.org/)
 
 ## ambientes gráficos
-- [i3wm]()
-- [openbox]()
-- [xfce4]()
+- [i3wm](https://i3wm.org/)
+- [openbox](http://openbox.org/wiki/Main_Page)
+- [xfce4](https://xfce.org/)
 
 ## tools/apps
-- [tint2]()
+- [tint2](https://gitlab.com/o9000/tint2) ; []()
 - [i3blocks]()
 
 
