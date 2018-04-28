@@ -11,12 +11,13 @@ testes com diversas distros GNU/Linux bem como BSDs, preferencialmente sem _syst
 
 - [void](./void)
 
-- [archlabs](https://archlabslinux.com/)
-- [antergos](https://antergos.com/)
-- [manjaro](https://manjaro.org/)
+- [arch based](./arch_based)
+  - [archlabs](https://archlabslinux.com/)
+  - [antergos](https://antergos.com/)
+  - [manjaro](https://manjaro.org/)
 
 ## BSDs
-- [Freebsd](https://www.freebsd.org/)
+- [Freebsd](./bsd)
 
 ## ambientes gráficos
 - [i3wm](https://i3wm.org/)
