@@ -4,7 +4,7 @@ wiki de suporte às experiências na configuração de distro pessoal.
 testes com diversas distros GNU/Linux bem como BSDs, preferencialmente sem _systemd_, na lista encontram-se distros que o usam mas serão apenas para comparação.
 
 ## distros GNU/Linux
-- [Debian](./debian_based)
+- [Debian based](./debian_based)
   - [MXLinux](https://mxlinux.org/)
   - [Antix](https://antixlinux.com/); [antiX 17 - What's New](https://youtu.be/jpdl1ES1zOg)
   - [*buntu netinstall](https://www.ubuntu.com/download/alternative-downloads)
