@@ -9,7 +9,7 @@ testes com diversas distros GNU/Linux bem como BSDs, preferencialmente sem _syst
   - [Antix](https://antixlinux.com/); [antiX 17 - What's New](https://youtu.be/jpdl1ES1zOg)
   - [*buntu netinstall](https://www.ubuntu.com/download/alternative-downloads)
 
-- [void](https://www.voidlinux.eu/)
+- [void](./void)
 
 - [archlabs](https://archlabslinux.com/)
 - [antergos](https://antergos.com/)
