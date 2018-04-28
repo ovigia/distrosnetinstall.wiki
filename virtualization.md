@@ -4,7 +4,7 @@ três métodos a testar
 * [kvm](#kvm)
 * [vbox](#vbox)
 
-### lxc+lxd
+### lxc e lxd
 - [lxc wikipedia](https://en.wikipedia.org/wiki/LXC)
 - [lxd wikipedia]()
 - [lxc](https://linuxcontainers.org/lxc/introduction/)
