@@ -15,3 +15,18 @@ testes com diversas distros GNU/Linux bem como BSDs.
 
 ## BSDs
 - [Freebsd]()
+
+## ambientes gráficos
+- [i3wm]()
+- [openbox]()
+- [xfce4]()
+
+## tools/apps
+- [tint2]()
+- [i3blocks]()
+
+
+
+
+
+## NOX (noX / framebuffer)
