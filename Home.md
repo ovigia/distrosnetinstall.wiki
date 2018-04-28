@@ -25,10 +25,13 @@ testes com diversas distros GNU/Linux bem como BSDs, preferencialmente sem _syst
 
 ## tools/apps
 - [tint2](https://gitlab.com/o9000/tint2) ; []()
-- [i3blocks]()
+- [i3blocks](https://github.com/vivien/i3blocks)
 
 
 
 
 
 ## NOX (noX / framebuffer)
+o **_antix_** na versão core não tem Xorg bem como qq outra desde que via _netinstall_.
+
+- [siduction](https://forum.siduction.org/index.php?PHPSESSID=avjtsvlod7jp0fhctejlbmlri6&page=8)
