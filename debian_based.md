@@ -1,4 +1,5 @@
 # debian based
+distros Debian based com Xorg (GUI)
 
 ## índice
 - [distros](#distros)
@@ -7,7 +8,10 @@
 
 
 ### distros
-
+- [Debian Sid/unstable netinstall](http://ftp.debian.org/debian/dists/sid/main/installer-amd64/current/images/netboot/)
+- [MXLinux](https://mxlinux.org/)
+- [Antix](https://antixlinux.com/); [antiX 17 - What's New](https://youtu.be/jpdl1ES1zOg)
+- [*buntu netinstall](https://www.ubuntu.com/download/alternative-downloads)
 
 
 
