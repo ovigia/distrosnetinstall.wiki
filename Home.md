@@ -9,6 +9,8 @@ testes com diversas distros GNU/Linux bem como BSDs, preferencialmente sem _syst
   - [Antix]()
   - [*buntu netinstall]()
 
+- [void]()
+
 - [arch]()
   - [antergos]()
   - [manjaro]()
