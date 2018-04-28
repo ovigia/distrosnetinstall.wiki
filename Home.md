@@ -1,7 +1,7 @@
 # distrosNetInstall
 wiki de suporte às experiências na configuração de distro pessoal.
 
-testes com diversas distros GNU/Linux bem como BSDs.
+testes com diversas distros GNU/Linux bem como BSDs, preferencialmente sem _systemd_, na lista encontram-se distros que o usam mas serão apenas para comparação.
 
 ## distros GNU/Linux
 - [Debian](./debian_based)
