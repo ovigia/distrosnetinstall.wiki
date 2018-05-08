@@ -7,7 +7,7 @@
 * [rofi](#rofi)
 * [bash](#bash)
 * [zsh](#zsh)
-* [gnu screen](#gnu_screen)
+* [gnu screen](#gnu-screen)
 * [tmux](#tmux)
 * [vim](#vim)
 
@@ -69,7 +69,7 @@
 
 
 #### gnu screen
-- ####### links
+- **links**
     * [Screen - GNU Project - Free Software Foundation](https://www.gnu.org/software/screen/)
     * [GNU Screen - ArchWiki](https://wiki.archlinux.org/index.php/GNU_Screen)
     * [GNU screen [quick_reference]](http://aperiodic.net/screen/quick_reference)
