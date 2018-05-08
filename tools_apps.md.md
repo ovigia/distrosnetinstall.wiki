@@ -69,7 +69,10 @@
 
 
 ### gnu screen
-
+- ##### links
+    * [Screen - GNU Project - Free Software Foundation](https://www.gnu.org/software/screen/)
+    * [GNU Screen - ArchWiki](https://wiki.archlinux.org/index.php/GNU_Screen)
+    * [GNU screen [quick_reference]](http://aperiodic.net/screen/quick_reference)
 
 
 
