@@ -76,6 +76,7 @@
     * [GNU screen [quick_reference]](http://aperiodic.net/screen/quick_reference)
     * [GNU screen [faq]](http://aperiodic.net/screen/faq)
     * [linux screen keyboard shortcuts](https://www.pixelbeat.org/lkdb/screen.html)
+    * 
 
 
 
@@ -90,8 +91,12 @@
     * [A tmux Crash Course](https://robots.thoughtbot.com/a-tmux-crash-course)
     * [A Quick and Easy Guide to tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/)
     * [Tmux for GNU Screen Refugees and Vim Users | hobo.house](https://hobo.house/2016/07/16/tmux-for-gnu-screen-refugees-and-vim-users/)
-    * 
-    * 
+    * [Conhecendo o Tmux — Parte 1 – Renato Suero – Medium](https://medium.com/@renatosuero/conhecendo-o-tmux-parte-1-a8edd8669bd8)
+    * [Conhecendo o Tmux — Parte 2 – Renato Suero – Medium](https://medium.com/@renatosuero/conhecendo-o-tmux-parte-2-14986421294a)
+    * [A Gentle Introduction to tmux – Hacker Noon](https://hackernoon.com/a-gentle-introduction-to-tmux-8d784c404340)
+    * [Tmux in practice: local and nested remote tmux sessions](https://medium.freecodecamp.org/tmux-in-practice-local-and-nested-remote-tmux-sessions-4f7ba5db8795)
+    * [tmux cheatsheet](https://devhints.io/tmux)
+    * [Tmux Cheat Sheet & Quick Reference](https://tmuxcheatsheet.com/)
 
 
 
