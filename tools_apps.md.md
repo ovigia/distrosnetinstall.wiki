@@ -185,7 +185,8 @@
 set-window-option -g mode-keys vi
 ```
 
->If you want to always create two windows when a session is created, you can put this into your configuration
+>If you want to always create two windows when a session is created, you can put this into your configuration  
+[srsudar/tmux-completion: Better tmux tab completion](https://github.com/srsudar/tmux-completion)
 ```
 new-window -n some_name
 new-window -n another_name
@@ -197,6 +198,17 @@ sudo cp Downloads/tmux /etc/bash_completion.d/
 vi .bash_profile
 
 source ~/etc/bash_completion.d/tmux
+```
+
+
+
+
+
+
+
+
+
+
 
 #### ssh
   - **links**
