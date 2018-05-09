@@ -68,7 +68,7 @@
 
 
 #### tint2
-
+[![green](https://orig00.deviantart.net/1d5a/f/2011/333/5/e/december_screen_is_early_by_theb4rd-d4ho43w.png)](https://www.deviantart.com/art/December-screen-is-early-271543244)
 
 - **links**
     * [chazmcgarvey/tint2: a lightweight panel/taskbar, with patches](https://github.com/chazmcgarvey/tint2)
