@@ -144,9 +144,12 @@
     * [GNU Screen - ArchWiki](https://wiki.archlinux.org/index.php/GNU_Screen)
     * [GNU screen [quick_reference]](http://aperiodic.net/screen/quick_reference)
     * [GNU screen [faq]](http://aperiodic.net/screen/faq)
+    * [dayid's tmux & screen cheat-sheet](http://www.dayid.org/comp/tm.html)
     * [linux screen keyboard shortcuts](https://www.pixelbeat.org/lkdb/screen.html)
     * [Get to grips with GNU Screen](https://www.perl.com/article/153/2015/2/16/Get-to-grips-with-GNU-Screen/)
     * [GNU screen [appearance]](http://aperiodic.net/screen/appearance)
+    * [linux - What are useful .screenrc settings? - Server Fault](https://serverfault.com/questions/3740/what-are-useful-screenrc-settings)
+    * [LinuxCommand.org: Terminal Multiplexers](http://linuxcommand.org/lc3_adv_termmux.php)
 
 
 
@@ -173,6 +176,8 @@
     * [Tmux - A Great Terminal Multiplexer](https://lgfang.github.io/mynotes/utils/tmux-intro.html)
     * [tmux cheatsheet](https://devhints.io/tmux)
     * [Tmux Cheat Sheet & Quick Reference](https://tmuxcheatsheet.com/)
+    * [dayid's tmux & screen cheat-sheet](http://www.dayid.org/comp/tm.html)
+    * [tmux - terminal multiplexer - jasonwryan.com](http://jasonwryan.com/blog/2010/01/07/tmux-terminal-multiplexer/)
 
 
 
