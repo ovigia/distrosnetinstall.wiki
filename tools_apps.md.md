@@ -29,7 +29,13 @@
 
 - **links**
     * [wiki - unixporn](https://www.reddit.com/r/unixporn/wiki/index)
+    * [because fuck window managers](https://www.reddit.com/r/unixgonewild/)
     * [DotShare.it](http://dotshare.it/)
+    * [GNU/Linux ricing - InstallGentoo Wiki](https://wiki.installgentoo.com/index.php/GNU/Linux_ricing)
+    * [#rice - list o' resources](https://rizonrice.github.io/resources)
+    * [z3bra.org - monochromatic blog](http://blog.z3bra.org/2013/10/home-sweet-home.html)
+    * [All commands | commandlinefu.com](https://www.commandlinefu.com/commands/browse)
+    * [Your Guide to a Practical Linux Desktop With i3WM](https://www.devpy.me/your-guide-to-a-practical-linux-desktop-with-i3wm/)
     * 
 
 
