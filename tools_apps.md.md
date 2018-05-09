@@ -36,7 +36,8 @@
     * [z3bra.org - monochromatic blog](http://blog.z3bra.org/2013/10/home-sweet-home.html)
     * [All commands | commandlinefu.com](https://www.commandlinefu.com/commands/browse)
     * [Your Guide to a Practical Linux Desktop With i3WM](https://www.devpy.me/your-guide-to-a-practical-linux-desktop-with-i3wm/)
-    * 
+    * [Beginners Guide - How To Set Up A FreeBSD Desktop From Scratch | The FreeBSD Forums](https://forums.freebsd.org/threads/beginners-guide-how-to-set-up-a-freebsd-desktop-from-scratch.61659/#post-355235)
+    * [A FreeBSD 11 Desktop How-to » Cooltrainer.org](https://cooltrainer.org/a-freebsd-desktop-howto/)
 
 
 
