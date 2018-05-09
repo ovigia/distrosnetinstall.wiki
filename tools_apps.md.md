@@ -190,7 +190,13 @@ set-window-option -g mode-keys vi
 new-window -n some_name
 new-window -n another_name
 ```
+> tmux com bash_completion
+```
+sudo cp Downloads/tmux /etc/bash_completion.d/
 
+vi .bash_profile
+
+source ~/etc/bash_completion.d/tmux
 
 #### ssh
   - **links**
