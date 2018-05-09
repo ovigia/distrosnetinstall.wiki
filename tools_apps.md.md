@@ -38,6 +38,7 @@
     * [Your Guide to a Practical Linux Desktop With i3WM](https://www.devpy.me/your-guide-to-a-practical-linux-desktop-with-i3wm/)
     * [Beginners Guide - How To Set Up A FreeBSD Desktop From Scratch | The FreeBSD Forums](https://forums.freebsd.org/threads/beginners-guide-how-to-set-up-a-freebsd-desktop-from-scratch.61659/#post-355235)
     * [A FreeBSD 11 Desktop How-to » Cooltrainer.org](https://cooltrainer.org/a-freebsd-desktop-howto/)
+    * [Dracula — A dark theme for Atom, Alfred, Brackets, Emacs, iTerm, Mintty, Notepad++, Slack, Sequel Pro, Sublime Text, Telegram, Textmate, Terminal.app, Ulysses, Vim, Visual Studio Code, Wox, Xcode, and Zsh](https://draculatheme.com/)
 
 
 
@@ -180,7 +181,7 @@
 
 
 #### vim
-[![]()]()
+[![vim](https://cdn-images-1.medium.com/max/2000/1*CEdyNOAVJQknQkLvPHBgIQ.png)](https://medium.com/campuscode/como-e-por-que-eu-uso-vim-7cd03df0211b)
 
 >vimtutor
 ```
@@ -190,6 +191,8 @@
 
 - **links**
     * [welcome home : vim online](https://www.vim.org/)
+    * [Vim Awesome](https://vimawesome.com/)
+    * [Newest - Vim Colors](http://vimcolors.com/)
     * [Graphical vi-vim Cheat Sheet and Tutorial](http://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html)
     * [Tutorial | Vim Tips Wiki | FANDOM powered by Wikia](http://vim.wikia.com/wiki/Tutorial)
     * [Vimcasts - Free screencasts about the text editor Vim](http://vimcasts.org/)
@@ -197,9 +200,14 @@
     * [How To Learn Vim: A Four Week Plan – Actualize – Medium](https://medium.com/actualize-network/how-to-learn-vim-a-four-week-plan-cd8b376a9b85)
     * [Vim Introduction and Tutorial - IMHO](https://blog.interlinked.org/tutorials/vim_tutorial.html)
     * [Vim Cookbook](http://www.oualline.com/vim-cook.html)
-    * 
+    * [Ultimate Vim Config - spf13.com](http://spf13.com/post/ultimate-vim-config/)
     * [Why I love Vim: It’s the lesser-known features that make it so amazing](https://medium.freecodecamp.org/learn-linux-vim-basic-features-19134461ab85)
-    * 
+    * [What is your favorite colorscheme? : vim](https://www.reddit.com/r/vim/comments/6rf9z6/what_is_your_favorite_colorscheme/)
+    * [15 Best VIM color-schemes as of 2018 - Slant](https://www.slant.co/topics/480/~best-vim-color-schemes)
+    * [rafi/awesome-vim-colorschemes: Collection of awesome color schemes for Neo/vim, merged for quick use.](https://github.com/rafi/awesome-vim-colorschemes)
+    * [How to control/configure vim colors | alvinalexander.com](https://alvinalexander.com/linux/vi-vim-editor-color-scheme-syntax)
+    * [editor - What are the benefits of learning Vim? - Stack Overflow](https://stackoverflow.com/questions/597077/what-are-the-benefits-of-learning-vim)
+
 
 
 
