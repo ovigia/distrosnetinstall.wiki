@@ -167,6 +167,7 @@
     * [Conhecendo o Tmux — Parte 2 – Renato Suero – Medium](https://medium.com/@renatosuero/conhecendo-o-tmux-parte-2-14986421294a)
     * [A Gentle Introduction to tmux – Hacker Noon](https://hackernoon.com/a-gentle-introduction-to-tmux-8d784c404340)
     * [Tmux in practice: local and nested remote tmux sessions](https://medium.freecodecamp.org/tmux-in-practice-local-and-nested-remote-tmux-sessions-4f7ba5db8795)
+    * [Why You Should Try tmux Instead of screen](https://dominik.honnef.co/posts/2010/10/why_you_should_try_tmux_instead_of_screen/)
     * [A beautiful Terminal](https://ntag.fr/a-beautiful-terminal/)
     * [Tmux - A Great Terminal Multiplexer](https://lgfang.github.io/mynotes/utils/tmux-intro.html)
     * [tmux cheatsheet](https://devhints.io/tmux)
