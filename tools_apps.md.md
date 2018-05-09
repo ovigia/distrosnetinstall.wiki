@@ -3,6 +3,7 @@
 [![bunsenlabs sid](https://orig00.deviantart.net/7a85/f/2015/305/7/7/in_the_fog_by_irenegr-d9f88uv.png)](https://irenegr.deviantart.com/art/In-the-fog-569774551)
 
 ## índice
+* [rice](#rice)
 * [i3blocks](#i3blocks)
 * [tint2](#tint2)
 * [dmenu](#dmenu)
@@ -13,6 +14,21 @@
 * [tmux](#tmux)
 * [ssh](#ssh)
 * [vim](#vim)
+
+
+
+
+
+
+#### rice
+[![dark desk](https://thedexter1111.deviantart.com/art/darks-desk-209282103)](https://orig00.deviantart.net/473c/f/2011/139/0/e/darks_desk_by_thedexter1111-d3gln3r.png)
+[![]()]()
+[![]()]()
+
+- **links**
+    * [wiki - unixporn](https://www.reddit.com/r/unixporn/wiki/index)
+    * [DotShare.it](http://dotshare.it/)
+    * 
 
 
 
@@ -36,7 +52,7 @@
     * [Home · vivien/i3blocks Wiki](https://github.com/vivien/i3blocks/wiki)
     * [User Configs · vivien/i3blocks Wiki](https://github.com/vivien/i3blocks/wiki/User-Configs)
     * [#i3blocks | Explore i3blocks on DeviantArt](https://www.deviantart.com/tag/i3blocks)
-    * 
+    * [i3 - ArchWiki](https://wiki.archlinux.org/index.php/i3)
 
 
 
@@ -44,6 +60,11 @@
 
 #### tint2
 
+
+- **links**
+    * [chazmcgarvey/tint2: a lightweight panel/taskbar, with patches](https://github.com/chazmcgarvey/tint2)
+    * [Tint2 - ArchWiki](https://wiki.archlinux.org/index.php/tint2)
+    * 
 
 
 
