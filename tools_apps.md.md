@@ -195,6 +195,7 @@
     * [Newest - Vim Colors](http://vimcolors.com/)
     * [Graphical vi-vim Cheat Sheet and Tutorial](http://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html)
     * [Tutorial | Vim Tips Wiki | FANDOM powered by Wikia](http://vim.wikia.com/wiki/Tutorial)
+    * [Best Vim Tips | Vim Tips Wiki | FANDOM powered by Wikia](http://vim.wikia.com/wiki/Best_Vim_Tips)
     * [Vimcasts - Free screencasts about the text editor Vim](http://vimcasts.org/)
     * [Interactive Vim tutorial](http://www.openvim.com/tutorial.html)
     * [How To Learn Vim: A Four Week Plan – Actualize – Medium](https://medium.com/actualize-network/how-to-learn-vim-a-four-week-plan-cd8b376a9b85)
@@ -207,6 +208,8 @@
     * [rafi/awesome-vim-colorschemes: Collection of awesome color schemes for Neo/vim, merged for quick use.](https://github.com/rafi/awesome-vim-colorschemes)
     * [How to control/configure vim colors | alvinalexander.com](https://alvinalexander.com/linux/vi-vim-editor-color-scheme-syntax)
     * [editor - What are the benefits of learning Vim? - Stack Overflow](https://stackoverflow.com/questions/597077/what-are-the-benefits-of-learning-vim)
+    * [Why, oh WHY, do those #?@! nutheads use vi?](http://www.viemu.com/a-why-vi-vim.html)
+    * 
 
 
 
