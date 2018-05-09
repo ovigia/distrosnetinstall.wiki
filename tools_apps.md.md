@@ -103,7 +103,7 @@
 
 
 #### bash
-[![]()]()
+![bash](https://i.imgur.com/rUATjIG.png)
 
 - **links**
     * [Bash - GNU Project - Free Software Foundation](https://www.gnu.org/software/bash/)
