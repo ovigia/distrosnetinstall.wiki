@@ -151,8 +151,11 @@
 
 
 #### tmux
+[![tmuxinator](https://f.cloud.github.com/assets/141213/916084/065fef7c-fe82-11e2-9c23-a9622c7d83c3.png)](https://github.com/tmuxinator/tmuxinator)
+
 - **links**
     * [Home · tmux/tmux Wiki](https://github.com/tmux/tmux/wiki)
+    * [tmuxinator/tmuxinator: Manage complex tmux sessions easily](https://github.com/tmuxinator/tmuxinator)
     * [Read The Tao of tmux | Leanpub](https://leanpub.com/the-tao-of-tmux/read)
     * [tmux - ArchWiki](https://wiki.archlinux.org/index.php/tmux)
     * [tmux - Gentoo Wiki](https://wiki.gentoo.org/wiki/Tmux)
@@ -163,6 +166,8 @@
     * [Conhecendo o Tmux — Parte 2 – Renato Suero – Medium](https://medium.com/@renatosuero/conhecendo-o-tmux-parte-2-14986421294a)
     * [A Gentle Introduction to tmux – Hacker Noon](https://hackernoon.com/a-gentle-introduction-to-tmux-8d784c404340)
     * [Tmux in practice: local and nested remote tmux sessions](https://medium.freecodecamp.org/tmux-in-practice-local-and-nested-remote-tmux-sessions-4f7ba5db8795)
+    * [A beautiful Terminal](https://ntag.fr/a-beautiful-terminal/)
+    * [Tmux - A Great Terminal Multiplexer](https://lgfang.github.io/mynotes/utils/tmux-intro.html)
     * [tmux cheatsheet](https://devhints.io/tmux)
     * [Tmux Cheat Sheet & Quick Reference](https://tmuxcheatsheet.com/)
 
