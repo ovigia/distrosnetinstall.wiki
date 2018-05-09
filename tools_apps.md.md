@@ -23,7 +23,9 @@
 #### rice
 
 [![dark desk](https://orig00.deviantart.net/473c/f/2011/139/0/e/darks_desk_by_thedexter1111-d3gln3r.png)](https://thedexter1111.deviantart.com/art/darks-desk-209282103)
-[![]()]()
+[![dusty memories](https://pre00.deviantart.net/d498/th/pre/f/2013/274/7/e/dusty_memories_by_irenegr-d6orrst.png)](https://irenegr.deviantart.com/art/Dusty-Memories-404403581)
+[![absurd](https://orig00.deviantart.net/7693/f/2017/192/c/e/absurd_by_fikriomar16-dbfwt0d.png)](https://fikriomar16.deviantart.com/art/Absurd-691852765)
+[![bang suite](https://img00.deviantart.net/9ff9/i/2012/167/3/8/bang_suite_by_samirkahvedzic-d53jjc3.png)](https://samirkahvedzic.deviantart.com/art/Bang-Suite-308281251)
 
 - **links**
     * [wiki - unixporn](https://www.reddit.com/r/unixporn/wiki/index)
