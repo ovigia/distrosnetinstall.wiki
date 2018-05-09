@@ -136,13 +136,15 @@
 
 
 #### gnu screen
+[![gnu screen](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Gnuscreen.png/300px-Gnuscreen.png)](https://en.wikipedia.org/wiki/GNU_Screen)
+
 - **links**
     * [Screen - GNU Project - Free Software Foundation](https://www.gnu.org/software/screen/)
     * [GNU Screen - ArchWiki](https://wiki.archlinux.org/index.php/GNU_Screen)
     * [GNU screen [quick_reference]](http://aperiodic.net/screen/quick_reference)
     * [GNU screen [faq]](http://aperiodic.net/screen/faq)
     * [linux screen keyboard shortcuts](https://www.pixelbeat.org/lkdb/screen.html)
-    * 
+    * [Get to grips with GNU Screen](https://www.perl.com/article/153/2015/2/16/Get-to-grips-with-GNU-Screen/)
 
 
 
