@@ -180,6 +180,13 @@
     * [tmux - terminal multiplexer - jasonwryan.com](http://jasonwryan.com/blog/2010/01/07/tmux-terminal-multiplexer/)
 
 
+>loads the _**vi**_ keymap
+```
+set-window-option -g mode-keys vi
+```
+
+
+
 
 #### ssh
   - **links**
