@@ -185,7 +185,11 @@
 set-window-option -g mode-keys vi
 ```
 
-
+>If you want to always create two windows when a session is created, you can put this into your configuration
+```
+new-window -n some_name
+new-window -n another_name
+```
 
 
 #### ssh
