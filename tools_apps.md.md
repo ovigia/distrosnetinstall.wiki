@@ -185,6 +185,12 @@
 set-window-option -g mode-keys vi
 ```
 
+> editing mode  
+https://github.com/josuah/etc/blob/4c856eb8db63012b8fd319a404420f3a08f564ec/tmux/.tmux.conf#L137-L140
+```
+set -g status-keys vi
+```
+
 >If you want to always create two windows when a session is created, you can put this into your configuration  
 
 ```
@@ -201,6 +207,7 @@ vi .bash_profile
 source ~/etc/bash_completion.d/tmux
 ```
 
+>
 
 
 
