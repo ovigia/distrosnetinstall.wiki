@@ -180,7 +180,24 @@
 
 
 #### vim
+[![]()]()
 
+>vimtutor
+```
+:! vimtutor
+```
+
+- **links**
+    * [welcome home : vim online](https://www.vim.org/)
+    * [Tutorial | Vim Tips Wiki | FANDOM powered by Wikia](http://vim.wikia.com/wiki/Tutorial)
+    * [Vimcasts - Free screencasts about the text editor Vim](http://vimcasts.org/)
+    * [Interactive Vim tutorial](http://www.openvim.com/tutorial.html)
+    * [How To Learn Vim: A Four Week Plan – Actualize – Medium](https://medium.com/actualize-network/how-to-learn-vim-a-four-week-plan-cd8b376a9b85)
+    * [Vim Introduction and Tutorial - IMHO](https://blog.interlinked.org/tutorials/vim_tutorial.html)
+    * [Vim Cookbook](http://www.oualline.com/vim-cook.html)
+    * 
+    * [Why I love Vim: It’s the lesser-known features that make it so amazing](https://medium.freecodecamp.org/learn-linux-vim-basic-features-19134461ab85)
+    * 
 
 
 
