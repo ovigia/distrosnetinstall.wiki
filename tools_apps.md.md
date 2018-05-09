@@ -186,9 +186,11 @@
 ```
 :! vimtutor
 ```
+[![Graphical vi-vim Cheat Sheet and Tutorial](http://www.viemu.com/vi-vim-cheat-sheet.gif)](http://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html)
 
 - **links**
     * [welcome home : vim online](https://www.vim.org/)
+    * [Graphical vi-vim Cheat Sheet and Tutorial](http://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html)
     * [Tutorial | Vim Tips Wiki | FANDOM powered by Wikia](http://vim.wikia.com/wiki/Tutorial)
     * [Vimcasts - Free screencasts about the text editor Vim](http://vimcasts.org/)
     * [Interactive Vim tutorial](http://www.openvim.com/tutorial.html)
