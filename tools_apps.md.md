@@ -93,8 +93,11 @@
 
 
 #### rofi
+[![rofi](https://orig00.deviantart.net/5b2b/f/2017/101/c/0/archlinux_xfce_conky_rofi_by_kachory-db5ghjq.png)](https://www.deviantart.com/art/Archlinux-Xfce-Conky-Rofi-674295254)
 
-
+- **links**
+    * [DaveDavenport/rofi: Rofi: A window switcher, application launcher and dmenu replacement](https://github.com/DaveDavenport/rofi)
+    * [Rofi - ArchWiki](https://wiki.archlinux.org/index.php/Rofi)
 
 
 
