@@ -146,6 +146,7 @@
     * [GNU screen [faq]](http://aperiodic.net/screen/faq)
     * [linux screen keyboard shortcuts](https://www.pixelbeat.org/lkdb/screen.html)
     * [Get to grips with GNU Screen](https://www.perl.com/article/153/2015/2/16/Get-to-grips-with-GNU-Screen/)
+    * [GNU screen [appearance]](http://aperiodic.net/screen/appearance)
 
 
 
