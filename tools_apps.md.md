@@ -115,16 +115,23 @@
     * [Command-line shell - ArchWiki](https://wiki.archlinux.org/index.php/Command-line_shell)
     * [Bash scripting cheatsheet](https://devhints.io/bash)
     * [Ryan's Tutorials](https://ryanstutorials.net/)
-    * 
+    * [riobard/bash-powerline: Powerline-style Bash prompt in pure Bash script. See also https://github.com/riobard/zsh-powerline](https://github.com/riobard/bash-powerline)
+    * [Overview — Powerline beta documentation](https://powerline.readthedocs.io/en/latest/overview.html#screenshots)
+    * [jlevy/the-art-of-command-line: Master the command line, in one page](https://github.com/jlevy/the-art-of-command-line)
+    * [Bash-it/bash-it: A community Bash framework.](https://github.com/Bash-it/bash-it)
+    * [LeCoupa/awesome-cheatsheets: 📚 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file.](https://github.com/LeCoupa/awesome-cheatsheets)
 
 
 
 
 
 #### zsh
+[![Oh My ZSH!](http://ohmyz.sh/img/themes/daveverwer.jpg)](https://github.com/robbyrussell/oh-my-zsh/wiki/Themes)
 
-
-
+- **links**
+    * [Zsh](https://www.zsh.org/)
+    * [Oh My Zsh](http://ohmyz.sh/)
+    * [grml.org - Zsh](https://grml.org/zsh/)
 
 
 
