@@ -103,7 +103,19 @@
 
 
 #### bash
+[![]()]()
 
+- **links**
+    * [Bash - GNU Project - Free Software Foundation](https://www.gnu.org/software/bash/)
+    * [Bash Guide for Beginners](https://www.tldp.org/LDP/Bash-Beginners-Guide/html/Bash-Beginners-Guide.html)
+    * [BASH Programming - Introduction HOW-TO](http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO.html)
+    * [LinuxCommand.org: Learn the Linux command line. Write shell scripts.](http://linuxcommand.org/)
+    * [Bash - ArchWiki](https://wiki.archlinux.org/index.php/bash)
+    * [Bash/Prompt customization - ArchWiki](https://wiki.archlinux.org/index.php/Bash/Prompt_customization)
+    * [Command-line shell - ArchWiki](https://wiki.archlinux.org/index.php/Command-line_shell)
+    * [Bash scripting cheatsheet](https://devhints.io/bash)
+    * [Ryan's Tutorials](https://ryanstutorials.net/)
+    * 
 
 
 
