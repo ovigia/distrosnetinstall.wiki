@@ -40,31 +40,8 @@
     * [A FreeBSD 11 Desktop How-to » Cooltrainer.org](https://cooltrainer.org/a-freebsd-desktop-howto/)
     * [Dracula — A dark theme for Atom, Alfred, Brackets, Emacs, iTerm, Mintty, Notepad++, Slack, Sequel Pro, Sublime Text, Telegram, Textmate, Terminal.app, Ulysses, Vim, Visual Studio Code, Wox, Xcode, and Zsh](https://draculatheme.com/)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 #### i3blocks
-[![icemodding](http://dotshare.it/public/images/uploads/1537.png)](https://github.com/icemodding/i3)
-
-- **links**
-    * [Home · vivien/i3blocks Wiki](https://github.com/vivien/i3blocks/wiki)
-    * [User Configs · vivien/i3blocks Wiki](https://github.com/vivien/i3blocks/wiki/User-Configs)
-    * [#i3blocks | Explore i3blocks on DeviantArt](https://www.deviantart.com/tag/i3blocks)
-    * [i3 - ArchWiki](https://wiki.archlinux.org/index.php/i3)
-
-
+[i3blocks](./i3blocks)
 
 
 
