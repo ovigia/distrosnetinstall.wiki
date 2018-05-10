@@ -6,7 +6,7 @@ Released under the terms of version 3 or later of the GNU General Public License
 
 [![GNU Screen](https://upload.wikimedia.org/wikipedia/commons/b/b5/Gnuscreen.png)](https://en.wikipedia.org/wiki/GNU_Screen)
 
-- **links**
+#### links
     * [Screen - GNU Project - Free Software Foundation](https://www.gnu.org/software/screen/)
     * [GNU Screen - ArchWiki](https://wiki.archlinux.org/index.php/GNU_Screen)
     * [GNU screen [quick_reference]](http://aperiodic.net/screen/quick_reference)
