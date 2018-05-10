@@ -17,12 +17,12 @@ links, aplicações (_cli_ e _gui_) e dicas para usar o **git**
 2. [Git Tutorial - Try Git](https://try.github.io/levels/1/challenges/1)
 3. [Git - Book](https://git-scm.com/book/en/v2)
 
-a. [git-cheat-sheet-education - git-cheat-sheet-education.pdf](https://education.github.com/git-cheat-sheet-education.pdf)
-b. [Git cheat sheet | Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet)
-c. [Git cheat sheet zeroturnaround.com](https://zeroturnaround.com/rebellabs/git-commands-and-best-practices-cheat-sheet/)
-d. [Git - Reference](https://git-scm.com/docs)
-e. [Git Cheat Sheet for Beginners](https://www.cloudways.com/blog/git-cheat-sheet/)
-f. [What is the best Git cheat sheet? - Quora](https://www.quora.com/What-is-the-best-Git-cheat-sheet)
+1. [git-cheat-sheet-education - git-cheat-sheet-education.pdf](https://education.github.com/git-cheat-sheet-education.pdf)
+2. [Git cheat sheet | Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet)
+3. [Git cheat sheet zeroturnaround.com](https://zeroturnaround.com/rebellabs/git-commands-and-best-practices-cheat-sheet/)
+4. [Git - Reference](https://git-scm.com/docs)
+5. [Git Cheat Sheet for Beginners](https://www.cloudways.com/blog/git-cheat-sheet/)
+6. [What is the best Git cheat sheet? - Quora](https://www.quora.com/What-is-the-best-Git-cheat-sheet)
 
 
 
