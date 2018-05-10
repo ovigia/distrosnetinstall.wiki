@@ -178,6 +178,8 @@
     * [Tmux Cheat Sheet & Quick Reference](https://tmuxcheatsheet.com/)
     * [dayid's tmux & screen cheat-sheet](http://www.dayid.org/comp/tm.html)
     * [tmux - terminal multiplexer - jasonwryan.com](http://jasonwryan.com/blog/2010/01/07/tmux-terminal-multiplexer/)
+    * [tmux cheatsheet](https://gist.github.com/henrik/1967800)
+
 
 
 >loads the _**vi**_ keymap
@@ -186,7 +188,7 @@ set-window-option -g mode-keys vi
 ```
 
 > editing mode  
-https://github.com/josuah/etc/blob/4c856eb8db63012b8fd319a404420f3a08f564ec/tmux/.tmux.conf#L137-L140
+[etc/.tmux.conf at 4c856eb8db63012b8fd319a404420f3a08f564ec · josuah/etc](https://github.com/josuah/etc/blob/4c856eb8db63012b8fd319a404420f3a08f564ec/tmux/.tmux.conf#L137-L140)
 ```
 set -g status-keys vi
 ```
@@ -207,8 +209,12 @@ vi .bash_profile
 source ~/etc/bash_completion.d/tmux
 ```
 
->
-
+>If you have a Tmux window divided into panes, you can use the synchronize-panes window option to send each pane the same keyboard input simultaneously:  
+[Sync tmux panes | Arabesque](https://sanctum.geek.nz/arabesque/sync-tmux-panes/)
+```
+Ctrl-A
+:setw synchronize-panes {on/off}
+```
 
 
 
