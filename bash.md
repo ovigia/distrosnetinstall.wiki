@@ -1,0 +1,44 @@
+# bash
+>Bash is a Unix shell and command language written by Brian Fox for the GNU Project as a free software replacement for the Bourne shell.[7][8] First released in 1989,[9] it has been distributed widely as the default login shell for most Linux distributions and Apple's macOS (formerly OS X). A version is also available for Windows 10.  
+[Bash (Unix shell) - Wikipedia](https://en.wikipedia.org/wiki/Bash_(Unix_shell))
+
+![bash](https://i.imgur.com/rUATjIG.png)
+
+
+## índice
+- [links](#links)
+- [dicas](#dicas)
+
+
+
+
+
+
+#### links
+* [Bash - GNU Project - Free Software Foundation](https://www.gnu.org/software/bash/)
+* [Bash Guide for Beginners](https://www.tldp.org/LDP/Bash-Beginners-Guide/html/Bash-Beginners-Guide.html)
+* [BASH Programming - Introduction HOW-TO](http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO.html)
+* [LinuxCommand.org: Learn the Linux command line. Write shell scripts.](http://linuxcommand.org/)
+* [Bash - ArchWiki](https://wiki.archlinux.org/index.php/bash)
+* [Bash/Prompt customization - ArchWiki](https://wiki.archlinux.org/index.php/Bash/Prompt_customization)
+* [Command-line shell - ArchWiki](https://wiki.archlinux.org/index.php/Command-line_shell)
+* [Bash scripting cheatsheet](https://devhints.io/bash)
+* [Ryan's Tutorials](https://ryanstutorials.net/)
+* [riobard/bash-powerline: Powerline-style Bash prompt in pure Bash script. See also https://github.com/riobard/zsh-powerline](https://github.com/riobard/bash-powerline)
+* [Overview — Powerline beta documentation](https://powerline.readthedocs.io/en/latest/overview.html#screenshots)
+* [jlevy/the-art-of-command-line: Master the command line, in one page](https://github.com/jlevy/the-art-of-command-line)
+* [Bash-it/bash-it: A community Bash framework.](https://github.com/Bash-it/bash-it)
+* [LeCoupa/awesome-cheatsheets: 📚 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file.](https://github.com/LeCoupa/awesome-cheatsheets)
+
+
+
+
+
+
+#### dicas
+
+
+
+
+
+
