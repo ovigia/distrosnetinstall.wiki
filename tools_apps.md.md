@@ -272,6 +272,21 @@ autocmd BufNewFile,BufRead *.md set filetype=markdown
 ```
 >This statement says that when starting to edit a new file that doesn't exist or when starting to edit a new buffer, after reading the file into the buffer, if the file matches the pattern *.md then set filetype=markdown.
 
+>To understand which script was setting this filetype, I executed the following command after editing foo.md.
+```
+:verbose set filetype?
+```
+>I found the following output.
+```
+  filetype=modula2
+        Last set from /usr/share/vim/vim74/filetype.vim
+```
+>In /usr/share/vim/vim74/filetype.vim, I found the following lines.
+```
+au BufNewFile,BufRead *.markdown,*.mdown,*.mkd,*.mkdn,*.mdwn,README.md  setf markdown
+au BufNewFile,BufRead *.m2,*.DEF,*.MOD,*.md,*.mi setf modula2
+```
+
 >ou no ficheiro a editar
 ```
 set vi:filetype=markdown
