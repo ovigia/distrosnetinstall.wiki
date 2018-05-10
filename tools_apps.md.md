@@ -216,7 +216,7 @@ Ctrl-A
 :setw synchronize-panes {on/off}
 ```
 
-
+>
 
 
 
