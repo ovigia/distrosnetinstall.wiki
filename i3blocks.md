@@ -6,10 +6,25 @@ It aims to respect the i3bar protocol, providing customization such as text alig
 
 [![icemodding](http://dotshare.it/public/images/uploads/1537.png)](https://github.com/icemodding/i3)
 
+## índice
+- [links](#links)
+- [dicas](#dicas)
+
+#### links
+* [Home · vivien/i3blocks Wiki](https://github.com/vivien/i3blocks/wiki)
+* [User Configs · vivien/i3blocks Wiki](https://github.com/vivien/i3blocks/wiki/User-Configs)
+* [#i3blocks | Explore i3blocks on DeviantArt](https://www.deviantart.com/tag/i3blocks)
+* [i3 - ArchWiki](https://wiki.archlinux.org/index.php/i3)
 
 
-- **links**
-    * [Home · vivien/i3blocks Wiki](https://github.com/vivien/i3blocks/wiki)
-    * [User Configs · vivien/i3blocks Wiki](https://github.com/vivien/i3blocks/wiki/User-Configs)
-    * [#i3blocks | Explore i3blocks on DeviantArt](https://www.deviantart.com/tag/i3blocks)
-    * [i3 - ArchWiki](https://wiki.archlinux.org/index.php/i3)
+
+
+
+
+#### dicas
+
+
+
+
+
+
