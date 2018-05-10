@@ -261,8 +261,16 @@ Ctrl-A
     * [Why, oh WHY, do those #?@! nutheads use vi?](http://www.viemu.com/a-why-vi-vim.html)
     * 
 
+---
+dicas
+---
+[How to make Vim understand that *.md files contain Markdown code, and not Modula-2 code? - Stack Overflow](https://stackoverflow.com/questions/23279292/how-to-make-vim-understand-that-md-files-contain-markdown-code-and-not-modula)
 
-
+>Add the following statement to ~/.vimrc to set filetype=markdown for all .md files.
+```
+autocmd BufNewFile,BufRead *.md set filetype=markdown
+```
+>This statement says that when starting to edit a new file that doesn't exist or when starting to edit a new buffer, after reading the file into the buffer, if the file matches the pattern *.md then set filetype=markdown.
 
 
 
