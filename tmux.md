@@ -1,4 +1,6 @@
 # Tmux
+set vi:ft=markdown
+
 >tmux is a terminal multiplexer, allowing a user to access multiple separate terminal sessions inside a single terminal window or remote terminal session. It is useful for dealing with multiple programs from a command-line interface, and for separating programs from the Unix shell that started the program.[2] It provides much of the same functionality as GNU Screen, but it is distributed under a BSD-like license.  
 [tmux - Wikipedia](https://en.wikipedia.org/wiki/Tmux)
 
@@ -37,6 +39,7 @@
 * [tmux - terminal multiplexer - jasonwryan.com](http://jasonwryan.com/blog/2010/01/07/tmux-terminal-multiplexer/)
 * [tmux cheatsheet](https://gist.github.com/henrik/1967800)
 * [Tmux | Arabesque](https://sanctum.geek.nz/arabesque/category/tmux/)
+* [Making tmux Pretty and Usable - A Guide to Customizing your tmux.conf](https://www.hamvocke.com/blog/a-guide-to-customizing-your-tmux-conf/)
 
 
 
@@ -52,6 +55,29 @@ set-window-option -g mode-keys vi
 [etc/.tmux.conf at 4c856eb8db63012b8fd319a404420f3a08f564ec · josuah/etc](https://github.com/josuah/etc/blob/4c856eb8db63012b8fd319a404420f3a08f564ec/tmux/.tmux.conf#L137-L140)
 ```
 set -g status-keys vi
+```
+
+>[Vi mode in tmux](https://sanctum.geek.nz/arabesque/vi-mode-in-tmux/)
+```
+list-keys -T copy-mode-vi
+
+In version 2.3 and below, the syntax is different:
+
+list-keys -t vi-copy
+```
+
+>With this done, within a tmux instance, pressing Ctrl+B and then [ will enter copy mode, allowing you to copy text or view the history of the buffer, including searching with / and ?. Most of the basic vi movements work, including screenwise vertical movement commands like Ctrl+F and Ctrl+B. You can leave this mode just by pressing Enter, or you can start a selection by pressing Space on a character, moving to another, and then pressing Enter. If you have text copied like this you can paste it into any tmux window in that session by pressing Ctrl+B and then ].
+
+>If you don’t mind artifically introducing a few Vim-only features to the vi mode, you can set things up so that v starts a selection and y finishes it in the same way that Space and Enter do, more like Vim:
+
+```
+bind-key -T copy-mode-vi 'v' send -X begin-selection
+bind-key -T copy-mode-vi 'y' send -X copy-selection-and-cancel
+
+In version 2.3 and below, the syntax is very different:
+
+bind-key -t vi-copy 'v' begin-selection
+bind-key -t vi-copy 'y' copy-selection
 ```
 
 >If you want to always create two windows when a session is created, you can put this into your configuration  
@@ -143,3 +169,193 @@ Ctrl-A
     unbind Up bind Up new-window -d -n tmp \; swap-pane -s tmp.1 \; select-window -t tmp
     unbind Down
     bind Down last-window \; swap-pane -s tmp.1 \; kill-window -t tmp
+
+>Is there an easy way to “restart” a tmux pane?
+```
+So <prefix>+: and then enter respawn-pane -k and press Enter
+```
+
+>Zooming tmux panes
+[Zooming tmux panes](https://sanctum.geek.nz/arabesque/zooming-tmux-panes/)
+
+```
+Ctrl-a z
+```
+
+>Tmux environment variables
+[Tmux environment variables](https://sanctum.geek.nz/arabesque/tmux-environment-variables/)
+
+```
+TERM=screen-256color
+set-option -g default-terminal $TERM
+
+TMUX_COLOUR_BORDER="colour237"
+TMUX_COLOUR_ACTIVE="colour231"
+TMUX_COLOUR_INACTIVE="colour16"
+
+set-window-option -g window-status-activity-bg $TMUX_COLOUR_BORDER
+set-window-option -g window-status-activity-fg $TMUX_COLOUR_ACTIVE
+set-window-option -g window-status-current-format "#[fg=$TMUX_COLOUR_ACTIVE]#I:#W#F"
+set-window-option -g window-status-format "#[fg=$TMUX_COLOUR_INACTIVE]#I:#W#F"
+```
+>The explicit commands to work with environment variables in .tmux.conf are update-environment, set-environment, and show-environment, and are featured in the [manual](http://www.openbsd.org/cgi-bin/man.cgi?query=tmux)
+
+>Reloading tmux config
+[Reloading tmux config](https://sanctum.geek.nz/arabesque/reloading-tmux-config/)
+
+```
+com o ctrl+a
+
+	:source-file ~/.tmux.conf
+
+ou na shel usando o .tmux.conf
+	
+	tmux source-file ~/.tmux.conf
+```
+
+>[Automatic tmux titles](https://sanctum.geek.nz/arabesque/automatic-tmux-titles/)
+
+>in the tmux manual, the following escape code incantation is given to update the window title from within the terminal:
+```
+$ printf '\033kWINDOW_NAME\033\\'
+```
+
+>In much the same way that you can update the title of an xterm-compatible terminal emulator with control codes as part of the $PS1 variable defining the prompt, you can update the title of a tmux window to the current hostname (or any other relevant text) automatically by prefixing this call to the $PROMPT_COMMAND. This is best done in your .bashrc. The below code assumes you are using either screen or screen-256color as your $TERM string in your .tmux.conf:
+```
+case "$TERM" in
+    screen*)
+	        PROMPT_COMMAND="printf '\033k$(hostname)\033\\';"${PROMPT_COMMAND}
+			        ;;
+					esac
+
+```
+
+[Watching with tmux](https://sanctum.geek.nz/arabesque/watching-with-tmux/)
+The reason this becomes so useful in a system administration context is that when used with a terminal multiplexer, watch can be used to track the progress of any particular task, or to monitor system resources, as you work and change things. Some examples of simple but useful monitoring tasks are:
+
+    Load average — watch uptime
+    Disk space — watch df -h
+    Process count — watch 'ps -ef | wc -l'
+    Memory usage — watch free -m
+    Size of a volatile file — watch du -sh filename.sh
+
+>You can set these windows up using the usual key combinations, but if you have a long string of text or a known command that you want to start running in another window, it’s often easier to call the relevant tmux commands directly from the shell:
+
+```
+$ watch uptime
+$ tmux split-window -dh "!!"
+```
+
+>This will split the window into two parts, and run watch uptime in the new one, while leaving your cursor in the original window.
+
+>If you find yourself doing this often, you could make it into a shell function in your .bashrc or similar:
+```
+function tmw {
+    tmux split-window -dh "$*"
+}
+```
+
+>You can then quickly run things like the following, as a kind of general method to background a monitoring or long-running task quickly:
+
+```
+$ tmw watch uptime
+$ tmw htop
+$ tmw rsync -arvz source::mnt/location /home/tom/destination
+```
+
+>[Blink tmux instead of sound](https://unix.stackexchange.com/questions/318207/blink-tmux-instead-of-sound)
+
+```
+set -g visual-bell on
+```
+
+> visual-bell [on | off]
+    If this option is on, a message is shown on a bell instead of it being passed through to the terminal (which normally makes a sound). Also see the bell-action option.
+
+> bell-action [any | none | current | other]
+    Set action on window bell. any means a bell in any window linked to a session causes a bell in the current window of that session, none means all bells are ignored, current means only bells in windows other than the current window are ignored and other means bells in the current window are ignored but not those in other windows.
+
+
+>[Tmux set color of changed window](https://superuser.com/questions/628602/tmux-set-color-of-changed-window)
+
+
+>The activity and silence monitoring functions share a set of display configuration options:
+```
+    window-status-activity-attr
+    window-status-activity-fg
+    window-status-activity-bg
+```
+
+>The default value of the “attr” is reverse, so you may want to set it to something else if you are also changing the colors (so that …-fg will set the effective foreground color instead of being reversed into the effective background color); see the list of attribute names in the man page description of message-attr.
+
+>The colors default to default, which just leaves at whatever they were last set to while building the status line; see the list of colors in the man page description of message-bg.
+```
+set-option -gw window-status-activity-attr bold
+set-option -gw window-status-activity-bg black
+set-option -gw window-status-activity-fg red
+```
+
+>The other “alerts” (content monitoring and the bell) have their own display options (replace activity with content or bell in the option name).
+
+
+>There 3 solutions I know, none really ideal. You may put those commands in your ~/.tmux.conf or just run them directly as Tmux command via Ctrl-B :.
+
+    Monitor and alert whenever the output changes (you may then redirect output somewhere else so that output changes only after the command is complete):
+```
+    :set -g visual-activity on
+    :setw -g monitor-activity on
+
+    Monitor and alert whenever the output did not change for a while (30 seconds here):
+
+    :set -g visual-silence on
+    :setw -g monitor-silence 30
+```
+>    (deprecated and someday replaced by a better option) Monitor and alert whevener the output contains a string matching given pattern (and possibly run your command like my-command; echo foobar):
+```
+    :set -g visual-content on
+    :setw -g monitor-content foo*bar
+```
+>    $ some-command; tmux display-message "Task 1 done". However the message will only show for a short duration defined via :set -g display-time 4000.
+
+>If you keep the visual-\* to off (default), it'll only highlight the name of the window in which the alert occurred without showing a global alert status message.
+
+
+> Use zsh as my default shell when opening new panes.
+[Tools I use: Tmux](https://justin.abrah.ms/dotfiles/tmux.html)
+```
+set-option -g default-shell /usr/bin/zsh
+```
+
+> Set the title of the current window to something descriptive for the entire tmux session. This results in the current window being called "1. neon-vm:0.0.0 emacsclient justinlilly@neon-vm:~"
+```
+ set-option -g set-titles on
+ set-option -g set-titles-string '#H:#S.#I.#P #W #T' # window number,program name, active(or not)
+```
+
+ >Next are a bunch of options related to my status line. We enable the possibility for utf-8 characters in the status left and status right displays. The left side of the status line displays the hostname and the session number like "neon-vm:0 |". The right side shows a simple date and time. The center status line is centered such that it's distinct from the left and right.
+```
+ set-option -g status-utf8 on
+ set -g status-bg black
+ set -g status-fg green
+ set -g status-left-length 15
+ set -g status-left ' #[fg=cyan,bright]#10H#[fg=green]:#[fg=white]#S#[fg=green] | #[default]'
+ set -g status-right '| #[fg=yellow]%y-%m-%d %H:%M '
+ set -g status-justify centre
+```
+
+> By default, windows only keep 2000 lines of history. Let's increase that to 100k. Nothing worse than something important being JUST off of screen.
+```
+ set -g history-limit 100000
+```
+
+>Some nifty key bindings I've picked up here and there. I like the | and - variants which do window splits, which I picked up from . The S command will prompt for a hostname
+```
+bind-key r source-file ~/.tmux.conf
+bind-key S command-prompt -p ssh: "new-window -n %1 'ssh %1'"
+bind-key | split-window -h
+bind-key - split-window -v
+```
+
+
+
+
