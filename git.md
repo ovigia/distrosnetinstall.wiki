@@ -1,6 +1,9 @@
 # git
 links, aplicações (_cli_ e _gui_) e dicas para usar o **git**
 
+[![Tech Talk: Linus Torvalds on
+git](http://img.youtube.com/vi/4XpnKHJAok8/0.jpg)](https://www.youtube.com/watch?v=4XpnKHJAok8 #VIDEO - Tech Talk: Linus Torvalds on git")
+
 ### índice
 * [links](#links)
 * [apps](#apps)
@@ -23,7 +26,19 @@ links, aplicações (_cli_ e _gui_) e dicas para usar o **git**
 4. [Git - Reference](https://git-scm.com/docs)
 5. [Git Cheat Sheet for Beginners](https://www.cloudways.com/blog/git-cheat-sheet/)
 6. [What is the best Git cheat sheet? - Quora](https://www.quora.com/What-is-the-best-Git-cheat-sheet)
-
+7. [Uma Referência Visual de
+   Git](https://marklodato.github.io/visual-git-guide/index-pt.html)
+8. [Home // Think Like (a) Git](http://think-like-a-git.net/)
+9. [git ready » learn git one commit at a time](http://gitready.com/)
+10. [Git Magic -
+    Preface](http://www-cs-students.stanford.edu/%7Eblynn/gitmagic/)
+11. [tbaggery - A Note About Git Commit
+    Messages](https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
+12. [$ command line ruby cheat sheets](http://cheat.errtheblog.com/s/git)
+13. [git-fu | Where programmers learn from the
+    masters](https://gitfu.wordpress.com/)
+14. [Seth Robertson Project information](https://sethrobertson.github.io/)
+15. [Git Immersion - Brought to you by Neo](http://gitimmersion.com/)
 
 
 
