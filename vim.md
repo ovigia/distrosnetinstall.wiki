@@ -35,6 +35,7 @@
 * [editor - What are the benefits of learning Vim? - Stack Overflow](https://stackoverflow.com/questions/597077/what-are-the-benefits-of-learning-vim)
 * [Why, oh WHY, do those #?@! nutheads use vi?](http://www.viemu.com/a-why-vi-vim.html)
 * [Vim Cheat Sheet - English](https://vim.rtorr.com/)
+* [My vi/vim cheatsheet](http://www.worldtimzone.com/res/vi.html)
 
 
 
