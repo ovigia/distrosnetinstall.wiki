@@ -29,6 +29,7 @@
 * [jlevy/the-art-of-command-line: Master the command line, in one page](https://github.com/jlevy/the-art-of-command-line)
 * [Bash-it/bash-it: A community Bash framework.](https://github.com/Bash-it/bash-it)
 * [LeCoupa/awesome-cheatsheets: 📚 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file.](https://github.com/LeCoupa/awesome-cheatsheets)
+* [Easy Bash Prompt Generator](http://ezprompt.net/)
 
 
 
