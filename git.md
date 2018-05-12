@@ -2,7 +2,7 @@
 links, aplicações (_cli_ e _gui_) e dicas para usar o **git**
 
 [![Tech Talk: Linus Torvalds on
-git](http://img.youtube.com/vi/4XpnKHJAok8/0.jpg)](https://www.youtube.com/watch?v=4XpnKHJAok8 #VIDEO - Tech Talk: Linus Torvalds on git")
+git](http://img.youtube.com/vi/4XpnKHJAok8/0.jpg)](https://www.youtube.com/watch?v=4XpnKHJAok8 "VIDEO - Tech Talk: Linus Torvalds on git")
 
 ### índice
 * [links](#links)
