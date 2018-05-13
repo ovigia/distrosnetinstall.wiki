@@ -63,8 +63,8 @@ git](http://img.youtube.com/vi/4XpnKHJAok8/0.jpg)](https://www.youtube.com/watch
 
 >Step 1. Set up your default identity
 
-    From the terminal, enter ssh-keygen at the command line.
-    The command prompts you for a file to save the key in:
+From the terminal, enter ssh-keygen at the command line.
+The command prompts you for a file to save the key in:
 ```
 $ ssh-keygen
 Generating public/private rsa key pair.
