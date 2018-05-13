@@ -77,6 +77,38 @@ $ ssh-keygen
 Generating public/private rsa key pair.
 Enter file in which to save the key (/Users/emmap1/.ssh/id_rsa): /Users/emmap1/.ssh/my-new-ssh-key
 ```
+>3. Enter and re-enter a passphrase when prompted.
+The command creates your default identity with its public and private keys. The whole interaction will look similar to the following:
+```
+$ ssh-keygen
+Generating public/private rsa key pair.
+Enter file in which to save the key (/Users/emmap1/.ssh/id_rsa):
+Created directory '/Users/emmap1/.ssh'.
+Enter passphrase (empty for no passphrase):
+Enter same passphrase again:
+Your identification has been saved in /Users/emmap1/.ssh/id_rsa.
+Your public key has been saved in /Users/emmap1/.ssh/id_rsa.pub.
+The key fingerprint is:
+4c:80:61:2c:00:3f:9d:dc:08:41:2e:c0:cf:b9:17:69 emmap1@myhost.local
+The key's randomart image is:
++--[ RSA 2048]----+
+|*o+ooo.          |
+|.+.=o+ .         |
+|. *.* o .        |
+| . = E o         |
+|    o . S        |
+|   . .           |
+|     .           |
+|                 |
+|                 |
++-----------------+
+```
+>4. List the contents of ~/.ssh to view the key files.
+```
+$ ls ~/.ssh
+id_rsa id_rsa.pub
+```
+>
 
 - [Change the remote URL to your repository - Atlassian Documentation](https://confluence.atlassian.com/bitbucket/change-the-remote-url-to-your-repository-794212774.html)
 
