@@ -63,14 +63,20 @@ git](http://img.youtube.com/vi/4XpnKHJAok8/0.jpg)](https://www.youtube.com/watch
 
 _**Step 1. Set up your default identity**_
 
->From the terminal, enter ssh-keygen at the command line.
+>1. From the terminal, enter ssh-keygen at the command line.
 The command prompts you for a file to save the key in:
 ```
 $ ssh-keygen
 Generating public/private rsa key pair.
 Enter file in which to save the key (/Users/emmap1/.ssh/id_rsa):
 ```
- 
+>2. Press the Enter or Return key to accept the default location.
+```
+To create a key with a name or path other than the default, specify the full path to the key. For example, to create a key called my-new-ssh-key, enter a path like the one shown at the prompt:
+$ ssh-keygen
+Generating public/private rsa key pair.
+Enter file in which to save the key (/Users/emmap1/.ssh/id_rsa): /Users/emmap1/.ssh/my-new-ssh-key
+```
 
 - [Change the remote URL to your repository - Atlassian Documentation](https://confluence.atlassian.com/bitbucket/change-the-remote-url-to-your-repository-794212774.html)
 
