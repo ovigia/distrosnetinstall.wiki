@@ -108,7 +108,53 @@ The key's randomart image is:
 $ ls ~/.ssh
 id_rsa id_rsa.pub
 ```
->
+_**Step 2. Add the key to the ssh-agent**_
+
+>1. If you don't want to type your password each time you use the key, you'll need to add it to the ssh-agent.
+```
+To start the agent, run the following:
+$ eval `ssh-agent`
+Agent pid 9700
+```
+>2. Enter ssh-add followed by the path to the private key file:
+```
+$ ssh-add ~/.ssh/<private_key_file>
+```
+_**Step 3. Add the public key to your Bitbucket settings**_
+
+>From Bitbucket, choose Bitbucket settings from your avatar in the lower left.
+
+>The Account settings page opens.
+Click SSH keys.
+If you've already added keys, you'll see them on this page.
+In your terminal window, copy the contents of your public key file.
+
+>On Linux, you can cat the contents:
+```
+$ cat ~/.ssh/id_rsa.pub
+```
+>Select and copy the key output in the clipboard.
+If you have problems with copy and paste, you can open the file directly with Notepad. Select the contents of the file (just avoid selecting the end-of-file characters).
+
+>From Bitbucket, click Add key.
+
+>Enter a Label for your new key, for example, Default public key.
+Paste the copied public key into the SSH Key field.
+You may see an email address on the last line when you paste. It doesn't matter whether or not you include the email address in the Key.
+
+>Click Save.
+Bitbucket sends you an email to confirm the addition of the key.
+
+>Return to the terminal window and verify your configuration and username by entering the following command:
+```
+ssh -T git@bitbucket.org
+
+The command message tells you which of your Bitbucket accounts can log in with that key.
+
+conq: logged in as emmap1.
+You can use git or hg to connect to Bitbucket. Shell access is disabled.
+```
+
 
 - [Change the remote URL to your repository - Atlassian Documentation](https://confluence.atlassian.com/bitbucket/change-the-remote-url-to-your-repository-794212774.html)
 
