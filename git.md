@@ -61,9 +61,9 @@ git](http://img.youtube.com/vi/4XpnKHJAok8/0.jpg)](https://www.youtube.com/watch
 #### dicas
  - [Set up an SSH key - Atlassian Documentation](https://confluence.atlassian.com/bitbucket/set-up-an-ssh-key-728138079.html)
 
->Step 1. Set up your default identity
+_**Step 1. Set up your default identity**_
 
-From the terminal, enter ssh-keygen at the command line.
+>From the terminal, enter ssh-keygen at the command line.
 The command prompts you for a file to save the key in:
 ```
 $ ssh-keygen
