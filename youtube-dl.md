@@ -19,11 +19,11 @@
 
 
 #### dicas
-* instalar via apt ou script
+* instalar via apt
 ```
 apt install youtube-dl youtube-dl-gui
 ```
-* instalar via pip
+* instalar via pip ou script
 >To install it right away for all UNIX users (Linux, OS X, etc.), type:
 ```
 sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl
