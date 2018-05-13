@@ -19,7 +19,7 @@
 
 
 #### dicas
-* instalar via apt
+* instalar via apt ou script
 ```
 apt install youtube-dl youtube-dl-gui
 ```
@@ -29,7 +29,6 @@ apt install youtube-dl youtube-dl-gui
 sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl
 sudo chmod a+rx /usr/local/bin/youtube-dl
 ```
-
 >If you do not have curl, you can alternatively use a recent wget:
 ```
 sudo wget https://yt-dl.org/downloads/latest/youtube-dl -O /usr/local/bin/youtube-dl
