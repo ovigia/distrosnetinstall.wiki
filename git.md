@@ -154,12 +154,32 @@ The command message tells you which of your Bitbucket accounts can log in with t
 conq: logged in as emmap1.
 You can use git or hg to connect to Bitbucket. Shell access is disabled.
 ```
-
+>Now that you've got an SSH key set up, use the SSH URL the next time you clone a repository. If you already have a repository that you cloned over HTTPS, change the remote URL for your repository to use its SSH URL.
 
 - [Change the remote URL to your repository - Atlassian Documentation](https://confluence.atlassian.com/bitbucket/change-the-remote-url-to-your-repository-794212774.html)
 
->
+> To change the remote URL for a repository, you'll need to update the configuration file with the new URL. Otherwise, you'll get an error when attempting to push your repository. If you don't want to edit the configuration file, you can also clone the repository from the new location. If you clone, be aware that you'll lose any changes you made but had not pushed to Bitbucket before the transfer.
 
+>The URL you use for a repository depends on which protocol you're using: HTTPS or SSH. You can find these URLs from the  Clone button on the Source page of your repository. 
 
+>You can click back and forth between the SSH and the HTTPS protocol links to see how the URLs differ. The table below shows how the formats vary based on protocol.
 
+_**Update the URL for Git repositories**_
+
+>1. From a terminal, navigate to the repository.
+```
+$ cd ~/<path_to_repo>
+```
+
+>2. Run git remote -v to see the current remote URL.
+```
+$ git remote -v
+origin https://emmap1@bitbucket.org/tutorials/tutorials.git.bitbucket.org.git (fetch)
+origin https://emmap1@bitbucket.org/tutorials/tutorials.git.bitbucket.org.git (push)
+```
+>3. Update the remote URL with git remote set-url using the current and new remote URLs.
+```
+$ git remote set-url origin git@bitbucket.org/tutorials.git.bitbucket.org.git
+```
+>If you update your URL from HTTPS to SSH, next time you push or pull from your repository, the terminal responds that it is adding the Bitbucket host to the list of known hosts. You also won't have to enter a password.
 
