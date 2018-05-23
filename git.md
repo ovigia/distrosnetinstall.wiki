@@ -39,6 +39,9 @@ git](http://img.youtube.com/vi/4XpnKHJAok8/0.jpg)](https://www.youtube.com/watch
     masters](https://gitfu.wordpress.com/)
 14. [Seth Robertson Project information](https://sethrobertson.github.io/)
 15. [Git Immersion - Brought to you by Neo](http://gitimmersion.com/)
+16. [[EDIT] How to Move a Private Repository from Bitbucket to Github](https://medium.com/collaborne-engineering/how-to-migrate-a-private-repository-from-bitbucket-to-github-6cddedd5d73)
+17. [Moving from GitHub to Bitbucket - Why and How - Top Draw](https://www.topdraw.com/blog/moving-from-github-to-bitbucket-why-and-how/)
+18. [Transfer repo from Bitbucket to Github](https://gist.github.com/mandiwise/5954bbb2e95c011885ff)
 
 
 
