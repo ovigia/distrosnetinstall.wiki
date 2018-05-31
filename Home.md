@@ -38,3 +38,6 @@ testes com diversas distros GNU/Linux bem como BSDs, preferencialmente sem _syst
 o **_antix_** na versão core não tem Xorg bem como qq outra desde que via _netinstall_.
 
 - [siduction noX | Debian Sid based](https://forum.siduction.org/index.php?PHPSESSID=avjtsvlod7jp0fhctejlbmlri6&page=8)
+
+## rescue distros
+- [Top Linux distros for computer repair | Opensource.com](https://opensource.com/life/15/2/five-specialized-linux-distributions-computer-repair)
