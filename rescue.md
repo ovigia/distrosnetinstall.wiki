@@ -10,4 +10,12 @@
 * [Trinity Rescue Kit | CPR for your computer](http://www.trinityhome.org/Home/index.php?content=TRINITY_RESCUE_KIT____CPR_FOR_YOUR_COMPUTER&front_id=12&lang=en&locale=en)
 * [Rescatux](https://www.supergrubdisk.org/rescatux/)
 * [Redo Backup Bare Metal Restore Solution GUI Backup Open Source GPL Recovery](http://redobackup.org/)
+* [Hiren's BootCD 15.2 - All in one Bootable CD » www.hiren.info](https://www.hiren.info/pages/bootcd)
+* [Mondo Rescue - GPL disaster recovery solution](http://www.mondorescue.org/)
+* [TestDisk - Partition Recovery and File Undelete](https://www.cgsecurity.org/wiki/TestDisk)
+* [PhotoRec - Digital Picture and File Recovery](https://www.cgsecurity.org/wiki/PhotoRec)
+* [safecopy](http://safecopy.sourceforge.net/)
+* [Ddrescue - GNU Project - Free Software Foundation (FSF)](https://www.gnu.org/software/ddrescue/)
+* [Boot-Repair in Launchpad](https://launchpad.net/boot-repair)
+* [PartedMagic - Partitioning, Cloning, Rescue, and Erasing.](https://partedmagic.com/)
  
