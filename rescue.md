@@ -2,6 +2,7 @@
 - [Top Linux distros for computer repair | Opensource.com](https://opensource.com/life/15/2/five-specialized-linux-distributions-computer-repair)
 - [How to explore Linux with a flash drive | Opensource.com](https://opensource.com/life/14/10/test-drive-linux-nothing-flash-drive)
 - [5 System Rescue Boot Discs based on Windows PE • Raymond.CC](https://www.raymond.cc/blog/5-system-rescue-boot-disc-based-on-windows-pe/)
+- [Comprehensive List of 26 Bootable Antivirus Rescue CDs for Offline Scanning • Raymond.CC](https://www.raymond.cc/blog/13-antivirus-rescue-cds-software-compared-in-search-for-the-best-rescue-disk/)
 
 ---
 
