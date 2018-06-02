@@ -3,6 +3,7 @@
 - [How to explore Linux with a flash drive | Opensource.com](https://opensource.com/life/14/10/test-drive-linux-nothing-flash-drive)
 
 ---
+a nice list, [LiveCDs – smartmontools](https://www.smartmontools.org/wiki/LiveCDs)
 
 * [Clonezilla - About](https://clonezilla.org/)
 * [SystemRescueCd - System Rescue Cd Homepage](http://www.system-rescue-cd.org/)
