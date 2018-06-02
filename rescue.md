@@ -7,6 +7,7 @@ two nice lists:
 - [LiveCDs – smartmontools](https://www.smartmontools.org/wiki/LiveCDs)
 - [List of live CDs - Wikipedia](https://en.wikipedia.org/wiki/List_of_live_CDs)
 
+some distros that i make use of:
 * [Clonezilla - About](https://clonezilla.org/)
 * [SystemRescueCd - System Rescue Cd Homepage](http://www.system-rescue-cd.org/)
 * [Ultimate Boot CD - Overview](http://www.ultimatebootcd.com/)
