@@ -1,8 +1,10 @@
 # rescue distros
 - [Top Linux distros for computer repair | Opensource.com](https://opensource.com/life/15/2/five-specialized-linux-distributions-computer-repair)
 - [How to explore Linux with a flash drive | Opensource.com](https://opensource.com/life/14/10/test-drive-linux-nothing-flash-drive)
+- [5 System Rescue Boot Discs based on Windows PE • Raymond.CC](https://www.raymond.cc/blog/5-system-rescue-boot-disc-based-on-windows-pe/)
 
 ---
+
 three nice lists:
 - [The LiveCD List · The LiveCD List](http://livecdlist.com/)
 - [LiveCDs – smartmontools](https://www.smartmontools.org/wiki/LiveCDs)
