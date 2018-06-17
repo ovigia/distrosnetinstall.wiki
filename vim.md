@@ -80,3 +80,11 @@ au BufNewFile,BufRead *.m2,*.DEF,*.MOD,*.md,*.mi setf modula2
 ```
 set vi:filetype=markdown
 ```
+* [Using Vim for writing Prose | Terminally Incoherent](http://www.terminally-incoherent.com/blog/2013/06/17/using-vim-for-writing-prose/)
+
+>These are the settings I typically recommend you set up when working with text documents:
+```
+setlocal formatoptions=ant
+setlocal textwidth=80
+setlocal wrapmargin=0
+```
