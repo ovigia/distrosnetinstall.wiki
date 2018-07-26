@@ -3,6 +3,7 @@
 [![bunsenlabs sid](https://orig00.deviantart.net/7a85/f/2015/305/7/7/in_the_fog_by_irenegr-d9f88uv.png)](https://irenegr.deviantart.com/art/In-the-fog-569774551)
 
 ## índice
+* [links](#links)
 * [rice](#rice)
 * [i3blocks](#i3blocks)
 * [tint2](#tint2)
@@ -15,6 +16,17 @@
 * [ssh](#ssh)
 * [vim](#vim)
 
+
+
+
+
+
+#### links
+* [Linux security tools (top 100) - Linux Security Expert](https://linuxsecurity.expert/security-tools/top-100/)
+* [80 Linux Monitoring Tools for SysAdmins - Server Density Blog](https://blog.serverdensity.com/80-linux-monitoring-tools-know/)
+* [Kali Linux Tools Listing | Penetration Testing Tools](https://tools.kali.org/tools-listing)
++ [The Best Network Tools to manage your network: all details](https://blog.pandorafms.org/network-tools/)
++ [Cool, but obscure unix tools :: Software architect Kristof Kovacs](https://kkovacs.eu/cool-but-obscure-unix-tools)
 
 
 
