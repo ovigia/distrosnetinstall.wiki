@@ -4,3 +4,5 @@ página dedicada às distros de hacking, [Kali Linux | Penetration Testing and E
 ### links
 * [LionSec/katoolin: Automatically install all Kali linux tools](https://github.com/LionSec/katoolin)
 * [HackerSploit - YouTube](https://www.youtube.com/channel/UC0ZTPkdxlAKf-V33tqXwi3Q)
+* [How to Monitor a Network in Real-Time - Shodan Help Center](https://help.shodan.io/guides/how-to-monitor-network)
+* 
