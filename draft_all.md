@@ -1,6 +1,12 @@
 # draft all
 info que vou descobrindo, enquanto não coloco nas páginas correctas.
 
+```
+#cat /etc/debian_version
+#lsb_release -a
+#cat /etc/issue
+```
+
 [DebianTesting - Debian Wiki](https://wiki.debian.org/DebianTesting) `muito **importante**, explica como se deve usar a testing
 
 >How Debian Testing Works
@@ -44,6 +50,10 @@ apt install network-manager
 
 [virtualization - Is there something like "VirtualBox Guest Additions" for QEMU/KVM? - Ask Ubuntu](https://askubuntu.com/questions/819773/is-there-something-like-virtualbox-guest-additions-for-qemu-kvm)
 
+[Download SPICE](https://www.spice-space.org/download.html)
+
+[How to direct-install Debian SID rolling release using mini.iso (w/ screenshots)](https://haydenjames.io/direct-install-debian-sid-rolling-release-using-mini-iso-w-screenshots/)
+>
 
 
 
