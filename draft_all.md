@@ -76,13 +76,24 @@ apt install network-manager
 [Building a Custom Linux Environment With Openbox | John Ramsden](https://ramsdenj.com/2016/03/28/building-a-custom-linux-environment-with-openbox.html) `excelente distroinstall101`
 
 [Openbox guide | urukrama's weblog](https://urukrama.wordpress.com/openbox-guide/) `mother of all manuals`
+>[Openbox FAQ | urukrama's weblog](https://urukrama.wordpress.com/openbox-faq/)
 
 [Openbox](http://openbox.org/wiki/Main_Page)
 
 [Openbox - Wikipedia](https://en.wikipedia.org/wiki/Openbox)
 
-
 [Openbox - ArchWiki](https://wiki.archlinux.org/index.php/openbox)
+
+[Motho ke motho ka botho | K.Mandla's blog of Linux experiences](https://kmandla.wordpress.com/) `cli apps`
+>[Inconsolation | Adventures with lightweight and minimalist software for Linux](https://inconsolation.wordpress.com/)
+
+[Openbox - Community Help Wiki](https://help.ubuntu.com/community/Openbox)
+
+[agarrharr/awesome-cli-apps: 🖥 📊 🕹 🛠 A curated list of command line apps](https://github.com/agarrharr/awesome-cli-apps) `cli apps`
+
+[herrbischoff/awesome-command-line-apps: Use your terminal shell to do awesome things.](https://github.com/herrbischoff/awesome-command-line-apps) `cli apps`
+
+[Best Command Line Apps [GNU/Linux]? : commandline](https://www.reddit.com/r/commandline/comments/1ccvyb/best_command_line_apps_gnulinux/) `cli apps`
 
 
 
