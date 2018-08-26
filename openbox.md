@@ -13,3 +13,16 @@ colocar a saida para o arquivo: /root/wpa.conf
 wpa_supplicant -Dwext -i[interfaceWifi] -c/root/wpa.conf 
 
 `dhclient [interfaceWifi]`
+
+Como root: 
+
+`apt install openbox obconf obmenu lxterminal leafpad apt install pcmanfm tint2 nitrogen xinit
+
+Criar arquivo /home/usuario/.xinitrc 
+
+`#!/bin/bash
+exec openbox-session`
+
+Iniciar o openbox
+
+`startx`
