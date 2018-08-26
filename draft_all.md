@@ -95,6 +95,17 @@ apt install network-manager
 
 [Best Command Line Apps [GNU/Linux]? : commandline](https://www.reddit.com/r/commandline/comments/1ccvyb/best_command_line_apps_gnulinux/) `cli apps`
 
+[herrbischoff/awesome-command-line-apps: Use your terminal shell to do awesome things.](https://github.com/herrbischoff/awesome-command-line-apps) `cli apps`
+
+[sindresorhus/awesome: Curated list of awesome lists](https://github.com/sindresorhus/awesome)
+
+[LinuxCommand.org: Learn the Linux command line. Write shell scripts.](http://linuxcommand.org/index.php)
+>[LinuxCommand.org: Tips, News And Rants: All-Text Linux Workstation](https://lcorg.blogspot.com/search/label/All-Text%20Linux%20Workstation)
+>[LinuxCommand.org: Power Terminals](http://linuxcommand.org/lc3_adv_powerterm.php)
+
+[GitHub does dotfiles - dotfiles.github.io](https://dotfiles.github.io/)
+
+
 
 
 
