@@ -3,7 +3,7 @@
 
 Lista de comandos: **** PARA CONFIGURAR WIFI COM WPA ****
 
-Com o cabo conectado inicie sua maquina. Teste a conexão e faça a instalação do pacote: 
+Com o cabo conectado inicie sua maquina. Teste a conexão e faça a instalação do pacote:  
 `apt install isc-dhcp-client`
 
 wpa_passphrase [ssid] [password] 
