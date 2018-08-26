@@ -16,8 +16,22 @@ Packages from Debian Unstable enter the next-stable testing distribution automat
 [Welcome | Xebian – a Debian based distro](https://xebian.org/)
 >The goal of this project is to make an Xfce Debian based system that is much like Xubuntu.
 
+[Shimmer Project](https://shimmerproject.org/)
+>A collective founded in 2009 to make Open Source beautiful.
 
 [List of Debian rolling release distributions - PCsuggest](https://www.pcsuggest.com/debian-rolling-release-distribution-list/)
+
+[Debian minimal install guide step by step](https://www.pcsuggest.com/debian-minimal-install-guide/)
+```
+apt install sudo
+
+usermod -aG sudo user_name
+
+sudo apt install firmware-linux firmware-linux-free firmware-linux-nonfree
+
+apt install network-manager
+```
+
 
 
 
