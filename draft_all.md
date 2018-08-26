@@ -105,6 +105,10 @@ apt install network-manager
 
 [GitHub does dotfiles - dotfiles.github.io](https://dotfiles.github.io/)
 
+[DotShare.it](http://dotshare.it/)
+
+[All commands](https://www.commandlinefu.com/commands/browse)
+
 
 
 
