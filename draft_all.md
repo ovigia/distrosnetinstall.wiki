@@ -52,9 +52,12 @@ apt install network-manager
 
 [Download SPICE](https://www.spice-space.org/download.html)
 
-[How to direct-install Debian SID rolling release using mini.iso (w/ screenshots)](https://haydenjames.io/direct-install-debian-sid-rolling-release-using-mini-iso-w-screenshots/)
->
+[How to direct-install Debian SID rolling release using mini.iso (w/ screenshots)](https://haydenjames.io/direct-install-debian-sid-rolling-release-using-mini-iso-w-screenshots/); [DebianUnstable - Debian Wiki](https://wiki.debian.org/DebianUnstable)
+>[mini.iso](http://ftp.debian.org/debian/dists/sid/main/installer-amd64/current/images/netboot/)
 
+>[Index of /daily-images/amd64/daily/netboot](https://d-i.debian.org/daily-images/amd64/daily/netboot/)
+
+[Openbox - Debian Wiki](https://wiki.debian.org/Openbox) `boa info`
 
 
 
