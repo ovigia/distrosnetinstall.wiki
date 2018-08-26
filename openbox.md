@@ -20,8 +20,10 @@ Como root:
 
 Criar arquivo /home/usuario/.xinitrc 
 
-`#!/bin/bash  
-exec openbox-session`
+```
+#!/bin/bash  
+exec openbox-session
+```
 
 Iniciar o openbox
 
