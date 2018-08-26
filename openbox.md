@@ -1,7 +1,7 @@
 # openbox
 
 
-Lista de comandos: **** PARA CONFIGURAR WIFI COM WPA ****
+### Lista de comandos: **** PARA CONFIGURAR WIFI COM WPA ****
 
 Com o cabo conectado inicie sua maquina. Teste a conexão e faça a instalação do pacote:  
 `apt install isc-dhcp-client`
@@ -25,6 +25,10 @@ Criar arquivo /home/usuario/.xinitrc
 exec openbox-session
 ```
 
-Iniciar o openbox
+### Iniciar o openbox
 
 `startx`
+
+#### Aparencia 
+
+`apt install lxappearance gnome-backgrounds apt install compton`
