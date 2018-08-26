@@ -109,7 +109,7 @@ apt install network-manager
 
 [DotShare.it](http://dotshare.it/)
 
-[All commands](https://www.commandlinefu.com/commands/browse)
+[commandlinefu - All commands](https://www.commandlinefu.com/commands/browse)
 
 [apt-get, aptitude, … pick the right Debian package manager for you](https://raphaelhertzog.com/2011/06/20/apt-get-aptitude-%e2%80%a6-pick-the-right-debian-package-manager-for-you/) `importante`
 >It used to be annoying when apt-get did not track which packages were automatically installed while aptitude did, but now that both packages share this list, there’s no reason to avoid switching back and forth.
