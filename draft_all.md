@@ -6,6 +6,7 @@ info que vou descobrindo, enquanto não coloco nas páginas correctas.
 #lsb_release -a
 #cat /etc/issue
 ```
+![](https://leblogdolivyeahh.files.wordpress.com/2017/09/2017-09-17-1505640845_1600x900_scrot.png)
 
 [DebianTesting - Debian Wiki](https://wiki.debian.org/DebianTesting) `muito **importante**, explica como se deve usar a testing
 
@@ -70,7 +71,8 @@ apt install network-manager
 
 >Based on my experience, **xbacklight doesn’t work with systemd.**
 
-
+[NoDE: Debian Sid+Openbox | le blog d'Olivyeahh](https://leblogdolivyeahh.wordpress.com/2017/09/17/node-debian-sidopenbox/)
+>
 
 
 
