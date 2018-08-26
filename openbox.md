@@ -35,4 +35,28 @@ exec openbox-session
 
 ### Criar arquivo /home/usuario/.config/openbox/autostart.sh
 
-`nitrogen --restore & tint2 & compton &`
+```
+nitrogen --restore &
+tint2 &
+compton &
+```
+### Para audio:
+
+`apt install pulseaudio pavucontrol`
+
+### Para controle do wifi:
+
+`apt install wicd*`
+
+### Arquivos de conf do Openbox
+
+**Atalhos e mais algumas coisinhas...**
+>/home/usuario/.config/openbox/rc.xml  
+
+**Controle do Menu do OpenBox**
+>/home/usuario/.config/openbox/menu.xml 
+
+
+
+
+
