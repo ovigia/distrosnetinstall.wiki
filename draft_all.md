@@ -32,6 +32,18 @@ sudo apt install firmware-linux firmware-linux-free firmware-linux-nonfree
 apt install network-manager
 ```
 
+[4.2. Installing, Step by Step](https://debian-handbook.info/browse/stable/sect.installation-steps.html)
+
+[debian/installing.md at master · konklone/debian](https://github.com/konklone/debian/blob/master/installing.md)
+
+[GettingHelpOnIrc - Debian Wiki](https://wiki.debian.org/GettingHelpOnIrc)
+
+[Improve Font Rendering on Debian 8 By Installing Infinality and Ubuntu Fonts - LinuxBabe](https://www.linuxbabe.com/desktop-linux/improve-font-rendering-on-debian-8-by-install-infinality-and-google-fonts) `será que ainda é preciso esta configuração?`
+
+[How to install a Debian 9 (Stretch) Minimal Server - Page 2 - Page 2](https://www.howtoforge.com/tutorial/debian-minimal-server/2/)
+
+[virtualization - Is there something like "VirtualBox Guest Additions" for QEMU/KVM? - Ask Ubuntu](https://askubuntu.com/questions/819773/is-there-something-like-virtualbox-guest-additions-for-qemu-kvm)
+
 
 
 
