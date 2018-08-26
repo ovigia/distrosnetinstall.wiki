@@ -31,4 +31,8 @@ exec openbox-session
 
 #### Aparencia 
 
-`apt install lxappearance gnome-backgrounds apt install compton`
+`apt install lxappearance gnome-backgrounds compton`
+
+### Criar arquivo /home/usuario/.config/openbox/autostart.sh
+
+`nitrogen --restore & tint2 & compton &`
