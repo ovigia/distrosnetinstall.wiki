@@ -72,7 +72,21 @@ apt install network-manager
 >Based on my experience, **xbacklight doesn’t work with systemd.**
 
 [NoDE: Debian Sid+Openbox | le blog d'Olivyeahh](https://leblogdolivyeahh.wordpress.com/2017/09/17/node-debian-sidopenbox/)
->
+
+[Building a Custom Linux Environment With Openbox | John Ramsden](https://ramsdenj.com/2016/03/28/building-a-custom-linux-environment-with-openbox.html) `excelente distroinstall101`
+
+[Openbox guide | urukrama's weblog](https://urukrama.wordpress.com/openbox-guide/) `mother of all manuals`
+
+[Openbox](http://openbox.org/wiki/Main_Page)
+
+[Openbox - Wikipedia](https://en.wikipedia.org/wiki/Openbox)
+
+
+[Openbox - ArchWiki](https://wiki.archlinux.org/index.php/openbox)
+
+
+
+
 
 
 
