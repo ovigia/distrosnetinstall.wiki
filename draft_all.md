@@ -59,7 +59,16 @@ apt install network-manager
 
 [Openbox - Debian Wiki](https://wiki.debian.org/Openbox) `boa info`
 
+[How to assemble a fast and minimal Debian Desktop using Openbox](https://prahladyeri.com/blog/2016/02/minimal-debian-desktop-setup.html)
+```
+ apt-get install network-manager
+ apt-get install xorg openbox xdm
+ apt-get install xbacklight pcmanfm lxappearance lxpanel gmrun gnome-terminal
+```
+>To make the panel automatically show up, add this to ~/.config/openbox/autostart file using nano or vim editors:
+`lxpanel &`
 
+>Based on my experience, **xbacklight doesn’t work with systemd.**
 
 
 
