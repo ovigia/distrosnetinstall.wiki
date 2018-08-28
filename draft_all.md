@@ -150,10 +150,17 @@ apt install network-manager
 >[Kali sources.list Repositories | Kali Linux](https://docs.kali.org/general-use/kali-linux-sources-list-repositories)  
 >[09. The Kali Linux Dojo | Kali Linux](https://docs.kali.org/category/kali-dojo)  
 
-
->[DebianUnstable - Debian Wiki](https://wiki.debian.org/DebianUnstable#What_are_some_best_practices_for_testing.2Fsid_users.3F)
-
+>[DebianUnstable - Debian Wiki](https://wiki.debian.org/DebianUnstable#What_are_some_best_practices_for_testing.2Fsid_users.3F)  
 >[Referências Debian](https://www.debian.org/doc/manuals/debian-reference/)
+>[Debian Policy Manual — Debian Policy Manual v4.2.1.0](https://www.debian.org/doc/debian-policy/)  
+
+[Ubuntu/ForDebianDevelopers - Ubuntu Wiki](https://wiki.ubuntu.com/Ubuntu/ForDebianDevelopers#Licensing)
+
+[Debian Sid based distros - - Other Distributions/OS - ArchLabs Linux](https://forum.archlabslinux.com/t/debian-sid-based-distros/205)
+
+[VSIDO Changes Area](http://vsido.org/index.php?topic=1021.0)
+>[New Test ISO's](http://vsido.org/index.php?topic=1136.0)
+
 
 
 
