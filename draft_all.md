@@ -149,6 +149,8 @@ apt install network-manager
 >[Kali's Relationship With Debian | Kali Linux](https://docs.kali.org/policy/kali-linux-relationship-with-debian)  
 >[Kali sources.list Repositories | Kali Linux](https://docs.kali.org/general-use/kali-linux-sources-list-repositories)  
 >[09. The Kali Linux Dojo | Kali Linux](https://docs.kali.org/category/kali-dojo)  
+>[Kali Linux Mini ISO Install | Kali Linux](https://docs.kali.org/installation/kali-linux-network-mini-iso-install)  
+>[Kali Linux - Penetration Testing Distribution - Documentation](https://docs.kali.org/?cat_ID=3)
 
 >[DebianUnstable - Debian Wiki](https://wiki.debian.org/DebianUnstable#What_are_some_best_practices_for_testing.2Fsid_users.3F)  
 >[Referências Debian](https://www.debian.org/doc/manuals/debian-reference/)
@@ -160,6 +162,12 @@ apt install network-manager
 
 [VSIDO Changes Area](http://vsido.org/index.php?topic=1021.0)
 >[New Test ISO's](http://vsido.org/index.php?topic=1136.0)
+
+[news.siduction.org](https://news.siduction.org/)
+>[Siduction Forum - Index](https://forum.siduction.org/)  
+>[Upgrade Warnings (DE / EN)](https://forum.siduction.org/index.php?board=22.0)  
+>[Siduction News (EN)](https://forum.siduction.org/index.php?board=21.0)
+
 
 
 
