@@ -146,9 +146,14 @@ apt install network-manager
 [Kali Linux non-root install w/ screenshots](https://haydenjames.io/kali-linux-non-root-install-screenshots/) `interessante`
 >This guide will walk you through the non-root install of Kali Linux (rolling) without the penetration testing tools. This is suited for users who are looking to use Kali Linux daily. Similar to Debian Testing but managed and maintained by the Kali Linux team. A rolling release of Debian via a single Kali repo. On first boot you will login with your_username. I’ve found Kali’s rolling Linux distro a most stable distro and with endless packages available making it very convenient. I’ll post some screenshots at the very end of my lightly customized Kali Linux + Gnome desktop.
 
+>[Kali's Relationship With Debian | Kali Linux](https://docs.kali.org/policy/kali-linux-relationship-with-debian)  
+>[Kali sources.list Repositories | Kali Linux](https://docs.kali.org/general-use/kali-linux-sources-list-repositories)  
+>[09. The Kali Linux Dojo | Kali Linux](https://docs.kali.org/category/kali-dojo)  
+
+
 >[DebianUnstable - Debian Wiki](https://wiki.debian.org/DebianUnstable#What_are_some_best_practices_for_testing.2Fsid_users.3F)
 
->
+>[Referências Debian](https://www.debian.org/doc/manuals/debian-reference/)
 
 
 
