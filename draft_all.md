@@ -118,8 +118,27 @@ apt install network-manager
 
 >On the opposite for regular upgrades in unstable (or testing), I would recommend “aptitude safe-upgrade“. It does a better job than apt-get at keeping on hold packages which are temporarily broken due to some not yet finished changes while still installing new packages when required. With aptitude it’s also possible to tweak dynamically the suggested operations while apt-get doesn’t allow this. And aptitude’s command line is probably more consistent: with apt-get you have to switch between apt-get and apt-cache depending on the operation that you want to do, aptitude on the other hand does everything by itself.
 
+[DateTime - Debian Wiki](https://wiki.debian.org/DateTime)
+>To see the time in the UTC timezone, use the command date --utc (or shorthand date -u). 
 
+>To write the current system time to the hardware clock so that it can be recovered on subsequent restarts of the system, correct the system time as above, then use the command hwclock --systohc to save it to hardware 
 
+>Modern Debian releases (2.2 and onwards) automatically saves the system time to hardware clock on proper shutdowns, and sets the system clock from hardware clock when it boots up. This is done by the script /etc/init.d/hwclock.sh.
+
+[How to update Debian or Ubuntu Linux containers (lxc) VM - nixCraft](https://www.cyberciti.biz/faq/how-to-update-debian-or-ubuntu-linux-containers-lxc/)
+
+[What is the command to update time and date from internet - Ask Ubuntu](https://askubuntu.com/questions/81293/what-is-the-command-to-update-time-and-date-from-internet)
+>[official source](https://help.ubuntu.com/lts/serverguide/NTP.html)
+
+```
+Instead do this to force the sync to happen now:
+
+sudo timedatectl set-ntp off
+
+followed by:
+
+sudo timedatectl set-ntp on
+```
 
 
 
