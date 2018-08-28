@@ -1,6 +1,8 @@
 # draft all
 info que vou descobrindo, enquanto não coloco nas páginas correctas.
 
+**[Debian -- Razões para Escolher o Debian](https://www.debian.org/intro/why_debian)**
+
 ```
 #cat /etc/debian_version
 #lsb_release -a
@@ -130,18 +132,23 @@ apt install network-manager
 [What is the command to update time and date from internet - Ask Ubuntu](https://askubuntu.com/questions/81293/what-is-the-command-to-update-time-and-date-from-internet)
 >[official source](https://help.ubuntu.com/lts/serverguide/NTP.html)
 
-```
-Instead do this to force the sync to happen now:
+>Instead do this to force the sync to happen now:
+`sudo timedatectl set-ntp off`
 
-sudo timedatectl set-ntp off
+>followed by:
+`sudo timedatectl set-ntp on`
 
-followed by:
+[aptosid Manuals - Welcome](http://manual.aptosid.com/en/welcome-en.htm) `meio desactualizado mas interessante`
+>[aptosid Manuals - APT-Guide](http://manual.aptosid.com/en/sys-admin-apt-en.htm#apt-cook)
 
-sudo timedatectl set-ntp on
-```
+[How to direct-install Debian SID rolling release using mini.iso (w/ screenshots)](https://haydenjames.io/direct-install-debian-sid-rolling-release-using-mini-iso-w-screenshots/) `boas dicas`
 
+[Kali Linux non-root install w/ screenshots](https://haydenjames.io/kali-linux-non-root-install-screenshots/) `interessante`
+>This guide will walk you through the non-root install of Kali Linux (rolling) without the penetration testing tools. This is suited for users who are looking to use Kali Linux daily. Similar to Debian Testing but managed and maintained by the Kali Linux team. A rolling release of Debian via a single Kali repo. On first boot you will login with your_username. I’ve found Kali’s rolling Linux distro a most stable distro and with endless packages available making it very convenient. I’ll post some screenshots at the very end of my lightly customized Kali Linux + Gnome desktop.
 
+>[DebianUnstable - Debian Wiki](https://wiki.debian.org/DebianUnstable#What_are_some_best_practices_for_testing.2Fsid_users.3F)
 
+>
 
 
 
