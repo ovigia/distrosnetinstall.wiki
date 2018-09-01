@@ -195,7 +195,10 @@ apt install network-manager
 
 [DistroWatch.com: Put the fun back into computing. Use Linux, BSD.](https://distrowatch.com/weekly.php?issue=20160314#tips) `como verificar ISOs usando gnupg etc`
 
+[DistroWatch.com: heads](https://distrowatch.com/table.php?distribution=heads)
+>heads is a privacy-focused Linux distribution designed to make it easy for users to access the Internet anonymously using the Tor network. heads is based on Devuan and features only free (libre) software. The Linux kernel has had non-free blobs removed.
 
+[(41) Hacking Wi-Fi in Seconds with Airgeddon & Parrot Security OS - YouTube](https://www.youtube.com/watch?v=ejTPWPGP0GA)
 
 
 
