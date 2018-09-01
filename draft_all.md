@@ -12,6 +12,13 @@ info que vou descobrindo, enquanto não coloco nas páginas correctas.
 
 [DebianTesting - Debian Wiki](https://wiki.debian.org/DebianTesting) `muito **importante**, explica como se deve usar a testing
 
+As mega tools para lidar com as versões **testing** e **unstable** da Debian e derivadas desde que 100% compatíveis, como a [Kali Linux | Penetration Testing and Ethical Hacking Linux Distribution](https://www.kali.org/) ou [Parrot Project - The best choice for security experts, developers and crypto-addicted people.](https://www.parrotsec.org/index.php).
+
+* [inxi smxi sgfxi svmi rbxi :: home page](https://smxi.org/)
+* [smxi](https://github.com/smxi)
+* [antiX-FAQ Guide to smxi](https://download.tuxfamily.org/antix/docs-antiX-17/FAQ/smxi.html)
+* [Guide to smxi/sgfxi/inxi | MX Community](https://mxlinux.org/wiki/antix-faqs-applications/guide-smxisgfxiinxi)
+
 >How Debian Testing Works
 Packages from Debian Unstable enter the next-stable testing distribution automatically, when a list of requirements is fulfilled:
 
