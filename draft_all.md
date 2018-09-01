@@ -16,7 +16,9 @@ info que vou descobrindo, enquanto não coloco nas páginas correctas.
 * [FrontPage - Debian Wiki](https://wiki.debian.org/)
 * [Debian -- Documentação](https://www.debian.org/doc/)
 * [Debian -- Documentation](https://www.debian.org/doc/index.en.html)
-
+* [Cartão de Referência Debian - refcard.pt_BR.pdf](https://www.debian.org/doc/manuals/refcard/refcard.pt_BR.pdf)
+* [Debian -- Debian Developers' Manuals](https://www.debian.org/doc/devel-manuals.en.html)
+* 
 
 As mega tools para lidar com as versões **testing** e **unstable** da Debian e derivadas desde que 100% compatíveis, como a [Kali Linux | Penetration Testing and Ethical Hacking Linux Distribution](https://www.kali.org/) ou [Parrot Project - The best choice for security experts, developers and crypto-addicted people.](https://www.parrotsec.org/index.php).
 
@@ -190,6 +192,8 @@ apt install network-manager
 ![](https://2.bp.blogspot.com/-DYWH3IZubRI/TrmFBPxmyEI/AAAAAAAAAAA/nBGoP3U3ae4/s320/terminator-mad.png)
 
 [Parrot Project - virtualbox-guest-additions](https://docs.parrotsec.org/doku.php/virtualbox-guest-additions) `muito bom`
+
+[DistroWatch.com: Put the fun back into computing. Use Linux, BSD.](https://distrowatch.com/weekly.php?issue=20160314#tips) `como verificar ISOs usando gnupg etc`
 
 
 
