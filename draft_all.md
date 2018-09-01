@@ -1,6 +1,8 @@
 # draft all
 info que vou descobrindo, enquanto não coloco nas páginas correctas.
 
+[DistroWatch.com: Put the fun back into computing. Use Linux, BSD.](https://distrowatch.com/)
+
 **[Debian -- Razões para Escolher o Debian](https://www.debian.org/intro/why_debian)**
 
 ```
@@ -10,7 +12,11 @@ info que vou descobrindo, enquanto não coloco nas páginas correctas.
 ```
 ![](https://leblogdolivyeahh.files.wordpress.com/2017/09/2017-09-17-1505640845_1600x900_scrot.png)
 
-[DebianTesting - Debian Wiki](https://wiki.debian.org/DebianTesting) `muito **importante**, explica como se deve usar a testing
+* [DebianTesting - Debian Wiki](https://wiki.debian.org/DebianTesting) `muito **importante**, explica como se deve usar a testing
+* [FrontPage - Debian Wiki](https://wiki.debian.org/)
+* [Debian -- Documentação](https://www.debian.org/doc/)
+* [Debian -- Documentation](https://www.debian.org/doc/index.en.html)
+
 
 As mega tools para lidar com as versões **testing** e **unstable** da Debian e derivadas desde que 100% compatíveis, como a [Kali Linux | Penetration Testing and Ethical Hacking Linux Distribution](https://www.kali.org/) ou [Parrot Project - The best choice for security experts, developers and crypto-addicted people.](https://www.parrotsec.org/index.php).
 
@@ -175,8 +181,15 @@ apt install network-manager
 >[Upgrade Warnings (DE / EN)](https://forum.siduction.org/index.php?board=22.0)  
 >[Siduction News (EN)](https://forum.siduction.org/index.php?board=21.0)
 
-[Getting Started — Terminator 1.0 alpha documentation](file:///usr/share/doc/terminator/html/gettingstarted.html#the-scrollbar-and-scrollback-buffer)
-![](file:///usr/share/doc/terminator/html/_images/window_breakdown.png)
+* [List of terminal emulators - Wikipedia](https://en.wikipedia.org/wiki/List_of_terminal_emulators)
+* [List of applications - ArchWiki](https://wiki.archlinux.org/index.php/List_of_applications#Terminal_emulators)
+
+
+[Introduction | Terminator](https://gnometerminator.blogspot.com/p/introduction.html)
+
+![](https://2.bp.blogspot.com/-DYWH3IZubRI/TrmFBPxmyEI/AAAAAAAAAAA/nBGoP3U3ae4/s320/terminator-mad.png)
+
+[Parrot Project - virtualbox-guest-additions](https://docs.parrotsec.org/doku.php/virtualbox-guest-additions) `muito bom`
 
 
 
