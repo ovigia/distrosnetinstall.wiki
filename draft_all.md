@@ -175,7 +175,8 @@ apt install network-manager
 >[Upgrade Warnings (DE / EN)](https://forum.siduction.org/index.php?board=22.0)  
 >[Siduction News (EN)](https://forum.siduction.org/index.php?board=21.0)
 
-
+[Getting Started — Terminator 1.0 alpha documentation](file:///usr/share/doc/terminator/html/gettingstarted.html#the-scrollbar-and-scrollback-buffer)
+![](file:///usr/share/doc/terminator/html/_images/window_breakdown.png)
 
 
 
