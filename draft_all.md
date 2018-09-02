@@ -223,7 +223,9 @@ network.protocol-handler.warn-external.ftp
 [Tracking sid breakage / Help & Support (Other) / BunsenLabs Linux Forums](https://forums.bunsenlabs.org/viewtopic.php?id=4743)
 >[dist-upgrade helium to sid (unofficial) / BL & General Linux Discussion / BunsenLabs Linux Forums](https://forums.bunsenlabs.org/viewtopic.php?id=4741)
 >[Help / BunsenLabs Linux Forums](https://forums.bunsenlabs.org/help.php#bbcode)
->
+>[ovigia (ovigia) - mrneilypops](https://scrot.moe/ovigia) `scrot images para forum etc, tipo pastebin`
+
+
 
 
 
