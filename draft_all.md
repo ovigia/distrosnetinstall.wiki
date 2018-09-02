@@ -18,6 +18,8 @@ info que vou descobrindo, enquanto não coloco nas páginas correctas.
 * [Debian -- Documentation](https://www.debian.org/doc/index.en.html)
 * [Cartão de Referência Debian - refcard.pt_BR.pdf](https://www.debian.org/doc/manuals/refcard/refcard.pt_BR.pdf)
 * [Debian -- Debian Developers' Manuals](https://www.debian.org/doc/devel-manuals.en.html)
+* [FreedomBox/Manual - Debian Wiki](https://wiki.debian.org/FreedomBox/Manual)
+* [FreedomBox/Hardware/VirtualBox - Debian Wiki](https://wiki.debian.org/FreedomBox/Hardware/VirtualBox)
 * 
 
 As mega tools para lidar com as versões **testing** e **unstable** da Debian e derivadas desde que 100% compatíveis, como a [Kali Linux | Penetration Testing and Ethical Hacking Linux Distribution](https://www.kali.org/) ou [Parrot Project - The best choice for security experts, developers and crypto-addicted people.](https://www.parrotsec.org/index.php).
