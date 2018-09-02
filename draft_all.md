@@ -20,7 +20,8 @@ info que vou descobrindo, enquanto não coloco nas páginas correctas.
 * [Debian -- Debian Developers' Manuals](https://www.debian.org/doc/devel-manuals.en.html)
 * [FreedomBox/Manual - Debian Wiki](https://wiki.debian.org/FreedomBox/Manual)
 * [FreedomBox/Hardware/VirtualBox - Debian Wiki](https://wiki.debian.org/FreedomBox/Hardware/VirtualBox)
-* 
+`VBoxManage guestproperty enumerate freedombox`
+* [Chapter 6. Virtual networking](https://www.virtualbox.org/manual/ch06.html)
 
 As mega tools para lidar com as versões **testing** e **unstable** da Debian e derivadas desde que 100% compatíveis, como a [Kali Linux | Penetration Testing and Ethical Hacking Linux Distribution](https://www.kali.org/) ou [Parrot Project - The best choice for security experts, developers and crypto-addicted people.](https://www.parrotsec.org/index.php).
 
