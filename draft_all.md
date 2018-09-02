@@ -26,6 +26,10 @@ info que vou descobrindo, enquanto não coloco nas páginas correctas.
 * [Chapter 6. Virtual networking](https://www.virtualbox.org/manual/ch06.html)
 * [Debian Pastezone](https://paste.debian.net/)
 * [mrneilypops - scrot and wall host!](https://scrot.moe/)
+* [Tracking sid breakage / Help & Support (Other) / BunsenLabs Linux Forums](https://forums.bunsenlabs.org/viewtopic.php?pid=76063#p76063)
+* [dist-upgrade helium to sid (unofficial) / BL & General Linux Discussion / BunsenLabs Linux Forums](https://forums.bunsenlabs.org/viewtopic.php?id=4741)
+* [Stuff that rocks | suckless.org software that sucks less](https://suckless.org/rocks/)
+* [Careful with systemd update](https://forum.siduction.org/index.php?topic=7222.0)
 
 As mega tools para lidar com as versões **testing** e **unstable** da Debian e derivadas desde que 100% compatíveis, como a [Kali Linux | Penetration Testing and Ethical Hacking Linux Distribution](https://www.kali.org/) ou [Parrot Project - The best choice for security experts, developers and crypto-addicted people.](https://www.parrotsec.org/index.php).
 
@@ -51,6 +55,8 @@ Packages from Debian Unstable enter the next-stable testing distribution automat
 >A collective founded in 2009 to make Open Source beautiful.
 
 [List of Debian rolling release distributions - PCsuggest](https://www.pcsuggest.com/debian-rolling-release-distribution-list/)
+
+[grml.org - Debian Live system / CD for sysadmins and texttool-users](https://grml.org/)
 
 [Debian minimal install guide step by step](https://www.pcsuggest.com/debian-minimal-install-guide/)
 ```
