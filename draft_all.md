@@ -18,6 +18,8 @@ info que vou descobrindo, enquanto não coloco nas páginas correctas.
 * [Debian -- Documentation](https://www.debian.org/doc/index.en.html)
 * [Cartão de Referência Debian - refcard.pt_BR.pdf](https://www.debian.org/doc/manuals/refcard/refcard.pt_BR.pdf)
 * [Debian -- Debian Developers' Manuals](https://www.debian.org/doc/devel-manuals.en.html)
+* [Transition tracker](https://release.debian.org/transitions/)
+* [Debian QA: dose tools](https://qa.debian.org/dose/debcheck.html)
 * [FreedomBox/Manual - Debian Wiki](https://wiki.debian.org/FreedomBox/Manual)
 * [FreedomBox/Hardware/VirtualBox - Debian Wiki](https://wiki.debian.org/FreedomBox/Hardware/VirtualBox)  
 `VBoxManage guestproperty enumerate freedombox`
