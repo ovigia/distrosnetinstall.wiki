@@ -48,8 +48,11 @@ página dedicada a tools de backup, como o rsync
 
 
 ### comandos
+```
+rsync -avvzh -P --progress --stats --exclude '.cache' --exclude 'software' --include 'myscripts' --include 'outros' --include 'mysecrets' --include 'msys' --include 'lssecfixes' . /run/media/ptcpt072/bak2/ibm-t470-rhel7x/
+```
 
-`rsync -avvzh -P --progress --stats --exclude '.cache' --exclude 'software' --include 'myscripts' --include 'outros' --include 'mysecrets' --include 'msys' --include 'lssecfixes' . /run/media/ptcpt072/bak2/ibm-t470-rhel7x/`
+
 
 
 
