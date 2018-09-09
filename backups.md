@@ -40,7 +40,19 @@ página dedicada a tools de backup, como o rsync
 
 >**`--delete`** will delete files at the target (destination), if they do not exist in the source. This means you will always keep an up to date list of files and the source and destination will match, plus the destination will not slowly grow in size with older, perhaps irrelevant content. 
 
+> There are a million, literally. So here's a sampling of good things:
 
+`-l` (lowercase L), when symlinks are encountered, recreate the symlink on the destination.
+
+`--exclude=PATTERN` exclude files matching PATTERN
+
+`--exclude-from=FILE`, read exclude patterns from FILE
+
+`--include=PATTERN`, don't exclude files matching PATTERN
+
+`--include-from=FILE`, read include patterns from FILE
+
+Likewise, the option `--files-from=FILE` allows you to specify a detailed list of directories you wish to include in your backup. Please note that if you write down directory paths without trailing slash, they will be recreated blank, and if you do add the trailing slash, their content will also be copied. 
 
 
 
