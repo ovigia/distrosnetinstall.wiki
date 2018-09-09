@@ -32,7 +32,7 @@ página dedicada a tools de backup, como o rsync
 
 ### dicas
 - [Rsync guide & tutorial](https://www.dedoimedo.com/computers/rsync-guide.html)
->You should never run rsync without using the **--dry-run** option first. This will give a detailed list of what would have happened had you run for real. You can combine the output with the **--incremental** option to get the list of all changes. Finally, use the **--log-file=FILE** option to write all changes to a report.
+>You should never run rsync without using the **`--dry-run`** option first. This will give a detailed list of what would have happened had you run for real. You can combine the output with the **`--incremental`** option to get the list of all changes. Finally, use the **`--log-file=FILE`** option to write all changes to a report.
 
 >You should start testing with a dummy source and destination directory. You should make sure that you do not overwrite existing data or that you can afford to lose the pieces of your information if the commands go wrong. 
 
