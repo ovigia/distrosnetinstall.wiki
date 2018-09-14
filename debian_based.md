@@ -1,6 +1,8 @@
 # debian based
 distros Debian based com Xorg (GUI)
 
+![](https://www.circuidipity.com/img/debianVader.png)
+
 ## índice
 - [distros](#distros)
 - [links](#links)
