@@ -233,6 +233,14 @@ network.protocol-handler.warn-external.ftp
 >[Help / BunsenLabs Linux Forums](https://forums.bunsenlabs.org/help.php#bbcode)  
 >[ovigia (ovigia) - mrneilypops](https://scrot.moe/ovigia) `scrot images para forum etc, tipo pastebin`
 
+[The Definitive Guide to password-store – Mathew Robinson – Medium](https://medium.com/@chasinglogic/the-definitive-guide-to-password-store-c337a8f023a1)
+
+[Common Git mistakes and how to fix them – Ankur Biswas – Medium](https://medium.com/@i_AnkurBiswas/common-git-mistakes-and-how-to-fix-them-10184cd5fa77)
+
+[toringe/multi-pass: Multi-user password-store](https://github.com/toringe/multi-pass)
+
+[The perfect password manager — palkeo](https://www.palkeo.com/sys/perfect-password-manager.html)
+
 
 
 
