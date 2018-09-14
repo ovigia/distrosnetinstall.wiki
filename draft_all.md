@@ -250,5 +250,42 @@ Host *.mydoma.in !jump.mydoma.in
 >(“-q 0” may not be supported by all versions of netcat - skip it if it’s causing you problems)
 >Now, all ssh connections to anyhost.mydoma.in will be routed through jump.mydoma.in
 
+>Autocomplete SSH hostnames
+This is an easy way of using tab to autocomplete SSH hostnames.
+Simply add the following to your ~/.bashrc:
+
+```
+complete -W "$(echo `cat ~/.ssh/known_hosts | cut -f 1 -d ' ' | \
+sed -e s/,.*//g | uniq | grep -v "\["`;)" ssh
+```
+
+>This will autocomplete the hostname you ssh to, by pressing tab, based on the current entries in your ~/.ssh/known_hosts file.  
+Keep in mind that this will only work as intended with clear-text hostnames in ~/.ssh/known_hosts - which is not the default behavior on all distributions.
+
+>The relevant ssh configuration:
+```
+Host *
+  HashKnownHosts no
+```
+
+>SSH hidden shell
+Most people probably know about the ~. to terminate a connection but openssh also provides a number of other usefull commands like f.ex ~? and ~C
+```
+user@someserver:~$ ~?
+Supported escape sequences:
+ ~.   - terminate connection (and any multiplexed sessions)
+ ~B   - send a BREAK to the remote system
+ ~C   - open a command line
+ ~R   - request rekey
+ ~V/v - decrease/increase verbosity (LogLevel)
+ ~^Z  - suspend ssh
+ ~#   - list forwarded connections
+ ~&   - background ssh (when waiting for connections to terminate)
+ ~?   - this message
+ ~~   - send the escape character by typing it twice
+(Note that escapes are only recognized immediately after newline.)
+```
+
+
 
 
