@@ -286,6 +286,16 @@ Supported escape sequences:
 (Note that escapes are only recognized immediately after newline.)
 ```
 
+[Perform multiple SSH hops with SSH config and a jump host](https://blog.linuxserver.io/2016/12/02/perform-multiple-ssh-hops-with-ssh-config/)
+>[Using an SSH Bastion Host - Scott's Weblog - The weblog of an IT pro focusing on cloud computing, Kubernetes, Linux, containers, and networking](https://blog.scottlowe.org/2015/11/21/using-ssh-bastion-host/)
+>[Top 20 OpenSSH Server Best Security Practices - nixCraft](https://www.cyberciti.biz/tips/linux-unix-bsd-openssh-server-best-practices.html)
+>[A Follow Up on SSH Bastion Hosts - Scott's Weblog - The weblog of an IT pro focusing on cloud computing, Kubernetes, Linux, containers, and networking](https://blog.scottlowe.org/2016/09/13/ssh-bastion-host-follow-up/)
+>[Using SSH Through A Bastion Host Transparently – Tenmilesquare](https://tenmilesquare.com/using-ssh-through-a-bastion-host-transparently/)
+>[Transparent SSH tunnel through a bastion host – oneops work](https://myopswork.com/transparent-ssh-tunnel-through-a-bastion-host-d1d864ddb9ae)
+>[Convenient SSH proxying through a bastion host – William Tsoi – Medium](https://medium.com/@williamtsoi/convenient-ssh-proxying-through-a-bastion-host-cef9eb832100)
+
+
+
 
 
 
