@@ -241,7 +241,14 @@ network.protocol-handler.warn-external.ftp
 
 [The perfect password manager — palkeo](https://www.palkeo.com/sys/perfect-password-manager.html)
 
-
+[SSH autocompletion, jumphost automation and other tips](https://www.redpill-linpro.com/sysadvent/2015/12/21/ssh-tips.html)
+>It easy to configure ssh to work through a jump host - assuming connections to anyhost.mydoma.in should be routed through jump.mydoma.in:
+```
+Host *.mydoma.in !jump.mydoma.in
+  ProxyCommand  ssh -T jump.mydoma.in netcat -q 0 %h %p
+```
+>(“-q 0” may not be supported by all versions of netcat - skip it if it’s causing you problems)
+>Now, all ssh connections to anyhost.mydoma.in will be routed through jump.mydoma.in
 
 
 
