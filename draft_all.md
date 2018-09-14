@@ -299,6 +299,9 @@ Supported escape sequences:
 
 >[Convenient SSH proxying through a bastion host – William Tsoi – Medium](https://medium.com/@williamtsoi/convenient-ssh-proxying-through-a-bastion-host-cef9eb832100)
 
+>[moul/advanced-ssh-config: make your ssh client smarter](https://github.com/moul/advanced-ssh-config)
+
+
 
 
 
