@@ -320,6 +320,30 @@ Supported escape sequences:
 >[TLDR pages](https://tldr.sh/)  
 >[bro: just get to the point!](http://bropages.org/)
 
+[Yet another way to read beautifully formatted man pages - Mac OS X Hints](https://hints.macworld.com/article.php?story=20090511115821563)
+
+```
+ Just add the following lines to .profile (or .bash_profile or whatever applies to your situation) in your home folder.
+
+tman()
+{
+man "${1}" | col -b | open -f -a "TextEdit"
+}
+
+For those of who like to use vim:
+
+vman()
+{
+man "${1}" | col -bx | view -
+}
+
+Actually, if you're using vim, put this into your .vimrc:
+
+runtime! ftplugin/man.vim
+
+and then, from inside vim, you can type ":Man whatever" (yes, the M must be uppercase) to get nice syntax-colored (you do have syntax on in your .vimrc, right?) man pages in a split window inside vim. Great for referring to documentation while writing scripts.
+```
+
 
 
 
