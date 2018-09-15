@@ -317,7 +317,8 @@ Supported escape sequences:
 >[FreeBSD Manual Pages](https://www.freebsd.org/cgi/man.cgi)  
 >[DragonFly On-Line Manual Pages : ()](https://leaf.dragonflybsd.org/cgi/web-man)  
 >[OpenBSD manual pages](https://man.openbsd.org/cgi-bin/man.cgi)  
->[TLDR pages](https://tldr.sh/)
+>[TLDR pages](https://tldr.sh/)  
+>[bro: just get to the point!](http://bropages.org/)
 
 
 
