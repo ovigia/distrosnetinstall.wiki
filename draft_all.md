@@ -313,10 +313,12 @@ Supported escape sequences:
     Miscellanea
     System administration commands and daemons
 
-[Linux man pages online](http://man7.org/linux/man-pages/index.html)
->[FreeBSD Manual Pages](https://www.freebsd.org/cgi/man.cgi)
->[DragonFly On-Line Manual Pages : ()](https://leaf.dragonflybsd.org/cgi/web-man)
->[OpenBSD manual pages](https://man.openbsd.org/cgi-bin/man.cgi)
+[Linux man pages online](http://man7.org/linux/man-pages/index.html)  
+>[FreeBSD Manual Pages](https://www.freebsd.org/cgi/man.cgi)  
+>[DragonFly On-Line Manual Pages : ()](https://leaf.dragonflybsd.org/cgi/web-man)  
+>[OpenBSD manual pages](https://man.openbsd.org/cgi-bin/man.cgi)  
+>[TLDR pages](https://tldr.sh/)
+
 
 
 
