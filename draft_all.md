@@ -344,7 +344,56 @@ runtime! ftplugin/man.vim
 and then, from inside vim, you can type ":Man whatever" (yes, the M must be uppercase) to get nice syntax-colored (you do have syntax on in your .vimrc, right?) man pages in a split window inside vim. Great for referring to documentation while writing scripts.
 ```
 
+[Idle Time » Blog Archive » Colorized man pages: Understood and customized](https://boredzo.org/blog/archives/2016-08-15/colorized-man-pages-understood-and-customized)
 
+```
+or you can add the following to your ~/.profile and not override default commands - they're just environment variables anyway
+
+export LESS_TERMCAP_mb=$'\e'"[1;31m"
+export LESS_TERMCAP_md=$'\e'"[1;31m"
+export LESS_TERMCAP_me=$'\e'"[0m"
+export LESS_TERMCAP_se=$'\e'"[0m"
+export LESS_TERMCAP_so=$'\e'"[1;44;33m"
+export LESS_TERMCAP_ue=$'\e'"[0m"
+export LESS_TERMCAP_us=$'\e'"[1;32m"
+```
+
+[Colorized man pages | Hacker News](https://news.ycombinator.com/item?id=12296000)
+```
+Either
+
+    export PAGER=most
+
+or
+
+    export MANPAGER=most
+
+depending on whether you want to use most for all paging or just paging of man pages.
+```
+
+>I use vim to get colorized pages and drill down to other referenced man pages. Search for MANPAGER in:
+http://www.pixelbeat.org/settings/.bashrc 
+```
+# for mc, cvs, svn, ...
+export EDITOR=vim
+
+# Use vim to browse man pages. One can use Ctrl-[ and Ctrl-t
+# to browse and return from referenced man pages. ZZ or q to quit.
+# Note initially within vim, one can goto the man page for the
+# word under the cursor by using [section_number]K.
+# Note we use bash explicitly here to support process substitution
+# which in turn suppresses the "Vim: Reading from stdin..." warning.
+export MANPAGER='bash -c "vim -MRn -c \"set ft=man nomod nolist nospell nonu\" \
+-c \"nm q :qa!<CR>\" -c \"nm <end> G\" -c \"nm <home> gg\"</dev/tty <(col -b)"'
+# GROFF_NO_SGR is required with man-db which uses grotty to
+# output SGR codes by default when attached to a terminal.
+# We want vim to highlight the raw text, so disable that feature.
+# Also see MANPAGER in my .vimrc for extra handling to support
+# ctrl-[ with man-db
+export GROFF_NO_SGR=1
+# Another option is to use $VIMRUNTIME/macros/less.sh
+# though I find that less effective
+```
 
 
 
