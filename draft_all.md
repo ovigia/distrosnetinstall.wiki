@@ -301,6 +301,22 @@ Supported escape sequences:
 
 >[moul/advanced-ssh-config: make your ssh client smarter](https://github.com/moul/advanced-ssh-config)
 
+[How to use a man page: Faster than a Google search | Opensource.com](https://opensource.com/article/17/7/using-man-pages)
+>Man pages are divided into sections referenced by numbers:
+
+    General user commands
+    System calls
+    Library functions
+    Special files and drivers
+    File formats
+    Games and screensavers
+    Miscellanea
+    System administration commands and daemons
+
+[Linux man pages online](http://man7.org/linux/man-pages/index.html)
+>[FreeBSD Manual Pages](https://www.freebsd.org/cgi/man.cgi)
+>[DragonFly On-Line Manual Pages : ()](https://leaf.dragonflybsd.org/cgi/web-man)
+>[OpenBSD manual pages](https://man.openbsd.org/cgi-bin/man.cgi)
 
 
 
