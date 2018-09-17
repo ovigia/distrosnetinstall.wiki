@@ -411,6 +411,10 @@ export GROFF_NO_SGR=1
 [LXDE/Openbox keyboard shortcuts cheat sheet | DaveDen](https://daveden.wordpress.com/2012/09/21/lubuntu-keyboard-shortcuts-cheat-sheet/)  
 [Lubuntu LXDE OpenBox Desktop keyboard shortcuts](http://www.comfsm.fm/~dleeling/tech/lubuntu-lxde-openbox-desktop-keyboard-shortcuts.html)  
 
+```
+Ubuntu/Debian: sudo apt-get install psensor redshift-gtk synapse clipit caffeine  
+Arch Linux: sudo pacman -S synapse clipit redshift yaourt -S caffeine-ng psensor
+```
 
 
 
