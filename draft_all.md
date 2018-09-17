@@ -395,6 +395,28 @@ export GROFF_NO_SGR=1
 # though I find that less effective
 ```
 
+[Openbox:Pipemenus - Openbox](http://openbox.org/wiki/Openbox:Pipemenus)
+
+[The Ultimate Minimal Ubuntu Installation Guide (i3 or OpenBox)](https://ubuntuforums.org/showthread.php?t=2361552)
+
+`apt install lightdm lightdm-gtk-greeter lightdm-gtk-greeter-settings openbox obconf obmenu wicd ubuntu-drivers-common mesa-utils mesa-utils-extra compton xorg xserver-xorg nautilus gnome-terminal intel-microcode`
+
+[Help:Bindings - Openbox](http://openbox.org/wiki/Help:Bindings)
+>[Openbox - Debian Wiki](https://wiki.debian.org/Openbox)  
+[Openbox - ArchWiki](https://wiki.archlinux.org/index.php/openbox)  
+[Linux: LXDE/Openbox, Change Keyboard Shortcuts](http://xahlee.info/linux/linux_lxde_add_key_shortcuts.html)  
+`You need to install **wmctrl** for switching windows by name.`  
+[10 must-have key and mouse binding configs in Openbox](http://melp.nl/2011/01/10-must-have-key-and-mouse-binding-configs-in-openbox/)
+[BurntSushi/pytyle3: An updated (and much faster) version of pytyle that uses xpybutil and is compatible with Openbox Multihead.](https://github.com/BurntSushi/pytyle3)  
+[LXDE/Openbox keyboard shortcuts cheat sheet | DaveDen](https://daveden.wordpress.com/2012/09/21/lubuntu-keyboard-shortcuts-cheat-sheet/)  
+[Lubuntu LXDE OpenBox Desktop keyboard shortcuts](http://www.comfsm.fm/~dleeling/tech/lubuntu-lxde-openbox-desktop-keyboard-shortcuts.html)  
+
+
+
+
+
+
+
 
 
 
