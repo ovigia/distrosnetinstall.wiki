@@ -416,9 +416,50 @@ Ubuntu/Debian: sudo apt-get install psensor redshift-gtk synapse clipit caffeine
 Arch Linux: sudo pacman -S synapse clipit redshift yaourt -S caffeine-ng psensor
 ```
 
+[6.4. Installing the VirtualBox Guest Additions](https://docs.oracle.com/cd/E36500_01/E36502/html/qs-guest-additions.html)
 
+[Gnome-keyring | MX Community](https://mxlinux.org/wiki/system/gnome-keyring)
 
+```
+Default keyring already exists
+If you already have a password-store “Default keyring” in use by an app such as Chromium or Skype, which hold your passwords and its internal encryption keys, you can secure this keyring with a password and automatically unlock the keyring on application request by means of the PAM-Login-keyring mechanism.
 
+Follow these steps to secure and enable auto-unlock of existing “Default keyring” (using Chromium as the example):
+- close Chromium
+- open „Password and Keys“
+- right click on your existing password store “Default keyring” → set default
+- right click on “Default keyring” to verify or change existing password
+Now the trick:
+- right click on you existing “Default keyring” password store → Lock
+And now - this is important:
+- right click again on your existing “Default keyring” password store → Unlock
+→ Click on “Automatically unlock this keyring whenever I’m logged in”
+and enter the password of your “Default keyring”.
+
+Logout, login and to verfiy with „Password and Keys“ that you login-keyring is unlocked
+and you “Default keyring” is still locked.
+
+3-kr-log-def-locked.png
+
+Now open chromium and verify that the “Default keyring”
+used by chromum get’s automaticaly unlocked.
+```
+
+>File systems for solid state drives (SSDs) https://distrowatch.com/weekly.php?issue=20180917#news
+
+>Seeking-a-solid-file-system asks: I'm considering replacing my laptop's HDD for a SSD. However, I'd like to know the current state of development of Btrfs, XFS, ext4 and even ZFS for Linux. In short, is it still better (for a home/office user) to keep using ext4 or are other file systems are already mature enough to give them a try? I'd like to keep my data safe, but I'd also like to get the better performance and longevity for a SSD disk.
+
+>In addition, I've read somewhere that while using a SSD I should not have a swap partition. Is this true?
+
+>DistroWatch answers: Each of the file systems listed (Btrfs, ext4, XFS and ZFS) are mature and should be stable on any modern Linux distribution, at least running in a laptop. Btrfs has (reportedly) some lingering issues in RAID environments, but that is not going to affect most people. That being said, I typically recommend people stick with their distribution's default file system unless you know you have a specific case where another file system should be used.
+
+>For example, if you feel you really want to use file system snapshots, then go ahead and set up a Btrfs volume. Or if you need to transfer file system snapshots between multiple operating systems then ZFS makes a lot of sense. But if you do not have a particular use case in mind, then I suggest sticking with whatever file system your distribution recommends. (Usually this is ext4 on most Linux distributions, Btrfs on openSUSE and XFS on the Red Hat family of distributions.) None of these file systems is particular suited for (or a poor match with) SSDs.
+
+>Moving on to the swap space question, I think it is worth looking at where the advice against using swap on SSDs came from. When SSDs first hit the market one of the big drawbacks was that storage areas of an SSD could wear out after being written to a certain number of times. This meant that the operating system would need to work around burned out areas of the storage device. For most files this was not a big problem, but if a file system kept using the same specific area of the SSD over and over, that section of the SSD could be worn out. This was considered a problem for file systems that used a journal, for example, because the journal is written to the same place on disk each time.
+
+>This gave rise to the idea that SSDs should not be used with journaled file systems, swap space or other region-specific tasks. However, over the years SSDs became more resilient and could be written to for years before burning out. Burning out an SSD has not been a serious concern for at least a decade. Even with enterprise-level workloads, SSDs will last for years. In short, don't worry about how you use the SSD, its endurance should be about the same as a spinning hard drive's.
+
+>Specifically on the topic of swap space, the advice you read was backward, in my opinion. Since reading from random locations on an SSD is faster than from a spinning drive, SSDs are ideally geared toward being used for a swap partition. 
 
 
 
