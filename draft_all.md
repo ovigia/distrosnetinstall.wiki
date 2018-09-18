@@ -461,6 +461,8 @@ used by chromum get’s automaticaly unlocked.
 
 >Specifically on the topic of swap space, the advice you read was backward, in my opinion. Since reading from random locations on an SSD is faster than from a spinning drive, SSDs are ideally geared toward being used for a swap partition. 
 
+[How to build rpm packages | Opensource.com](https://opensource.com/article/18/9/how-build-rpm-packages)
+
 
 
 
