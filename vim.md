@@ -88,7 +88,9 @@ setlocal formatoptions=ant
 setlocal textwidth=80
 setlocal wrapmargin=0
 ```
-* [junegunn/goyo.vim: Distraction-free writing in Vim](https://github.com/junegunn/goyo.vim)
+
+* [(9) Why I use FreeBSD (Part 1): Blogging workflow - YouTube](https://www.youtube.com/watch?v=sS4j9gYC8DM)
+>[junegunn/goyo.vim: Distraction-free writing in Vim](https://github.com/junegunn/goyo.vim)
 >Run ':set noshowmode' in vim to turn off the INSERT status when typing distraction-free.
 >[junegunn/limelight.vim: All the world's indeed a stage and we are merely players](https://github.com/junegunn/limelight.vim)
 >[suan/vim-instant-markdown: Instant Markdown previews from VIm!](https://github.com/suan/vim-instant-markdown)
