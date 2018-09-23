@@ -463,30 +463,7 @@ used by chromum get’s automaticaly unlocked.
 
 [How to build rpm packages | Opensource.com](https://opensource.com/article/18/9/how-build-rpm-packages)
 
-# BSD
-preparar para deixar o gnu/linux...  
-[Code of Conduct: Let's revamp it. · torvalds/linux@8a104f8](https://github.com/torvalds/linux/commit/8a104f8b5867c682d994ffa7a74093c54469c11f)  
-[Linus Torvalds Reflects On How He's Been Hostile To Linux Community Members Over the Years, Issues Apology, and Announces He Wil - Slashdot](https://news.slashdot.org/comments.pl?sid=12620976&cid=57325250)  
-[Deconstructing Coraline Ada Ehmke’s “Contributor Covenant”, And Why It’s Foolish](https://medium.com/@infiltrator7n/deconstructing-coraline-ada-ehmke-s-contributor-covenant-and-why-it-s-foolish-801e1564afe4)  
-[From kafkatrap to honeytrap | Armed and Dangerous](http://esr.ibiblio.org/?p=6907)  
 
-
-[OpenBSD](https://www.openbsd.org/)
-
-[OpenBSD manual pages](https://man.openbsd.org/)
-
-[OpenPorts.se | The OpenBSD package collection](http://openports.se/)
-
-[Another ${RANDOM} sysadmin sharing his experiences of work at IT industry.](https://vermaden.wordpress.com/)
->[FreeBSD Desktop – Part 1 – Simplified Boot](https://vermaden.wordpress.com/2018/03/29/freebsd-desktop-part-1-simplified-boot/)
-
-[People who run BSD - #BSDjobs](https://www.bsdjobs.com/people/)
-
-[Linux Shell Scripting Tutorial - A Beginner's handbook](https://bash.cyberciti.biz/guide/Main_Page)
-
-[Vivek Gite runs FreeBSD - #BSDjobs](https://www.bsdjobs.com/people/nixCraft.html)
-
-[The setup - Mon Sep 17 11:59:43 CEST 2018](https://openbsd.amsterdam/setup.html)
 
 
 
