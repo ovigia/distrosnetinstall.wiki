@@ -463,6 +463,10 @@ used by chromum get’s automaticaly unlocked.
 
 [How to build rpm packages | Opensource.com](https://opensource.com/article/18/9/how-build-rpm-packages)
 
+[unix121/i3wm-themer: My collection of Themes and scripts for i3-wm](https://github.com/unix121/i3wm-themer)
+
+![](https://raw.githubusercontent.com/unix121/i3wm-themer/master/workflow/workflow.gif)
+
 
 
 
