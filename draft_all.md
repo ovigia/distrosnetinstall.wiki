@@ -467,6 +467,12 @@ used by chromum get’s automaticaly unlocked.
 
 ![](https://raw.githubusercontent.com/unix121/i3wm-themer/master/workflow/workflow.gif)
 
+[addy-dclxvi/almighty-dotfiles: A dump repository of my dotfiles since the first time I learned ricing. So everything is really messy here.](https://github.com/addy-dclxvi/almighty-dotfiles)
+
+![](https://raw.githubusercontent.com/addy-dclxvi/almighty-dotfiles/master/preview-skippy.jpg)
+
+[pavanjadhaw/etc: 🍁 dotfiles || plain text configuration files for my linux system](https://github.com/pavanjadhaw/etc)
+
 
 
 
