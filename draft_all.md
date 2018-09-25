@@ -473,6 +473,11 @@ used by chromum get’s automaticaly unlocked.
 
 [pavanjadhaw/etc: 🍁 dotfiles || plain text configuration files for my linux system](https://github.com/pavanjadhaw/etc)
 
+[BU-603: How to Calibrate a “Smart” Battery – Battery University](https://batteryuniversity.com/index.php/learn/article/battery_calibration)
+>[How to Prolong Lithium-based Batteries - Battery University](https://batteryuniversity.com/index.php/learn/article/how_to_prolong_lithium_based_batteries)
+
+[exa · a modern replacement for ls](https://the.exa.website/)
+
 
 
 
