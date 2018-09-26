@@ -484,6 +484,11 @@ used by chromum get’s automaticaly unlocked.
 - [Online Markdown Editor - Dillinger, the Last Markdown Editor ever.](https://dillinger.io/)
 - [Upmath: Markdown & LaTeX Online Editor](https://upmath.me/)
 - [StackEdit](https://stackedit.io/app#)
+
+
+- [OpenBSD/NetBSD on FreeBSD using grub2-bhyve - oshogbo//vx](https://oshogbo.vexillium.org/blog/53/)
+- [Martin Kourim / browser-suspender · GitLab](https://gitlab.com/mkourim/browser-suspender)
+- [A FreeBSD 11 Desktop How-to » Cooltrainer.org](https://cooltrainer.org/a-freebsd-desktop-howto/)
 - 
 
 
