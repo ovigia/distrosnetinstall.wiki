@@ -489,5 +489,8 @@ used by chromum get’s automaticaly unlocked.
 
 [Ubuntu: Better fonts than Windows | Infosec scribbles](https://pandasauce.org/post/linux-fonts/)
 
+[z3bra.org - monochromatic blog](http://blog.z3bra.org/2015/01/you-are-the-wm.html)
+>wmutils stands for "window manipulation utilities".
+
 
 
