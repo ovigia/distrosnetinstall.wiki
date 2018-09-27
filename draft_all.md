@@ -492,5 +492,8 @@ used by chromum get’s automaticaly unlocked.
 [z3bra.org - monochromatic blog](http://blog.z3bra.org/2015/01/you-are-the-wm.html)
 >wmutils stands for "window manipulation utilities".
 
+[gnotclub/xst: st fork that uses Xresources and some pretty good patches](https://github.com/gnotclub/xst)
+
+
 
 
