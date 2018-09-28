@@ -496,6 +496,14 @@ used by chromum get’s automaticaly unlocked.
 
 [Ask Ars: “My SSD does garbage collection, so I don’t need TRIM… right?” | Ars Technica](https://arstechnica.com/gadgets/2015/04/ask-ars-my-ssd-does-garbage-collection-so-i-dont-need-trim-right/)
 
+#### dica newsboat
+
+>I installed task-spooler to solve this problem. The macro I have set is this:
+
+`macro m set browser "tsp mpv %u" ; open-in-browser-and-mark-read ; set browser "w3m %u"`
+
+>What this does is send the video to mpv through the task-spooler (with the tsp command). This has an added benefit that if you launch a bunch of videos it'll play them one after the other instead of at the same time.
+
 
 
 
