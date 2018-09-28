@@ -497,6 +497,11 @@ used by chromum get’s automaticaly unlocked.
 [Ask Ars: “My SSD does garbage collection, so I don’t need TRIM… right?” | Ars Technica](https://arstechnica.com/gadgets/2015/04/ask-ars-my-ssd-does-garbage-collection-so-i-dont-need-trim-right/)
 
 #### dica newsboat
+[Use Newsboat rss reader and mpv to subscribe and play bsdnow youtube feed | The FreeBSD Forums](https://forums.freebsd.org/threads/use-newsboat-rss-reader-and-mpv-to-subscribe-and-play-bsdnow-youtube-feed.67600/)
+
+[Kill the Newsletter!](https://www.kill-the-newsletter.com/)
+
+[Podsync - Turn YouTube channels into podcast feeds](https://podsync.net/)
 
 >I installed task-spooler to solve this problem. The macro I have set is this:
 
