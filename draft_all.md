@@ -494,6 +494,9 @@ used by chromum get’s automaticaly unlocked.
 
 [gnotclub/xst: st fork that uses Xresources and some pretty good patches](https://github.com/gnotclub/xst)
 
+[Ask Ars: “My SSD does garbage collection, so I don’t need TRIM… right?” | Ars Technica](https://arstechnica.com/gadgets/2015/04/ask-ars-my-ssd-does-garbage-collection-so-i-dont-need-trim-right/)
+
+
 
 
 
