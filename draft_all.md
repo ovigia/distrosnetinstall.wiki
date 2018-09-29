@@ -542,6 +542,7 @@ done
 
 - [Mps-youtube - A Commandline YouTube Player And Downloader](https://www.ostechnix.com/mps-youtube-commandline-youtube-player-downloader/)
 - [mps-youtube/mps-youtube: Terminal based YouTube player and downloader](https://github.com/mps-youtube/mps-youtube)
+- [Audio-only youtube player - Unix & Linux Stack Exchange](https://unix.stackexchange.com/questions/229787/audio-only-youtube-player)
 
 ```
 sudo apt install python3-pip
