@@ -554,6 +554,8 @@ set show_video true >plays audio and video
 
 [sudo] pip3 install mps-youtube --upgrade
 ```
+[Making a scratchpad/"dropdown" terminal in bspwm : bspwm](https://www.reddit.com/r/bspwm/comments/85hr4c/making_a_scratchpaddropdown_terminal_in_bspwm/)
+
 
 
 
