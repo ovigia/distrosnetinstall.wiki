@@ -540,7 +540,19 @@ for file in "$prefix"/**/*.gpg; do
 done
 ```
 
+- [Mps-youtube - A Commandline YouTube Player And Downloader](https://www.ostechnix.com/mps-youtube-commandline-youtube-player-downloader/)
+- [mps-youtube/mps-youtube: Terminal based YouTube player and downloader](https://github.com/mps-youtube/mps-youtube)
 
+```
+sudo apt install python3-pip
+sudo pip3 install mps-youtube
+mpsyt
+
+set search_music false >search all, music etc
+set show_video true >plays audio and video
+
+[sudo] pip3 install mps-youtube --upgrade
+```
 
 
 
