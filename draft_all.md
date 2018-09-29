@@ -509,6 +509,39 @@ used by chromum get’s automaticaly unlocked.
 
 >What this does is send the video to mpv through the task-spooler (with the tsp command). This has an added benefit that if you launch a bunch of videos it'll play them one after the other instead of at the same time.
 
+- [Pass - ArchWiki](https://wiki.archlinux.org/index.php/Pass)
+- [reinefjord/pass2csv: Export 'pass' password store to csv](https://github.com/reinefjord/pass2csv)
+- [Command line password management with pass « Just another Linux geek](https://blog.christophersmart.com/2016/08/10/command-line-password-management-with-pass/)
+- [The Definitive Guide to password-store – Mathew Robinson – Medium](https://medium.com/@chasinglogic/the-definitive-guide-to-password-store-c337a8f023a1)
+
+```
+In the latter case, a simple shell script like this oneliner (I'm sure
+this is possible more beautiful, this is rather crude):
+  find ~/.password-store -iname \*.gpg | sed 's,.*\.password-store/,,' |
+sed 's,\.gpg,,' | xargs -n1 -I{} bash -c "echo {}; cat
+~/.password-store/{}.gpg | gpg -d; echo "
+```
+
+>You can do this if you are running gpg-agent (and your passphrase is loaded), by looping through the files in your password store and writing them to a separate file.
+You do have to strip the leading directories from the path ($PASSWORD_STORE_DIR) and the .gpg extension from each of the files in the subdirectories, but otherwise it is straightforward enough:
+
+```
+#!/usr/bin/env bash
+# export passwords to external file
+
+shopt -s nullglob globstar
+prefix=${PASSWORD_STORE_DIR:-$HOME/.password-store}
+
+for file in "$prefix"/**/*.gpg; do                           
+    file="${file/$prefix//}"
+    printf "%s\n" "Name: ${file%.*}" >> exported_passes
+    pass "${file%.*}" >> exported_passes
+    printf "\n\n" >> exported_passes
+done
+```
+
+
+
 
 
 
