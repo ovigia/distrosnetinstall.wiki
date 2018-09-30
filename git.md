@@ -62,7 +62,8 @@ git](http://img.youtube.com/vi/4XpnKHJAok8/0.jpg)](https://www.youtube.com/watch
 
 
 #### dicas
- - [Set up an SSH key - Atlassian Documentation](https://confluence.atlassian.com/bitbucket/set-up-an-ssh-key-728138079.html)
+- [Subindo as configurações para o Github - YouTube](https://www.youtube.com/watch?v=9i8oWr-3vyY)
+- [Set up an SSH key - Atlassian Documentation](https://confluence.atlassian.com/bitbucket/set-up-an-ssh-key-728138079.html)
 
 _**Step 1. Set up your default identity**_
 
