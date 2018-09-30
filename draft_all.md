@@ -715,7 +715,16 @@ Add to the file ~/.Xresources (or create):
 - [#anime, #samurai | Wallpaper No. 649915 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/649915)
 - [#cowboys, #warrior, #samurai, #artwork | Wallpaper No. 52606 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/52606)
 - [#cowboys, #samurai, #Red Steel 2, #Red Steel, #artwork, #fantasy art, #Japan, #video games | Wallpaper No. 60192 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/60192)
+- ![](https://wallpapers.wallhaven.cc/wallpapers/full/wallhaven-85886.jpg)
+- [#women, #samurai, #katana, #artwork, #snowing, #fan art | Wallpaper No. 688395 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/688395)
+- [#anime, #landscape | Wallpaper No. 167183 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/167183)
+- [#anime, #landscape, #butterfly | Wallpaper No. 39742 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/39742)
+- [#Wonder Woman, #Gal Gadot, #women, #DC Comics, #sword, #shield | Wallpaper No. 575837 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/575837)
+- ![](https://wallpapers.wallhaven.cc/wallpapers/full/wallhaven-211890.jpg)
+- [#anime, #mountains, #river, #nature, #landscape, #aurorae | Wallpaper No. 211894 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/211894)
+- [Leandro Ramos – Medium](https://medium.com/@leandroembu)
 - 
+
 
 
 
