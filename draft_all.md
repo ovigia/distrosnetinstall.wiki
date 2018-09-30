@@ -706,6 +706,17 @@ Add to the file ~/.Xresources (or create):
 
 [leandroramos/fluxbox_laptop: Fluxbox optimized for laptops](https://github.com/leandroramos/fluxbox_laptop)
 
+- [#anime, #landscape, #nature, #fantasy art, #minimalism, #vector, #anime girls, #artwork, #clouds, #mountains | Wallpaper No. 11707 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/11707)
+- [#anime girls, #sword, #minimalism, #Touhou, #Konpaku Youmu | Wallpaper No. 686551 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/686551)
+- [#Mark Kirkpatrick, #digital art, #low poly, #artwork, #minimalism, #illustration, #landscape, #reflection, #Sun, #mountains, #iceberg, #3D | Wallpaper No. 680441 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/680441)
+- [#blonde, #anime, #manga, #anime girls, #simple background, #minimalism, #black background | Wallpaper No. 674304 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/674304)
+- [#digital art, #animals, #minimalism, #fox | Wallpaper No. 669395 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/669395)
+- [#mountains, #trees, #Moon, #landscape, #stars, #artwork, #minimalism, #mist | Wallpaper No. 625519 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/625519)
+- [#anime, #samurai | Wallpaper No. 649915 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/649915)
+- [#cowboys, #warrior, #samurai, #artwork | Wallpaper No. 52606 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/52606)
+- [#cowboys, #samurai, #Red Steel 2, #Red Steel, #artwork, #fantasy art, #Japan, #video games | Wallpaper No. 60192 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/60192)
+- 
+
 
 
 
