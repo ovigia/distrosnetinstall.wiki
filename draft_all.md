@@ -702,6 +702,7 @@ Add to the file ~/.Xresources (or create):
 
 `XTerm*selectToClipboard: true`
 
+[Helena Coelho wallpapers - wallhaven.cc](https://alpha.wallhaven.cc/tag/9897)
 
 
 
