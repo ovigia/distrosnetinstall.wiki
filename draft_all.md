@@ -697,6 +697,12 @@ URxvt*scrollWithBuffer: true
 URxvt*scrollTtyKeypress: true
 ```
 
+>To copy between xterm and other programs/documents/...
+Add to the file ~/.Xresources (or create):
+
+`XTerm*selectToClipboard: true`
+
+
 
 
 
