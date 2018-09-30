@@ -556,6 +556,86 @@ set show_video true >plays audio and video
 ```
 [Making a scratchpad/"dropdown" terminal in bspwm : bspwm](https://www.reddit.com/r/bspwm/comments/85hr4c/making_a_scratchpaddropdown_terminal_in_bspwm/)
 
+[clipboard - Copying & Pasting with URxvt - Unix & Linux Stack Exchange](https://unix.stackexchange.com/questions/212360/copying-pasting-with-urxvt)
+
+```
+Load a resource file (such as the conventional .Xresources), replacing any current settings:
+
+$ xrdb ~/.Xresources
+
+Load a resource file, and merge with the current settings:
+
+$ xrdb -merge ~/.Xresources
+
+```
+
+```
+! ******************
+! urxvt config
+! ******************
+
+! Disable Perl extension
+! If you do not use the Perl extension features, you can improve the security
+! and speed by disabling Perl extensions completely. 
+URxvt.perl-ext:
+URxvt.perl-ext-common:
+
+! Font spacing
+! By default the distance between characters can feel too wide. It's controlled
+! by this entry: 
+! URxvt.letterSpace: -1
+
+! -- Fonts -- !
+URxvt.font:xft:Monospace:pixelsize=13
+URxvt.boldfont:xft:Monospace-Bold:pixelsize=13
+!URxvt*font:  -xos4-terminus-medium-*-*-*-14-*-*-*-*-*-iso8859-15,xft:terminus:pixelsize:12
+!URxvt*boldFont:  -xos4-terminus-bold-*-*-*-14-*-*-*-*-*-iso8859-15,xft:terminus:bold:pixelsize:12
+!URxvt*italicFont:  xft:Bitstream Vera Sans Mono:italic:autohint=true:pixelsize=12
+!URxvt*boldItalicFont:  xft:Bitstream Vera Sans Mono:bold:italic:autohint=true:pixelsize=12
+
+! Disable scrollbar
+!URxvt*scrollBar: false
+
+! Scrollbar style - rxvt (default), plain (most compact), next, or xterm
+URxvt.scrollstyle: plain
+
+! Background color
+!URxvt*background: black
+URxvt*background: #1B1B1B
+
+! Font color
+!URxvt*foreground: white
+URxvt*foreground: #00FF00
+
+! Other colors
+URxvt*color0: black
+!URxvt*color1: red3
+URxvt*color1: #CD0000
+URxvt*color2: green3
+!URxvt*color3: yellow3
+URxvt*color3: #C4A000
+URxvt*color4: blue2
+!URxvt*color4: #3465A4
+URxvt*color5: magenta3
+URxvt*color6: cyan3
+URxvt*color7: gray90
+URxvt*color8: grey50
+URxvt*color9: red
+URxvt*color10: green
+URxvt*color11: yellow
+!URxvt*color12: blue
+URxvt*color12: #3465A4
+URxvt*color13: magenta
+URxvt*color14: cyan
+URxvt*color15: white
+! ******************
+! /urxvt config
+! ******************
+```
+[How to make urxvt look like gnome-terminal - SaltyCrane Blog](https://www.saltycrane.com/blog/2009/11/how-make-urxvt-look-gnome-terminal/)
+
+[rxvt-unicode settings for gnome-terminal-like colors](https://gist.github.com/rafaelmartins/5702105)
+
 
 
 
