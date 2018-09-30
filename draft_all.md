@@ -689,6 +689,12 @@ URxvt*color14 : #34E2E2
 ! white
 URxvt*color7  : #D3D7CF
 URxvt*color15 : #EEEEEC
+
+>To complete my transition, the following* mimics gnome-terminal’s default behavior when scrolling back in the buffer (i.e. new output doesn’t cause a jump to the bottom).
+
+URxvt*scrollTtyOutput: false
+URxvt*scrollWithBuffer: true
+URxvt*scrollTtyKeypress: true
 ```
 
 
