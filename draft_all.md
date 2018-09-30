@@ -704,6 +704,8 @@ Add to the file ~/.Xresources (or create):
 
 [Helena Coelho wallpapers - wallhaven.cc](https://alpha.wallhaven.cc/tag/9897)
 
+[leandroramos/fluxbox_laptop: Fluxbox optimized for laptops](https://github.com/leandroramos/fluxbox_laptop)
+
 
 
 
