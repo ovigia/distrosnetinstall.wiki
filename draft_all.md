@@ -636,7 +636,14 @@ URxvt*color15: white
 
 [rxvt-unicode settings for gnome-terminal-like colors](https://gist.github.com/rafaelmartins/5702105)
 
+[X Window selection - Wikipedia](https://en.wikipedia.org/wiki/X_Window_selection)
 
+[autocutsel](http://www.nongnu.org/autocutsel/)
+>Autocutsel tracks changes in the server's cutbuffer and CLIPBOARD selection. When the CLIPBOARD is changed, it updates the cutbuffer. When the cutbuffer is changed, it owns the CLIPBOARD selection. The cutbuffer and CLIPBOARD selection are always synchronized. Since the VNC client synchronizes the Windows' clipboard and the server's cutbuffer, all three "clipboards" are always kept synchronized. When you copy some text in Windows, the cutbuffer and the CLIPBOARD selection are updated. When you copy text on the server using either the cutbuffer or the CLIPBOARD selection, the Windows's clipboard is always updated.
+
+>You can also use autocutsel to track the PRIMARY selection to copy text when it's selected. To do this, simply run autocutsel with the arguments **_"-s PRIMARY"_**
+
+>Some softwares (like Open Office Writer) have trouble when the PRIMARY selection is requested before the mouse button is released. As a workaround, you can run autocutsel with the **_"-buttonup"_** option and it will only get the selection when the first mouse button is not pressed.
 
 
 
