@@ -723,6 +723,9 @@ Add to the file ~/.Xresources (or create):
 - ![](https://wallpapers.wallhaven.cc/wallpapers/full/wallhaven-211890.jpg)
 - [#anime, #mountains, #river, #nature, #landscape, #aurorae | Wallpaper No. 211894 - wallhaven.cc](https://alpha.wallhaven.cc/wallpaper/211894)
 - [Leandro Ramos – Medium](https://medium.com/@leandroembu)
+- [Guia Foca GNU/Linux by helioloureiro](http://helioloureiro.github.io/guiafocalinux/)
+- [Debian Linux Configure Network Interface Cards - IP address and Netmasks - nixCraft](https://www.cyberciti.biz/faq/howto-configuring-network-interface-cards-on-debian/)
+- [Curso de Servidor Linux Debian Completo - Módulo 02 - VirtualBox Configurações Básicas 02/03 - YouTube](https://www.youtube.com/watch?v=8D7ofNycjhQ&list=PLYI3TmXCT9q7Rqt4qtlcE9OEgYav3H_9C&index=7)
 - 
 
 
