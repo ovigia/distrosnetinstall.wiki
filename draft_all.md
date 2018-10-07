@@ -769,6 +769,16 @@ https://forums.bunsenlabs.org/viewtopic.php?pid=75345#p75345
 
 [The Sixth Estate Tmux Only · brontolabs](https://brontosaurusrex.github.io/2018/03/14/the-sixt-estate-tmux-only/)
 
+[insanum/gcalcli: Google Calendar Command Line Interface](https://github.com/insanum/gcalcli)
+
+[mpv simple slideshow · brontolabs](https://brontosaurusrex.github.io/2017/02/10/mpv-simple-slideshow/)
+
+[Adapta-gtk-theme-colorpack - www.gnome-look.org](https://www.gnome-look.org/p/1190851/)
+
+[stretchbang · brontolabs](https://brontosaurusrex.github.io/stretchbang/)
+
+![](https://cdn.scrot.moe/images/2017/11/10/stretchbang.png)
+
 
 
 
