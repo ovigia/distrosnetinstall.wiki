@@ -734,8 +734,11 @@ Add to the file ~/.Xresources (or create):
 
 
 >Or you can only download one subtitle
+
 `youtube-dl --write-sub --sub-lang en --skip-download URL`
+
 `youtube-dl --list-subs https://www.youtube.com/watch?v=Ye8mB6VsUHw`
+
 `youtube-dl --all-subs --skip-download https://www.youtube.com/watch?v=Ye8mB6VsUHw`
 
 
