@@ -729,6 +729,13 @@ Add to the file ~/.Xresources (or create):
 - [Linux mount and umount information and examples](https://www.computerhope.com/unix/umount.htm)
 - [command line - How to access a usb flash drive from the terminal? - Ask Ubuntu](https://askubuntu.com/questions/37767/how-to-access-a-usb-flash-drive-from-the-terminal)
 >Use udisksctl from package=udisks2 (in both Ubuntu and Debian).
+- [A look at terminal emulators, part 1 [LWN.net]](https://lwn.net/Articles/749992/)
+- [A look at terminal emulators, part 2 [LWN.net]](https://lwn.net/Articles/751763/)
+- [True Colour (16 million colours) support in various terminal applications and terminals](https://gist.github.com/XVilka/8346728)
+- [Typing with pleasure](https://pavelfatin.com/typing-with-pleasure/)
+- [Quake Terminal - Terminator, Tilix, XFCE4-Terminal urxvt, xterm, Tilda / Scripts, Tutorials & Tips / BunsenLabs Linux Forums](https://forums.bunsenlabs.org/viewtopic.php?id=4651)
+- [rxvt-unicode/Tips and tricks - ArchWiki](https://wiki.archlinux.org/index.php/Rxvt-unicode/Tips_and_tricks#Improved_Kuake-like_behavior_in_Openbox)
+- [source-foundry/font-line: OpenType vertical metrics reporting and font line spacing adjustment tool](https://github.com/source-foundry/font-line)
 - 
 
 
