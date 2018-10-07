@@ -753,7 +753,21 @@ Add to the file ~/.Xresources (or create):
 
 `youtube-dl --all-subs --skip-download https://www.youtube.com/watch?v=Ye8mB6VsUHw`
 
+- [25:00 pomodoro](https://pomodoro-tracker.com/)
+- [maim + xclip · brontolabs](https://brontosaurusrex.github.io/2018/08/11/maim-xclip/)
+>Select part of a screen with mice and load that screenshot into clipboard
 
+`maim -s /tmp/woot.png && xclip -selection clipboard -t image/png /tmp/woot.png && rm /tmp/woot.png`
+
+https://forums.bunsenlabs.org/viewtopic.php?pid=75345#p75345
+
+[urxvt blured bg · brontolabs](https://brontosaurusrex.github.io/2018/06/16/urxvt-blured-bg/)
+`urxvt -blr 500x1 -tr -sh 65`
+>This appears to only work when real transparency is off.
+
+[Tmux shortcuts](https://brontosaurusrex.github.io/2018/03/16/tmux-shortcuts/)
+
+[The Sixth Estate Tmux Only · brontolabs](https://brontosaurusrex.github.io/2018/03/14/the-sixt-estate-tmux-only/)
 
 
 
