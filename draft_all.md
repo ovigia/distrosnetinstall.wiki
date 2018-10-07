@@ -705,6 +705,8 @@ Add to the file ~/.Xresources (or create):
 - [daedreth/URXVTConfig: A graphical user interface tool for configuration of the rxvt-unicode terminal emulator.](https://github.com/daedreth/URXVTConfig)
 ![](https://camo.githubusercontent.com/a8fec3f2c8f15edf7ed7fe9e4ac56de65943f909/687474703a2f2f692e696d6775722e636f6d2f76436e696a48782e706e67)
 
+- [Hidden gems of xterm - Lukáš Zapletal](https://lukas.zapletalovi.com/2013/07/hidden-gems-of-xterm.html)
+
 [Helena Coelho wallpapers - wallhaven.cc](https://alpha.wallhaven.cc/tag/9897)
 
 [leandroramos/fluxbox_laptop: Fluxbox optimized for laptops](https://github.com/leandroramos/fluxbox_laptop)
