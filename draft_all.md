@@ -779,6 +779,9 @@ https://forums.bunsenlabs.org/viewtopic.php?pid=75345#p75345
 
 ![](https://cdn.scrot.moe/images/2017/11/10/stretchbang.png)
 
+- [Variety | News about Variety Wallpaper Changer](https://peterlevi.com/variety/)
+- [CopyQ](https://hluk.github.io/CopyQ/)
+
 
 
 
