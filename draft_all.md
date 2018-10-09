@@ -782,6 +782,25 @@ https://forums.bunsenlabs.org/viewtopic.php?pid=75345#p75345
 - [Variety | News about Variety Wallpaper Changer](https://peterlevi.com/variety/)
 - [CopyQ](https://hluk.github.io/CopyQ/)
 
+```
+You can use **less +F** to start less in its "forward forever" mode. In this mode, less will behave like tail -f, ignoring the ends of files and providing a steady stream of text.
+
+When you want to scroll, press Ctrlc. To re-enter forward forever mode, press F.
+
+tail -f <file> | less
+
+
+
+I almost always use less for this sort of thing. I've never used the "forward forever" mode, instead I've got by just using less's runtime shortcuts for scrolling:-
+
+< - Scroll to beginning of stream
+
+> - Scroll to end of stream
+
+Note, that if the buffer is read from a file, and that file has had new content appended to it since less was first opened, then the new content will be visible, the next time > is pressed, even when not in "forward forever" mode.
+```
+
+
 
 
 
