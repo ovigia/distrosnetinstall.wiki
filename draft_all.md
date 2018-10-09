@@ -800,6 +800,12 @@ I almost always use less for this sort of thing. I've never used the "forward fo
 Note, that if the buffer is read from a file, and that file has had new content appended to it since less was first opened, then the new content will be visible, the next time > is pressed, even when not in "forward forever" mode.
 ```
 
+gnu screen
+```
+Want a log of what you’re doing? Ctrl-A then H to toggle it on and off.
+Want a screenshot? Ctrl-A then h.
+```
+
 
 
 
