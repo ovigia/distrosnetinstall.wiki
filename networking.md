@@ -9,4 +9,21 @@ página dedicada a networking/redes
 - [10 Essential Linux Network Commands - LinuxAndUbuntu - Linux News | FOSS Reviews | Linux Tutorials HowTo](http://www.linuxandubuntu.com/home/10-essential-linux-network-commands)
 - [Linux Network Administrator's Guide, 2nd Edition: Chapter 5: Configuring TCP/IP Networking](https://www.oreilly.com/openbook/linag2/book/ch05.html)
 - [Basic TCP/IP networking reference guide - Linux tutorial from PenguinTutor](http://www.penguintutor.com/linux/basic-network-reference)
-- 
+- [Guia Foca GNU/Linux by helioloureiro](https://helioloureiro.github.io/guiafocalinux/)
+- [Best Linux Command-Line Tools For Network Engineers | Network Computing](https://www.networkcomputing.com/data-centers/best-linux-command-line-tools-network-engineers/825641447)
+- [20 Command Line Tools to Monitor Linux Performance](https://www.tecmint.com/command-line-tools-to-monitor-linux-performance/)
+- [80 Linux Monitoring Tools for SysAdmins - Server Density Blog](https://blog.serverdensity.com/80-linux-monitoring-tools-know/)
+- [Complete Linux Networking Tutorial](https://josephdelgadillo.com/complete-networking-tutorial/)
+- [What is the best way/resource to learn Linux networking concepts and practices, like open source training, manuals, and hand-outs? - Quora](https://www.quora.com/What-is-the-best-way-resource-to-learn-Linux-networking-concepts-and-practices-like-open-source-training-manuals-and-hand-outs)
+
+
+
+
+
+
+
+
+
+
+
+
