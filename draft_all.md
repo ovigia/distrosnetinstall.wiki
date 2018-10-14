@@ -814,9 +814,24 @@ Want a screenshot? Ctrl-A then h.
 -[A very useful .bashrc file : commandline](https://www.reddit.com/r/commandline/comments/9md3pp/a_very_useful_bashrc_file/)
 - [gitlab.com/TheOuterLinux/Command-Line/raw/master/System/Terminals%20and%20Muxinators/bashrc/bashrc%20-%20Basic.txt](https://gitlab.com/TheOuterLinux/Command-Line/raw/master/System/Terminals%20and%20Muxinators/bashrc/bashrc%20-%20Basic.txt)
 
-[dtrx: Intelligent archive extraction](https://brettcsmith.org/2007/dtrx/)
+- [dtrx: Intelligent archive extraction](https://brettcsmith.org/2007/dtrx/)
+- [atool](http://www.nongnu.org/atool/)
 
-[on terminal control](http://xn--rpa.cc/essays/term)
+### [on terminal control](http://xn--rpa.cc/essays/term) `tudo sobre o terminal`
+
+[Beginner’s Guide to Vim – Welcome to marioBytes Media](https://mariobytes.wordpress.com/2018/10/03/beginners-guide-to-vim/)
+
+[Greg Hurrell - YouTube](https://www.youtube.com/channel/UCXPHFM88IlFn68OmLwtPmZA)
+
+[Vim screencast #56: HTML email - YouTube](https://www.youtube.com/watch?v=blqvk-eth3E)
+
+[cheat.sh/:firstpage](https://cheat.sh/)
+
+[chubin/cheat.sh: the only cheat sheet you need](https://github.com/chubin/cheat.sh)
+
+[DevDocs API Documentation](https://devdocs.io/)
+
+
 
 
 
