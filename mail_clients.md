@@ -47,7 +47,7 @@ página dedicada a dicas relativas a cliente de email
 >One of the cool things about Claws-Mail is that it has two completely different email deletion paradigms:  
 >Trash and expunge deletions immediately  
 >Simply mark them for later deletion
-- 
+- [Mbox vs Maildir: Mail Storage Formats ‹‹ Linux Mail Server Setup and Howto Guide](https://www.linuxmail.info/mbox-maildir-mail-storage-formats/)
 
 
 
