@@ -20,6 +20,7 @@ página dedicada a dicas relativas a cliente de email
 - [OfflineIMAP community's website](https://www.offlineimap.org/)
 - [cr.yp.to/proto/maildir.html](https://cr.yp.to/proto/maildir.html)
 - [Maildir - Wikipedia](https://en.wikipedia.org/wiki/Maildir)
+- [MH Message Handling System - Wikipedia](https://en.wikipedia.org/wiki/MH_Message_Handling_System)
 - [notmuch](https://notmuchmail.org/)
 - [wincent/clipper: Clipboard access for local and remote tmux sessions](https://github.com/wincent/clipper)
 - 
@@ -43,8 +44,8 @@ página dedicada a dicas relativas a cliente de email
 - [Using Claws with Gmail - Claws Mail FAQ](https://www.claws-mail.org/faq/index.php/Using_Claws_with_Gmail)
 - [How to Setup CLAWS Mail • Circuits](https://www.circuits.dk/setup-claws-mail-gmail-raspberry/)
 - [Claws-Mail Tricks, Tips and Workarounds](http://www.troubleshooters.com/linux/claws/clawstips.htm)
->One of the cool things about Claws-Mail is that it has two completely different email deletion paradigms:
->Trash and expunge deletions immediately
+>One of the cool things about Claws-Mail is that it has two completely different email deletion paradigms:  
+>Trash and expunge deletions immediately  
 >Simply mark them for later deletion
 - 
 
