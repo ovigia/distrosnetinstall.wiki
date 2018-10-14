@@ -7,7 +7,7 @@ página dedicada a dicas relativas a cliente de email
 - [dicas](#dicas)
 
 
-
+![](https://www.claws-mail.org/img/screenshots/main.png)
 
 
 
