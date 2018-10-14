@@ -805,7 +805,18 @@ gnu screen
 Want a log of what you’re doing? Ctrl-A then H to toggle it on and off.
 Want a screenshot? Ctrl-A then h.
 ```
+[fabiospampinato/cliflix: Watch anything instantaneously, just write its name.](https://github.com/fabiospampinato/cliflix) `torrent`
 
+[reproducible-builds.org](https://reproducible-builds.org/)
+
+[FreeBSD Desktop – Part 17 – Automount Removable Media | 🆅🅴🆁🄼🄰🄳🅔🅝](https://vermaden.wordpress.com/2018/10/11/freebsd-desktop-part-17-automount-removable-media/)
+
+-[A very useful .bashrc file : commandline](https://www.reddit.com/r/commandline/comments/9md3pp/a_very_useful_bashrc_file/)
+- [gitlab.com/TheOuterLinux/Command-Line/raw/master/System/Terminals%20and%20Muxinators/bashrc/bashrc%20-%20Basic.txt](https://gitlab.com/TheOuterLinux/Command-Line/raw/master/System/Terminals%20and%20Muxinators/bashrc/bashrc%20-%20Basic.txt)
+
+[dtrx: Intelligent archive extraction](https://brettcsmith.org/2007/dtrx/)
+
+[on terminal control](http://xn--rpa.cc/essays/term)
 
 
 
