@@ -15,6 +15,7 @@ página dedicada a networking/redes
 - [80 Linux Monitoring Tools for SysAdmins - Server Density Blog](https://blog.serverdensity.com/80-linux-monitoring-tools-know/)
 - [Complete Linux Networking Tutorial](https://josephdelgadillo.com/complete-networking-tutorial/)
 - [What is the best way/resource to learn Linux networking concepts and practices, like open source training, manuals, and hand-outs? - Quora](https://www.quora.com/What-is-the-best-way-resource-to-learn-Linux-networking-concepts-and-practices-like-open-source-training-manuals-and-hand-outs)
+- [A guide to CIDR notation and configuration for Linux networking | Opensource.com](https://opensource.com/article/16/12/cidr-network-notation-configuration-linux)
 
 
 
