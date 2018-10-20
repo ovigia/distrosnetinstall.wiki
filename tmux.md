@@ -43,6 +43,7 @@ set vi:ft=markdown
 * [My personal tmux cheat sheet for working with sessions, windows, and panes. `NB` I have remapped the command prefix to `ctrl` + `a`.](https://gist.github.com/Starefossen/5955406)
 * [tmux shortcuts & cheatsheet](https://gist.github.com/MohamedAlaa/2961058)
 * [soyuka/tmux-current-pane-hostname: Tmux plugin that enables displaying hostname and user of the current pane in your status bar.](https://github.com/soyuka/tmux-current-pane-hostname)
+* [Using tmux | The FreeBSD Forums](https://forums.freebsd.org/threads/using-tmux.40045/)
 
 
 
