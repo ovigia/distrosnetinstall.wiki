@@ -1,6 +1,8 @@
 # distrosNetInstall
 wiki de suporte às experiências na configuração de distro pessoal.
 
+[readtfm.org](http://readtfm.org/)
+
 testes com diversas distros GNU/Linux bem como BSDs, preferencialmente sem _systemd_, na lista encontram-se distros que o usam mas serão apenas para comparação.
 
 ## distros GNU/Linux
