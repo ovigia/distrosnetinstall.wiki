@@ -19,6 +19,7 @@ git](http://img.youtube.com/vi/4XpnKHJAok8/0.jpg)](https://www.youtube.com/watch
 1. [Git](https://git-scm.com/)
 2. [Git Tutorial - Try Git](https://try.github.io/levels/1/challenges/1)
 3. [Git - Book](https://git-scm.com/book/en/v2)
+4. [Learn Git Branching](https://learngitbranching.js.org/)
 
 1. [git-cheat-sheet-education - git-cheat-sheet-education.pdf](https://education.github.com/git-cheat-sheet-education.pdf)
 2. [Git cheat sheet | Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet)
@@ -43,6 +44,7 @@ git](http://img.youtube.com/vi/4XpnKHJAok8/0.jpg)](https://www.youtube.com/watch
 17. [Moving from GitHub to Bitbucket - Why and How - Top Draw](https://www.topdraw.com/blog/moving-from-github-to-bitbucket-why-and-how/)
 18. [Transfer repo from Bitbucket to Github](https://gist.github.com/mandiwise/5954bbb2e95c011885ff)
 19. [6 places to host your git repository | Opensource.com](https://opensource.com/article/18/8/github-alternatives)
+20. [Learn Enough Git to Be Dangerous | Learn Enough to Be Dangerous](https://www.learnenough.com/git-tutorial)
 
 
 #### apps
