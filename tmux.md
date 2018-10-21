@@ -107,7 +107,7 @@ sudo cp Downloads/tmux /etc/bash_completion.d/
 
 vi .bash_profile
 
-source ~/etc/bash_completion.d/tmux
+source /etc/bash_completion.d/tmux
 ```
 
 >If you have a Tmux window divided into panes, you can use the synchronize-panes window option to send each pane the same keyboard input simultaneously:  
