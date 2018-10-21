@@ -28,6 +28,7 @@ tmux -V
 * [A tmux Crash Course](https://robots.thoughtbot.com/a-tmux-crash-course)
 * [A Quick and Easy Guide to tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/)
 * [Tmux for GNU Screen Refugees and Vim Users | hobo.house](https://hobo.house/2016/07/16/tmux-for-gnu-screen-refugees-and-vim-users/)
+* [Build Cheat Sheets and Share Your Favourites! - Cheatography.com: Cheat Sheets For Every Occasion](https://www.cheatography.com/)
 * [Conhecendo o Tmux — Parte 1 – Renato Suero – Medium](https://medium.com/@renatosuero/conhecendo-o-tmux-parte-1-a8edd8669bd8)
 * [Conhecendo o Tmux — Parte 2 – Renato Suero – Medium](https://medium.com/@renatosuero/conhecendo-o-tmux-parte-2-14986421294a)
 * [A Gentle Introduction to tmux – Hacker Noon](https://hackernoon.com/a-gentle-introduction-to-tmux-8d784c404340)
