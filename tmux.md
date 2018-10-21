@@ -47,6 +47,7 @@ tmux -V
 * [soyuka/tmux-current-pane-hostname: Tmux plugin that enables displaying hostname and user of the current pane in your status bar.](https://github.com/soyuka/tmux-current-pane-hostname)
 * [Using tmux | The FreeBSD Forums](https://forums.freebsd.org/threads/using-tmux.40045/)
 * [apmasell/tabbedmux: A GUI to access remote tmux instances over SSH](https://github.com/apmasell/tabbedmux)
+* [erikw/tmux-powerline: Statusbar configuration for tmux that looks like vim-powerline and consist of dynamic segments.](https://github.com/erikw/tmux-powerline)
 * 
 
 
@@ -363,6 +364,11 @@ bind-key S command-prompt -p ssh: "new-window -n %1 'ssh %1'"
 bind-key | split-window -h
 bind-key - split-window -v
 ```
+
+>testa suporte terminal para utf8
+
+`echo -e '\xe2\x82\xac'`
+
 
 
 
