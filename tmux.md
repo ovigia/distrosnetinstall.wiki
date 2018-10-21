@@ -391,11 +391,11 @@ This is basically the setting you're going for:
 
 (for tmux versions <2.5)
 
-bind -t vi-copy y copy-pipe 'xclip -in -selection clipboard'
+`bind -t vi-copy y copy-pipe 'xclip -in -selection clipboard'`
 
 (for tmux versions >=2.5)
 
-bind -T copy-mode-vi y send-keys -X copy-pipe-and-cancel 'xclip -in -selection clipboard'
+`bind -T copy-mode-vi y send-keys -X copy-pipe-and-cancel 'xclip -in -selection clipboard'`
 
 Then hit Ctrl+b [ to enter copy mode. Then hit Space followed by whatever vi movement keys to make a selection. Then, instead of hitting Enter, hit y and the selection will be copied to the clipboard.
 
