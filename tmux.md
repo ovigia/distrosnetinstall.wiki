@@ -53,7 +53,7 @@ tmux -V
 * [Conhecendo o Tmux — Parte 2 – Renato Suero – Medium](https://medium.com/@renatosuero/conhecendo-o-tmux-parte-2-14986421294a)
 * [Conhecendo o Tmux — Parte 3 – Renato Suero – Medium](https://medium.com/@renatosuero/conhecendo-o-tmux-parte-3-52cde47fb233)
 * [Vimux — integrando o tmux no vim – Renato Suero – Medium](https://medium.com/@renatosuero/vimux-integrando-o-tmux-no-vim-15719b9f3be)
-* 
+* [Agilizando o desenvolvimento com tmuxinator – Medium](https://medium.com/@ndrluis/agilizando-o-desenvolvimento-com-tmuxinator-6a49bf80f296)
 
 
 
