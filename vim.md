@@ -96,7 +96,7 @@ setlocal wrapmargin=0
 >[suan/vim-instant-markdown: Instant Markdown previews from VIm!](https://github.com/suan/vim-instant-markdown)
 
 * [Using Vim with the System Clipboard on Linux | Linux.com | The source for Linux information](https://www.linux.com/learn/using-vim-system-clipboard-linux)
-
+* [In line copy and paste to system clipboard | Vim Tips Wiki | FANDOM powered by Wikia](http://vim.wikia.com/wiki/In_line_copy_and_paste_to_system_clipboard)
 ```
 vmap <C-c> :<Esc>`>a<CR><Esc>mx`<i<CR><Esc>my'xk$v'y!xclip -selection c<CR>u
 map <Insert> :set paste<CR>i<CR><CR><Esc>k:.!xclip -o<CR>JxkJx:set nopaste<CR>
