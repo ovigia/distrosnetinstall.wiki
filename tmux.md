@@ -48,6 +48,10 @@ tmux -V
 * [Using tmux | The FreeBSD Forums](https://forums.freebsd.org/threads/using-tmux.40045/)
 * [apmasell/tabbedmux: A GUI to access remote tmux instances over SSH](https://github.com/apmasell/tabbedmux)
 * [erikw/tmux-powerline: Statusbar configuration for tmux that looks like vim-powerline and consist of dynamic segments.](https://github.com/erikw/tmux-powerline)
+* [Conhecendo o Tmux — Parte 1 – Renato Suero – Medium](https://medium.com/@renatosuero/conhecendo-o-tmux-parte-1-a8edd8669bd8)
+* [Conhecendo o Tmux — Parte 2 – Renato Suero – Medium](https://medium.com/@renatosuero/conhecendo-o-tmux-parte-2-14986421294a)
+* [Conhecendo o Tmux — Parte 3 – Renato Suero – Medium](https://medium.com/@renatosuero/conhecendo-o-tmux-parte-3-52cde47fb233)
+* [Vimux — integrando o tmux no vim – Renato Suero – Medium](https://medium.com/@renatosuero/vimux-integrando-o-tmux-no-vim-15719b9f3be)
 * 
 
 
