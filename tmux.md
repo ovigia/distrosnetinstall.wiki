@@ -1,6 +1,8 @@
 # Tmux
 set vi:ft=markdown
 
+tmux -V 
+
 >tmux is a terminal multiplexer, allowing a user to access multiple separate terminal sessions inside a single terminal window or remote terminal session. It is useful for dealing with multiple programs from a command-line interface, and for separating programs from the Unix shell that started the program.[2] It provides much of the same functionality as GNU Screen, but it is distributed under a BSD-like license.  
 [tmux - Wikipedia](https://en.wikipedia.org/wiki/Tmux)
 
@@ -44,6 +46,8 @@ set vi:ft=markdown
 * [tmux shortcuts & cheatsheet](https://gist.github.com/MohamedAlaa/2961058)
 * [soyuka/tmux-current-pane-hostname: Tmux plugin that enables displaying hostname and user of the current pane in your status bar.](https://github.com/soyuka/tmux-current-pane-hostname)
 * [Using tmux | The FreeBSD Forums](https://forums.freebsd.org/threads/using-tmux.40045/)
+* [apmasell/tabbedmux: A GUI to access remote tmux instances over SSH](https://github.com/apmasell/tabbedmux)
+* 
 
 
 
