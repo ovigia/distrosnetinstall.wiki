@@ -54,6 +54,8 @@ tmux -V
 * [Conhecendo o Tmux — Parte 3 – Renato Suero – Medium](https://medium.com/@renatosuero/conhecendo-o-tmux-parte-3-52cde47fb233)
 * [Vimux — integrando o tmux no vim – Renato Suero – Medium](https://medium.com/@renatosuero/vimux-integrando-o-tmux-no-vim-15719b9f3be)
 * [Agilizando o desenvolvimento com tmuxinator – Medium](https://medium.com/@ndrluis/agilizando-o-desenvolvimento-com-tmuxinator-6a49bf80f296)
+*  [“tmux in practice” series of posts – freeCodeCamp.org](https://medium.freecodecamp.org/tmux-in-practice-series-of-posts-ae34f16cfab0)
+
 
 
 
