@@ -374,7 +374,11 @@ bind-key - split-window -v
 
 `echo -e '\xe2\x82\xac'`
 
-
+>ssh remoto
+```
+tmux -CC on the remote instance will create a tmux session  
+tmux -CC a after making an SSH connection will attach to a current tmux session 
+```
 
 
 
