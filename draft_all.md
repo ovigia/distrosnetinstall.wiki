@@ -869,6 +869,12 @@ stow has ignore lists which let you put a file called .stow-local-ignore at the 
 
 [Using GNU Stow to manage your dotfiles](https://gist.github.com/andreibosco/cb8506780d0942a712fc)
 
+[How to use GNU Stow to manage programs installed from source and dotfiles - LinuxConfig.org](https://linuxconfig.org/how-to-use-gnu-stow-to-manage-programs-installed-from-source-and-dotfiles)
+
+[Bash scripting Tutorial - LinuxConfig.org](https://linuxconfig.org/bash-scripting-tutorial)
+
+[GNU Stow - Dotfiles Configuration Manager - Linux CLI - YouTube](https://www.youtube.com/watch?v=zhdO46oqeRw)
+
 
 
 
