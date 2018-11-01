@@ -841,7 +841,33 @@ Want a screenshot? Ctrl-A then h.
 
 [Managing dotfiles with GNU stow - Alex Pearce](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/)
 
+[Use GNU Stow for your dotfiles (Example)](https://coderwall.com/p/ys4rfg/use-gnu-stow-for-your-dotfiles)
 
+```
+Enter GNU Stow
+
+brew install stow # or any package manager
+mkdir ~/dotfiles
+cd dotfiles
+mkdir vim
+touch vim/.vimrc
+git add vim
+git commit -m "Adds vim files to repo"
+stow vim #Drops everything inside vim/* to ~/
+stow -D vim # Uninstalls vim files
+```
+
+[dotfiles - ArchWiki](https://wiki.archlinux.org/index.php/Dotfiles)
+
+[Stow](https://www.gnu.org/software/stow/manual/stow.html#Terminology)
+
+[GNU Stow: How to stow only selected files/folders? - Unix & Linux Stack Exchange](https://unix.stackexchange.com/questions/121910/gnu-stow-how-to-stow-only-selected-files-folders)
+
+```
+stow has ignore lists which let you put a file called .stow-local-ignore at the top of your source tree. In that, you could put \.scripts to have stow ignore that directory and not link it into the target tree.
+```
+
+[Using GNU Stow to manage your dotfiles](https://gist.github.com/andreibosco/cb8506780d0942a712fc)
 
 
 
