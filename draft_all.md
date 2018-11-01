@@ -831,6 +831,16 @@ Want a screenshot? Ctrl-A then h.
 
 [DevDocs API Documentation](https://devdocs.io/)
 
+[How to install xsettingsd on Debian Unstable (Sid) – Kreation Next – Support](https://kreationnext.com/support/how-to-install-xsettingsd-on-debian-unstable-sid/)
+
+[Debian -- Details of package xsettingsd in sid](https://packages.debian.org/sid/xsettingsd)
+
+>xsettingsd is a daemon that implements the XSETTINGS specification. It is intended to be small, fast, and minimally dependent on other libraries. It can serve as an alternative to gnome-settings-daemon for users who are not using the GNOME desktop environment but who still run GTK+ applications and want to configure things such as themes, font antialiasing/hinting, and UI sound effects. 
+
+[GitHub does dotfiles - dotfiles.github.io](http://dotfiles.github.io/)
+
+[Managing dotfiles with GNU stow - Alex Pearce](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/)
+
 
 
 
