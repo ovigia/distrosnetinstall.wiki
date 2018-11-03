@@ -116,3 +116,6 @@ That's it. The most useful commands for working with folds are:
     zShift+r decreases the foldlevel to zero -- all folds will be open.
 
 ```
+
+* [Using the Vim editor](http://www.tldp.org/LDP/intro-linux/html/sect_06_02.html)
+
