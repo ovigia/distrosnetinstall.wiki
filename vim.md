@@ -102,3 +102,17 @@ vmap <C-c> :<Esc>`>a<CR><Esc>mx`<i<CR><Esc>my'xk$v'y!xclip -selection c<CR>u
 map <Insert> :set paste<CR>i<CR><CR><Esc>k:.!xclip -o<CR>JxkJx:set nopaste<CR>
 ```
 
+* [How to enable and use code folding in Vim? - Unix & Linux Stack Exchange](https://unix.stackexchange.com/questions/141097/how-to-enable-and-use-code-folding-in-vim)
+
+```
+That's it. The most useful commands for working with folds are:
+
+    zo opens a fold at the cursor.
+    zShift+o opens all folds at the cursor.
+    zc closes a fold at the cursor.
+    zm increases the foldlevel by one.
+    zShift+m closes all open folds.
+    zr decreases the foldlevel by one.
+    zShift+r decreases the foldlevel to zero -- all folds will be open.
+
+```
