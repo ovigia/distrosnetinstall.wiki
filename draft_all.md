@@ -875,6 +875,23 @@ stow has ignore lists which let you put a file called .stow-local-ignore at the 
 
 [GNU Stow - Dotfiles Configuration Manager - Linux CLI - YouTube](https://www.youtube.com/watch?v=zhdO46oqeRw)
 
+[256 Colors - Cheat Sheet - Xterm, HEX, RGB, HSL](https://jonasjacek.github.io/colors/)
+
+It is good idea to add
+Code:
+
+Xft.dpi:                                96
+Xft.autohint:                           0
+Xft.antialias:                          1
+Xft.hinting:                            1
+Xft.rgba:                               rgb
+Xft.hintstyle:                          hintslight
+Xft.lcdfilter:                          lcddefault
+
+to ~/.Xdefaults. Then add xrdb -merge ~/.Xdefaults to your X session startup script.
+This emulates usage of such tools like mate-settings-daemon ot gnome-settings-daemon.
+The fonts of all your Qt, GTK and others applications will be always resized to 96dpi and will be nicer.
+
 
 
 
