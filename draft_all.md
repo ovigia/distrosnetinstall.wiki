@@ -892,6 +892,6 @@ to ~/.Xdefaults. Then add xrdb -merge ~/.Xdefaults to your X session startup scr
 This emulates usage of such tools like mate-settings-daemon ot gnome-settings-daemon.
 The fonts of all your Qt, GTK and others applications will be always resized to 96dpi and will be nicer.
 
-
+[webpro/awesome-dotfiles: A curated list of dotfiles resources.](https://github.com/webpro/awesome-dotfiles)
 
 
