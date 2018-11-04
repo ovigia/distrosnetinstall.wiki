@@ -902,5 +902,14 @@ The fonts of all your Qt, GTK and others applications will be always resized to 
 
 `criar .netrc`
 
+[Pos Install Arch Linux + i3 + Polybar + Pywal - YouTube](https://www.youtube.com/watch?v=DdJb2N8twbU)
+
+[Instalando e configurando o i3WM no Ubuntu Minimal - YouTube](https://www.youtube.com/watch?v=z5vtjmnGBKQ)
+
+[mpv.io](https://mpv.io/manual/master/)
+
+`volume=50`
+
+
 
 
