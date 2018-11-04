@@ -909,7 +909,14 @@ The fonts of all your Qt, GTK and others applications will be always resized to 
 [mpv.io](https://mpv.io/manual/master/)
 
 `volume=50`
+`window-scale=0.5`
 
+[Customizing Your Terminal: Adding Color and Information to Your Prompt](https://www.youtube.com/watch?v=LXgXV7YmSiU)
+
+[flipsidecreations/dotfiles: Lawrence Systems Dot Files](https://github.com/flipsidecreations/dotfiles)
+>PS1 muito cool
+
+[LearnLinux.tv - YouTube](https://www.youtube.com/user/JtheLinuxguy/playlists)
 
 
 
