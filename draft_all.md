@@ -917,6 +917,29 @@ The fonts of all your Qt, GTK and others applications will be always resized to 
 >PS1 muito cool
 
 [LearnLinux.tv - YouTube](https://www.youtube.com/user/JtheLinuxguy/playlists)
+>muito bom, ubuntu server
+
+[Shell Scripting Tutorial - YouTube](https://www.youtube.com/watch?v=hwrnmQumtPw&list=PLs9-H7fgc6todzrEHPfU4OXCmw8XaZI6k)
+
+[mpv - Gentoo Wiki](https://wiki.gentoo.org/wiki/Mpv)
+```
+# Always allow seeking, e.g. allow seeking within a local cache of HTTP stream
+force-seekable=yes
+# Always open a video window even with no video
+force-window=yes
+# Don't exit when the end of playlist is reached
+keep-open=yes
+# Always save the current playback position on exit
+save-position-on-quit=yes
+```
+[mpv-config/mpv.conf at master · Argon-/mpv-config](https://github.com/Argon-/mpv-config/blob/master/mpv.conf)
+
+[base16-builder/base16-builder: Base16 Builder is a nimble command-line tool that generates themes for your favourite programs.](https://github.com/base16-builder/base16-builder)
+
+[xterm - Xresources Settings & DropDown Terminal - Linux GUI - YouTube](https://www.youtube.com/watch?v=mAUQsNUnk9I)
+
+
+
 
 
 
