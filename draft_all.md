@@ -894,4 +894,13 @@ The fonts of all your Qt, GTK and others applications will be always resized to 
 
 [webpro/awesome-dotfiles: A curated list of dotfiles resources.](https://github.com/webpro/awesome-dotfiles)
 
+[MultiCD](https://multicd.us/)
+
+`dd status=progress`
+
+[Permanently authenticating with Git repositories - Atlassian Documentation](https://confluence.atlassian.com/bitbucketserver/permanently-authenticating-with-git-repositories-776639846.html)
+
+`criar .netrc`
+
+
 
