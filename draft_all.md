@@ -938,6 +938,8 @@ save-position-on-quit=yes
 
 [xterm - Xresources Settings & DropDown Terminal - Linux GUI - YouTube](https://www.youtube.com/watch?v=mAUQsNUnk9I)
 
+[Oracle just killed Solaris/SPARC/ZFS teams ... | The FreeBSD Forums](https://forums.freebsd.org/threads/oracle-just-killed-solaris-sparc-zfs-teams.62320/)
+
 
 
 
