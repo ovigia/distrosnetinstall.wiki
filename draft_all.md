@@ -1025,4 +1025,18 @@ https://www.lesbonscomptes.com/recoll/ -- Index and search the contents and meta
 
 [agermanidis/autosub: Command-line utility for auto-generating subtitles for any video file](https://github.com/agermanidis/autosub)
 
+like ncdu - 'du -k --max-depth=2 * | sort -rn | head'
+
+https://newsboat.org/ Newsboat, fantastic RSS reader, built on top of newsbeuter.
+
+http://www.mutt.org/ Mutt for email of course.
+
+https://vifm.info/ Vifm file manager, I am using it for everything, not having any other file manager on my system.
+
+https://github.com/pimutils/khal Khal for calendar.
+
+https://github.com/scheibler/khard/ Khard for contacts.
+
+https://github.com/pimutils/vdirsyncer Vdirsyncer to sync calendar and contacts with any web calendar service. 
+
 
