@@ -941,6 +941,7 @@ save-position-on-quit=yes
 [Oracle just killed Solaris/SPARC/ZFS teams ... | The FreeBSD Forums](https://forums.freebsd.org/threads/oracle-just-killed-solaris-sparc-zfs-teams.62320/)
 
 **reddit alternativas**
+
 https://voat.co
 
 https://raddle.me
@@ -965,4 +966,29 @@ https://poal.co
 [Home · deviantfero/wpgtk Wiki](https://github.com/deviantfero/wpgtk/wiki)
 
 [how to: customize GNU/linux with wpgtk 1/3 - YouTube](https://www.youtube.com/watch?v=jmY5NEPI4RM)
+
+https://addons.mozilla.org/en-US/firefox/addon/unload-tabs/
+
+https://addons.mozilla.org/en-US/firefox/addon/auto-tab-discard/
+
+---
+[tmux — Real Estate Agent for Your Computer – DoomHammer’s Toolbox – Medium](https://medium.com/doomhammers-toolbox/tmux-real-estate-agent-for-your-computer-257444d4ac34)
+
+[Tmux Plugin Manager](https://github.com/tmux-plugins/tpm)
+
+[tmux-resurrect](https://github.com/tmux-plugins/tmux-resurrect)
+
+[tmux-continuum](https://github.com/tmux-plugins/tmux-continuum)
+
+[Tmux Pomodoro](https://github.com/justincampbell/tmux-pomodoro)
+
+[Tmux Man](https://github.com/knakayama/tmux-man)
+
+**[rothgar/awesome-tmux: A list of awesome resources for tmux](https://github.com/rothgar/awesome-tmux)**
+
+[Clear firefox internal database at once to boost performance : commandline](https://old.reddit.com/r/commandline/comments/9y3imz/clear_firefox_internal_database_at_once_to_boost/)
+
+`for a in *.sqlite; do /usr/bin/sqlite3 $a vacuum; done `
+
+
 
