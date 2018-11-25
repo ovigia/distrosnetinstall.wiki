@@ -940,8 +940,29 @@ save-position-on-quit=yes
 
 [Oracle just killed Solaris/SPARC/ZFS teams ... | The FreeBSD Forums](https://forums.freebsd.org/threads/oracle-just-killed-solaris-sparc-zfs-teams.62320/)
 
+**reddit alternativas**
+https://voat.co
 
+https://raddle.me
 
+https://saidit.net
 
+https://notabug.io
 
+https://poal.co
+---
+[Repair Manuals for Every Thing - iFixit](https://www.ifixit.com/Guide)
+
+[ManualsLib - Makes it easy to find manuals online!](https://www.manualslib.com/)
+
+---
+[[bspwm] - wpgtk v5.8.0 / did I mention GTK+ live reload? : unixporn](https://old.reddit.com/r/unixporn/comments/9yj03g/bspwm_wpgtk_v580_did_i_mention_gtk_live_reload/)
+
+[deviantfero/wpgtk: a colorscheme, wallpaper and template manager for *nix](https://github.com/deviantfero/wpgtk)
+
+![](https://camo.githubusercontent.com/fe3c782f059b754fb24fbd82be44d8dd3fe34b57/68747470733a2f2f692e696d6775722e636f6d2f5576566f6e756e2e676966)
+
+[Home · deviantfero/wpgtk Wiki](https://github.com/deviantfero/wpgtk/wiki)
+
+[how to: customize GNU/linux with wpgtk 1/3 - YouTube](https://www.youtube.com/watch?v=jmY5NEPI4RM)
 
