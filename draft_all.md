@@ -1011,4 +1011,18 @@ hardstatus string '%{gk}[ %{G}%H %{g}][%= %{wk}%?%-Lw%?%{=b kR}(%{W}%n*%f %t%?(%
 
 [firecat53/keepmenu: Dmenu/Rofi frontend for Keepass databases](https://github.com/firecat53/keepmenu)
 
+[dbcli/pgcli: Postgres CLI with autocompletion and syntax highlighting](https://github.com/dbcli/pgcli)
+
+[alebcay/awesome-shell: A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php.](https://github.com/alebcay/awesome-shell)
+
+Calculator: https://github.com/jarun/bcal
+
+task [https://taskwarrior.org/]
+
+cmus [https://cmus.github.io/]
+
+https://www.lesbonscomptes.com/recoll/ -- Index and search the contents and metadata of (pdf, word, etc) documents
+
+[agermanidis/autosub: Command-line utility for auto-generating subtitles for any video file](https://github.com/agermanidis/autosub)
+
 
