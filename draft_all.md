@@ -990,5 +990,25 @@ https://addons.mozilla.org/en-US/firefox/addon/auto-tab-discard/
 
 `for a in *.sqlite; do /usr/bin/sqlite3 $a vacuum; done `
 
+---
+**gnu screen**
+
+```
+termcapinfo xterm* G0:is=\E[?4l\E>:ti@:te@
+termcapinfo linux me=\E[m:AX
+#termcapinfo xterm* ti@:te@
+startup_message off
+vbell off
+autodetach on
+altscreen on
+shelltitle "$ |bash"
+defscrollback 10000
+defutf8 on
+nonblock on
+hardstatus alwayslastline
+hardstatus string '%{gk}[ %{G}%H %{g}][%= %{wk}%?%-Lw%?%{=b kR}(%{W}%n*%f %t%?(%u)%?%{=b kR})%{= kw}%?%+Lw%?%?%= %{g}][%{Y}%l%{g}]%{=b C}[ %m/%d %c %D ]%{W}%= %{d}[%{=b G}%1`] [%{=b Y}%2`][%{=b B}%3`] [%{=b R}%4`] [%{=b M}%5`] [%{=b C}%6`]'
+```
+
+[firecat53/keepmenu: Dmenu/Rofi frontend for Keepass databases](https://github.com/firecat53/keepmenu)
 
 
