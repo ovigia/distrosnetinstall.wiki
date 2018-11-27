@@ -1043,3 +1043,15 @@ https://github.com/pimutils/vdirsyncer Vdirsyncer to sync calendar and contacts 
 
 [How to Customise and Pimp Your Bash Prompt in Linux - Make Tech Easier](https://www.maketecheasier.com/customise-bash-prompt-linux/)
 
+[Making The Linux Command Line A Little Friendlier - Make Tech Easier](https://www.maketecheasier.com/making-the-linux-command-line-a-little-friendlier/)
+
+[Solarized](https://ethanschoonover.com/solarized/)
+
+[base16](http://chriskempson.com/projects/base16/)
+
+[morhetz/gruvbox: Retro groove color scheme for Vim](https://github.com/morhetz/gruvbox)
+
+
+
+
+
