@@ -1039,4 +1039,7 @@ https://github.com/scheibler/khard/ Khard for contacts.
 
 https://github.com/pimutils/vdirsyncer Vdirsyncer to sync calendar and contacts with any web calendar service. 
 
+![](https://imgcdn.maketecheasier.com/2017/05/terminalsexy.jpg)
+
+[How to Customise and Pimp Your Bash Prompt in Linux - Make Tech Easier](https://www.maketecheasier.com/customise-bash-prompt-linux/)
 
