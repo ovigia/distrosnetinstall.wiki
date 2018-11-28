@@ -1051,6 +1051,8 @@ https://github.com/pimutils/vdirsyncer Vdirsyncer to sync calendar and contacts 
 
 [morhetz/gruvbox: Retro groove color scheme for Vim](https://github.com/morhetz/gruvbox)
 
+[jesseduffield/lazygit: simple terminal UI for git commands](https://github.com/jesseduffield/lazygit)
+
 
 
 
