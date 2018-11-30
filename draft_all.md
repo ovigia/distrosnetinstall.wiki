@@ -1065,6 +1065,6 @@ https://github.com/pimutils/vdirsyncer Vdirsyncer to sync calendar and contacts 
 
 [Howto: Find an old computer | Motho ke motho ka botho](https://kmandla.wordpress.com/2010/10/30/howto-find-an-old-computer/)
 
-
+[#rice - list o' resources](https://rizonrice.github.io/resources)
 
 
