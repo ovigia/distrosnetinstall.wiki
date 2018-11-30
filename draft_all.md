@@ -1061,5 +1061,10 @@ https://github.com/pimutils/vdirsyncer Vdirsyncer to sync calendar and contacts 
 
 [Motho ke motho ka botho | K.Mandla's blog of Linux experiences](https://kmandla.wordpress.com/)
 
+[LinuxCommand.org: Tips, News And Rants: Project: Building An All-Text Linux Workstation - Part 1](http://lcorg.blogspot.com/2009/02/project-building-all-text-linux.html)
+
+[Howto: Find an old computer | Motho ke motho ka botho](https://kmandla.wordpress.com/2010/10/30/howto-find-an-old-computer/)
+
+
 
 
