@@ -1053,7 +1053,13 @@ https://github.com/pimutils/vdirsyncer Vdirsyncer to sync calendar and contacts 
 
 [jesseduffield/lazygit: simple terminal UI for git commands](https://github.com/jesseduffield/lazygit)
 
+[How to find minimalist programs](http://lukesmith.xyz/blog/how-to-find-minimalist-programs.html)
 
+[True Colour (16 million colours) support in various terminal applications and terminals](https://gist.github.com/XVilka/8346728)
+
+[Inconsolation | Adventures with lightweight and minimalist software for Linux](https://inconsolation.wordpress.com/)
+
+[Motho ke motho ka botho | K.Mandla's blog of Linux experiences](https://kmandla.wordpress.com/)
 
 
 
