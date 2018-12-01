@@ -1067,4 +1067,7 @@ https://github.com/pimutils/vdirsyncer Vdirsyncer to sync calendar and contacts 
 
 [#rice - list o' resources](https://rizonrice.github.io/resources)
 
+[mbadolato/iTerm2-Color-Schemes: Over 175 terminal color schemes/themes for iTerm/iTerm2 (with ports to Terminal, Konsole, PuTTY, Xresources, XRDB, Remina, Termite, XFCE, Tilda, and Terminator)](https://github.com/mbadolato/iTerm2-Color-Schemes)
+
+
 
