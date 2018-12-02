@@ -1081,6 +1081,22 @@ https://github.com/pimutils/vdirsyncer Vdirsyncer to sync calendar and contacts 
 
 [A Minimalist Guide to SQLite](https://tech.marksblogg.com/sqlite3-tutorial-and-guide.html)
 
+[The Power to Serve – FreeBSD Power Management | 𝚟𝚎𝚛𝚖𝚊𝚍𝚎𝚗](https://vermaden.wordpress.com/2018/11/28/the-power-to-serve-freebsd-power-management/)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
