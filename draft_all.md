@@ -1069,5 +1069,18 @@ https://github.com/pimutils/vdirsyncer Vdirsyncer to sync calendar and contacts 
 
 [mbadolato/iTerm2-Color-Schemes: Over 175 terminal color schemes/themes for iTerm/iTerm2 (with ports to Terminal, Konsole, PuTTY, Xresources, XRDB, Remina, Termite, XFCE, Tilda, and Terminator)](https://github.com/mbadolato/iTerm2-Color-Schemes)
 
+[slomkowski/bash-full-of-colors: Advanced .bashrc and .bash_profile coming together with colorful output.](https://github.com/slomkowski/bash-full-of-colors)
+
+[base16-builder/base16-builder: Base16 Builder is a nimble command-line tool that generates themes for your favourite programs.](https://github.com/base16-builder/base16-builder)
+
+[alebcay/awesome-shell: A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php.](https://github.com/alebcay/awesome-shell)
+
+[dbcli/pgcli: Postgres CLI with autocompletion and syntax highlighting](https://github.com/dbcli/pgcli)
+
+[SQLite tutorial - the sqlite3 command line tool](http://zetcode.com/db/sqlite/tool/)
+
+[A Minimalist Guide to SQLite](https://tech.marksblogg.com/sqlite3-tutorial-and-guide.html)
+
+
 
 
