@@ -1083,6 +1083,8 @@ https://github.com/pimutils/vdirsyncer Vdirsyncer to sync calendar and contacts 
 
 [The Power to Serve – FreeBSD Power Management | 𝚟𝚎𝚛𝚖𝚊𝚍𝚎𝚗](https://vermaden.wordpress.com/2018/11/28/the-power-to-serve-freebsd-power-management/)
 
+[Making Websites with R Markdown and blogdown](https://slides.yihui.name/2017-rstudio-webinar-blogdown-Yihui-Xie.html#1)
+
 
 
 
