@@ -1085,9 +1085,19 @@ https://github.com/pimutils/vdirsyncer Vdirsyncer to sync calendar and contacts 
 
 [Making Websites with R Markdown and blogdown](https://slides.yihui.name/2017-rstudio-webinar-blogdown-Yihui-Xie.html#1)
 
+[Tutorial: Urxvt: transparency](https://ctkarch.org/documentation/tutorials/tuto.php?page=urxvt-transpa.xml&en)
 
+```
+- For real transparency (composite):
 
+urxvt*depth: 32
+urxvt*background: rgba:0000/0000/0200/c800
 
+- For fake transparency:
+
+urxvt*transparent: true
+urxvt*shading: 30
+```
 
 
 
