@@ -1098,8 +1098,9 @@ urxvt*background: rgba:0000/0000/0200/c800
 urxvt*transparent: true
 urxvt*shading: 30
 ```
+![](https://raw.githubusercontent.com/addy-dclxvi/almighty-dotfiles/master/preview-obmenu.jpg)
 
-
+[GitHub - addy-dclxvi/almighty-dotfiles: A dump repository of my dotfiles since the first time I learned ricing. So everything is really messy here.](https://github.com/addy-dclxvi/almighty-dotfiles)
 
 
 
