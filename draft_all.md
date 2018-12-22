@@ -1102,10 +1102,54 @@ urxvt*shading: 30
 
 [GitHub - addy-dclxvi/almighty-dotfiles: A dump repository of my dotfiles since the first time I learned ricing. So everything is really messy here.](https://github.com/addy-dclxvi/almighty-dotfiles)
 
+- [The Lazy Man's Guide to Ricing Linux (WM-i3)](https://sinister.ly/Thread-Tutorial-The-Lazy-Man-s-Guide-to-Ricing-Linux-WM-i3)
+
+```
+This basically consists of putting the config files in the correct places. There are way too many config files for me to go over every single one, but here's my layout so that you have some kind of reference:
+
+/home/insidious
+.Xresources
+.xinitrc
+.vimrc
+.zshrc
+.weechat -> weechat.conf buffers.conf
+
+/home/insidious/.config:
+i3 -> config, i3blocks.conf
+compton.conf
+neofetch -> config
+ranger -> rc.conf
+
+/home/insidious/.scripts
+all my scripts for i3blocks
+```
+
+>General Tips + Tricks:
+install pulseaudio-ctl to control your volume
+install playerctl for displaying different information about
+
+>make sure to start up your programs correctly in .xinitrc or your i3 configuration.
 
 
+>fonts that support powerline configs: https://github.com/powerline/fonts
+infinality fonts-improved font rendering: https://bohoomil.com/
+Oh-my-zsh for great and useful terminal themes/plugins: https://github.com/robbyrussell/oh-my-zsh
 
+>Some dotfiles I used (credit to Alex Booker + mbellgb + hermes2xgreat):
+https://github.com/alexbooker/dotfiles/tree/ubuntu
+https://gist.github.com/mbellgb/d7ea9857...c9409631eb
+https://github.com/hermes2xgreat/i3.neon.space
 
+>My Dotfiles:
+https://github.com/InsidiousMind
+
+![](https://thumbs.gfycat.com/KaleidoscopicPleasantAmmonite-size_restricted.gif)
+
+- [Coding blog | Protesilaos Stavrou](https://protesilaos.com/codelog/)
+- [Prot16 themes for XFCE4 Terminal | Protesilaos Stavrou](https://protesilaos.com/codelog/prot16-xfce4-terminal/)
+- [Prot16 syntax themes | Protesilaos Stavrou](https://protesilaos.com/schemes/)
+- [Now using Vim without plugins | Protesilaos Stavrou](https://protesilaos.com/codelog/2018-11-24-vim-no-plugins/)
+- 
 
 
 
