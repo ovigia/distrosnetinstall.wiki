@@ -1199,6 +1199,23 @@ stow bin bspwm cli-tools colours extra fonts gtk shell polybar vim xorg music
 - [Manage dotfiles with GNU Stow | Protesilaos Stavrou](https://protesilaos.com/codelog/gnu-stow-dotfiles/)
 - [sorin-ionescu/prezto: The configuration framework for Zsh](https://github.com/sorin-ionescu/prezto)
 - [Protesilaos Stavrou / dotfiles · GitLab](https://gitlab.com/protesilaos/dotfiles)
+- [Today I learned: mpv for online video streaming | Protesilaos Stavrou](https://protesilaos.com/codelog/til-mpv-streaming/)
+
+```
+# Templates
+https://www.youtube.com/feeds/videos.xml?user=THE-USERNAME
+https://www.youtube.com/feeds/videos.xml?channel_id=THE-ID
+
+# Example with my channel's actual url (last part is the id)
+https://www.youtube.com/channel/UC0uTPqBCFIpZxlz_Lv1tk_g
+
+# Example with my channel's RSS feed
+https://www.youtube.com/feeds/videos.xml?channel_id=UC0uTPqBCFIpZxlz_Lv1tk_g
+```
+
+- [arch linux for dummies · jieverson/dotfiles Wiki](https://github.com/jieverson/dotfiles/wiki/arch-linux-for-dummies)
+- [bspwm for dummies · windelicato/dotfiles Wiki](https://github.com/windelicato/dotfiles/wiki/bspwm-for-dummies)
+
 
 
 
