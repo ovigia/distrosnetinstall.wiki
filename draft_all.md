@@ -1149,8 +1149,56 @@ https://github.com/InsidiousMind
 - [Prot16 themes for XFCE4 Terminal | Protesilaos Stavrou](https://protesilaos.com/codelog/prot16-xfce4-terminal/)
 - [Prot16 syntax themes | Protesilaos Stavrou](https://protesilaos.com/schemes/)
 - [Now using Vim without plugins | Protesilaos Stavrou](https://protesilaos.com/codelog/2018-11-24-vim-no-plugins/)
-- 
+- [How to: BSPWM on Debian Sid | Protesilaos Stavrou](https://protesilaos.com/codelog/how-to-bspwm-debian-sid/)
 
+```
+# essentials
+sudo apt install git stow curl scrot feh materia-gtk-theme rxvt-unicode bspwm suckless-tools sxhkd xbacklight compton dunst libnotify-bin rsync i3lock lxappearance
+
+# essentials + extras
+sudo apt install git stow curl qtpass fonts-roboto fonts-hack-ttf neomutt abook ranger newsboat scrot feh materia-gtk-theme rxvt-unicode mpd mpc ncmpcpp bspwm suckless-tools sxhkd xbacklight compton dunst mpv youtube-dl imagemagick libnotify-bin taskwarrior w3m zathura firefox thunderbird redshift dtrx rsync i3lock lxappearance fonts-font-awesome
+```
+
+>mint theme
+
+```
+# Get the source files
+git clone https://github.com/linuxmint/mint-y-icons.git --depth 1
+
+# Enter the mint-y-icons directory
+cd mint-y-icons
+
+# Sync the source files to the system (makes the icons available to all users) 
+sudo rsync -avzr usr/share/icons/* /usr/share/icons/
+```
+
+>gnu stow
+
+```
+# switch your current directory to my dotfiles
+cd ~/dotfiles-prot
+
+# use stow to create symlinks
+# all parts of the working environment go to their right place
+# here are my essentials
+stow bin bspwm cli-tools colours extra fonts gtk shell polybar vim xorg music
+```
+>newsboat
+
+```
+# Filters
+# =======
+
+# What goes after `query:` is the text that newsboat displays
+"query:Blogs:tags # \"Blogs\""
+"query:Git Packages:tags # \"Packages\""
+
+"query:Unread Articles:unread = \"yes\""
+```
+
+- [Manage dotfiles with GNU Stow | Protesilaos Stavrou](https://protesilaos.com/codelog/gnu-stow-dotfiles/)
+- [sorin-ionescu/prezto: The configuration framework for Zsh](https://github.com/sorin-ionescu/prezto)
+- [Protesilaos Stavrou / dotfiles · GitLab](https://gitlab.com/protesilaos/dotfiles)
 
 
 
