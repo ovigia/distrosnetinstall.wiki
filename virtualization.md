@@ -16,8 +16,26 @@ três métodos a testar
 
 
 ### kvm
-- [kvm]()
+- [HOWTO - KVM](https://www.linux-kvm.org/page/HOWTO)
+- [KVM - Debian Wiki](https://wiki.debian.org/KVM)
+- [SPICE - KVM](https://www.linux-kvm.org/page/SPICE)
+- [How to install KVM server on Debian Linux 9 Headless Server - nixCraft](https://www.cyberciti.biz/faq/install-kvm-server-debian-linux-9-headless-server/)
+- [How to Install and Use QEMU on Debian 9 – Linux Hint](https://linuxhint.com/install_qemu_debian/)
+- [Install And Set Up KVM On Ubuntu 18.04 Bionic Beaver Linux - LinuxConfig.org](https://linuxconfig.org/install-and-set-up-kvm-on-ubuntu-18-04-bionic-beaver-linux)
 
+```
+$ lscpu | grep Virt
+Virtualization:        VT-x
+```
+
+
+```
+# apt install qemu-kvm libvirt-clients qemu-utils libvirt-daemon-system
+# adduser <youruser> libvirt
+# adduser <youruser> libvirt-qemu
+```
+
+`# virsh list --all`
 
 
 ### vbox
