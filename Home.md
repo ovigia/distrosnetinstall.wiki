@@ -8,6 +8,7 @@ testes com diversas distros GNU/Linux bem como BSDs, preferencialmente sem _syst
 - [USB flash installation media - ArchWiki](https://wiki.archlinux.org/index.php/USB_flash_installation_media)
 - [Linux dd command explained for beginners (8 examples)](https://www.howtoforge.com/linux-dd-command/)
 - [Creating and using a live installation image :: Fedora Docs Site](https://docs.fedoraproject.org/en-US/quick-docs/creating-and-using-a-live-installation-image/)
+- [How to install Linux Mint via USB - Linux Mint Community](https://community.linuxmint.com/tutorial/view/744)
 
 `#dd bs=4M if=/path/to/archlinux.iso of=/dev/sdx status=progress oflag=sync`
 
