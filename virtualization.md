@@ -17,6 +17,8 @@ três métodos a testar
 
 ### kvm
 - [HOWTO - KVM](https://www.linux-kvm.org/page/HOWTO)
+- [QEMU - ArchWiki](https://wiki.archlinux.org/index.php/QEMU#Installation)
+- [KVM - ArchWiki](https://wiki.archlinux.org/index.php/KVM)
 - [KVM - Debian Wiki](https://wiki.debian.org/KVM)
 - [SPICE - KVM](https://www.linux-kvm.org/page/SPICE)
 - [How to install KVM server on Debian Linux 9 Headless Server - nixCraft](https://www.cyberciti.biz/faq/install-kvm-server-debian-linux-9-headless-server/)
