@@ -636,6 +636,8 @@ URxvt*color15: white
 
 [rxvt-unicode settings for gnome-terminal-like colors](https://gist.github.com/rafaelmartins/5702105)
 
+[rxvt-unicode for gnome-terminal refugees : Inside 245-5D](http://blog.ezyang.com/2010/01/rxvt-unicode-for-gnome-terminal-refugees/)
+
 [X Window selection - Wikipedia](https://en.wikipedia.org/wiki/X_Window_selection)
 
 [autocutsel](http://www.nongnu.org/autocutsel/)
