@@ -1218,7 +1218,11 @@ https://www.youtube.com/feeds/videos.xml?channel_id=UC0uTPqBCFIpZxlz_Lv1tk_g
 - [arch linux for dummies · jieverson/dotfiles Wiki](https://github.com/jieverson/dotfiles/wiki/arch-linux-for-dummies)
 - [bspwm for dummies · windelicato/dotfiles Wiki](https://github.com/windelicato/dotfiles/wiki/bspwm-for-dummies)
 
+#### bitchute
 
+```
+$ url="$(curl -s https://www.bitchute.com/video/DFCm-_K25M0/ | grep -Eoi '<source [^>]+>' | grep -Eo 'src="[^\"]+"' | grep -Eo '(http|https)://[^"]+')"; mpv --vo=opengl,drm,tct,caca --ao=alsa,pulse "$url"
+```
 
 
 
