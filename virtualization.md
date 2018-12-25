@@ -39,6 +39,10 @@ Virtualization:        VT-x
 
 `# virsh list --all`
 
+>There is no gir1.2-spice-client-gtk-3.0 in Ubuntu 18.04/Mint 19 because it was renamed.
+sudo apt install **gir1.2-spiceclientgtk-3.0**
+
+
 
 ### vbox
 - [vbox]()
