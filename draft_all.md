@@ -1224,6 +1224,11 @@ https://www.youtube.com/feeds/videos.xml?channel_id=UC0uTPqBCFIpZxlz_Lv1tk_g
 $ url="$(curl -s https://www.bitchute.com/video/DFCm-_K25M0/ | grep -Eoi '<source [^>]+>' | grep -Eo 'src="[^\"]+"' | grep -Eo '(http|https)://[^"]+')"; mpv --vo=opengl,drm,tct,caca --ao=alsa,pulse "$url"
 ```
 
+[FreeBSD 12 released: Here is how to upgrade FreeBSD 11 to 12 - nixCraft](https://www.cyberciti.biz/open-source/freebsd-12-released-here-is-how-to-upgrade-freebsd/)
+
+[View log files in Ubuntu Linux - nixCraft](https://www.cyberciti.biz/faq/ubuntu-linux-gnome-system-log-viewer/)
+
+
 
 
 
