@@ -1244,6 +1244,12 @@ rik@flatearth:/lusitania/projectosgit/t430mxlinux/dotfiles/dmwm/.config
 
 > para unlink acrescentar -D
 ```
+[Vim screencast #63: Dotfiles - YouTube](https://www.youtube.com/watch?v=__0Dquj7y9g)
+
+[Managing Dotfiles With GNU Stow - Jack Baty](https://www.baty.net/2018/managing-dotfiles-with-gnu-stow/)
+
+[Managing dotfiles using GNU Stow](https://www.bharatkalluri.in/post/manage-dotfiles-using-stow/)
+
 
 
 
