@@ -1230,7 +1230,20 @@ $ url="$(curl -s https://www.bitchute.com/video/DFCm-_K25M0/ | grep -Eoi '<sourc
 
 [Welcome to ArchLabs’ Linux Documentation! — ArchLabs Linux Documentation 0.0.9 documentation](https://archlabslinux.gitlab.io/docs/)
 
+### gnu stow
 
+[GNU Stow - Dotfiles Configuration Manager - Linux CLI - YouTube](https://www.youtube.com/watch?v=zhdO46oqeRw)
+
+```
+stow -v -t ~/folder_destino folder_dotfiles
+
+$ stow -v -t ~/.config newsbeuter                                                        
+LINK: config => ../../../lusitania/projectosgit/t430mxlinux/dotfiles/dmwm/.config/newsbeuter/config
+LINK: urls => ../../../lusitania/projectosgit/t430mxlinux/dotfiles/dmwm/.config/newsbeuter/urls
+rik@flatearth:/lusitania/projectosgit/t430mxlinux/dotfiles/dmwm/.config
+
+> para unlink acrescentar -D
+```
 
 
 
