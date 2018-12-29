@@ -1254,7 +1254,137 @@ rik@flatearth:/lusitania/projectosgit/t430mxlinux/dotfiles/dmwm/.config
 
 [Protesilaos Stavrou / dotfiles · GitLab](https://gitlab.com/protesilaos/dotfiles)
 
+### arch linux install
 
+[Arch Install Por Ike Santos - Pastebin.com](https://pastebin.com/YWM9eXL4)
+
+```
+Arch Linux Install Por : Ike Santos Update : 10/10/2018
+ 
+1 :fdisk /dev/sda (opcional)-   loadkeys pt-latin1
+ 
+2 :cfdisk (criar duas partiçoes : sda2 Swap 2 gb : sda1 o resto do disco)
+ 
+3 :mkfs.ext4 /dev/sda1
+ 
+4 :mkswap /dev/sda2
+ 
+5 :swapon /dev/sda2
+ 
+6 :mount /dev/sda1 /mnt
+ 
+6.1 : pacman -Sy reflector
+ 
+6.2 : reflector --verbose --latest 5 --sort rate --save /etc/pacman.d/mirrorlist
+ 
+6.3 : pacman -Syy
+ 
+7 :pacstrap /mnt base
+ 
+8 :genfstab -U /mnt >> /mnt/etc/fstab
+ 
+9 :arch-chroot /mnt
+ 
+10 ;ln -sf /usr/share/zoneinfo/Portugal/Europe /etc/localtime
+ 
+11 :hwclock --systohc
+ 
+12 :nano /etc/locale.gen  (descomentar pt_pt utf8)
+ 
+13 :locale-gen
+ 
+14 :nano /etc/locale.conf  (colocar) LANG=pt_PT.UTF-8
+ 
+15 :pacman -Sy networkmanager sudo
+ 
+16 :nano /etc/hostname (colocar nome do user ) (ike)
+ 
+17:mkinitcpio -p linux
+ 
+18 :passwd    (password de root)
+ 
+19 :pacman -Sy grub
+ 
+20 :grub-install /dev/sda
+ 
+21 :grub-mkconfig -o /boot/grub/grub.cfg
+ 
+22 :exit
+ 
+23 : reboot
+ 
+----------------------------------------------------------------------------------
+ 
+Depois de instalaçao
+ 
+Loguin : root + password
+ 
+0.1 :  systemctl start NetworkManager.service
+ 
+0.2 :  systemctl enable NetworkManager.service
+ 
+ 
+1 : useradd -m -G wheel -s /bin/bash ike
+ 
+2 : passwd ike
+ 
+3 : visudo (descomentar) %wheel ALL=(ALL) ALL             (:x para sair de visudo)
+ 
+4 : pacman -Syy  xorg xorg-server xfce4 xfce4-goodies pulseaudio pulseaudio-alsa lxdm xf86-video-nouveau  
+ 
+5 : sudo systemctl enable lxdm.service
+ 
+6 : (opcional - codecs e apps ) pacman -S smplayer lxmusic pinta chromium kodi pavucontrol xarchiver  gnome-system-monitor min vlc simplescreenrecorder a52dec faac faad2 flac jasper lame libdca libdv libmad libmpeg2 libtheora libvorbis libxv wavpack x264 xvidcore gst-plugins-base gst-plugins-base-libs gst-plugins-good gst-plugins-bad gst-plugins-ugly flashplugin libdvdcss libdvdread libdvdnav gecko-mediaplayer dvd+rw-tools dvdauthor dvgrab cdrdao zlib p7zip unzip zip zziplib unrar gvfs base-devel os-prober ntfs-3g
+ 
+7 : Reboot
+
+--------------------------------------------------------------------------------------------
+Já em modo Grafico
+
+
+1 :  Habilitar Multilib - 
+
+sudo mousepad /etc/pacman.conf
+
+Uncoment 
+
+[multilib]
+Include = /etc/pacman.d/mirrorlist
+
+2 : Instalar trizen 
+
+sudo pacman -S git 
+
+git clone https://aur.archlinux.org/trizen.git
+cd trizen
+makepkg -si
+
+
+3 : Instalar Virtualbox
+
+sudo pacman -S virtualbox virtualbox-host-dkms linux-headers
+
+trizen  virtualbox-ext-oracle
+
+#Iniciar Modulos
+
+sudo modprobe vboxdrv
+
+4 :   Auto loguin lxdm
+
+sudo mousepad /etc/lxdm/lxdm.conf
+
+
+[base]
+## uncomment (ficheiro original)
+# autologin=dgod
+
+to this
+
+[base] (ficheiro final )
+## 
+autologin=ike
+```
 
 
 
