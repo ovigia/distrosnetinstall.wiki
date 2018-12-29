@@ -1401,4 +1401,12 @@ Utilidades
 #pacman -S tar gzip bzip2 unzip unrar p7zip gparted filezilla vim vlc skype firefox chromium flashplugin rhythmbox transmission-cli transmission-gtk 
 ```
 
+[ArchLinux – Como instalar sem espinhas (Parte 1) - Pplware](https://pplware.sapo.pt/linux/archlinux-como-instalar-sem-espinhas-parte-1/)
+
+[ArchLinux – Como instalar sem espinhas (Parte 2) - Pplware](https://pplware.sapo.pt/linux/archlinux-como-instalar-sem-espinhas-parte-2/)
+
+```
+[Linux console/Keyboard configuration (Português) - ArchWiki](https://wiki.archlinux.org/index.php/Linux_console/Keyboard_configuration_(Portugu%C3%AAs))
+
+
 
