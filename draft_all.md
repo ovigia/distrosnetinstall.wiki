@@ -1408,5 +1408,5 @@ Utilidades
 ```
 [Linux console/Keyboard configuration (Português) - ArchWiki](https://wiki.archlinux.org/index.php/Linux_console/Keyboard_configuration_(Portugu%C3%AAs))
 
-
+[powerline/fonts: Patched fonts for Powerline users.](https://github.com/powerline/fonts)
 
