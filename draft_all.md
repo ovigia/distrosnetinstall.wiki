@@ -1252,6 +1252,8 @@ rik@flatearth:/lusitania/projectosgit/t430mxlinux/dotfiles/dmwm/.config
 
 [Managing dotfiles with GNU stow - Alex Pearce](https://alexpearce.me/2016/02/managing-dotfiles-with-stow/)
 
+[Protesilaos Stavrou / dotfiles · GitLab](https://gitlab.com/protesilaos/dotfiles)
+
 
 
 
