@@ -1386,6 +1386,19 @@ to this
 autologin=ike
 ```
 
+[Installation guide (Português) - ArchWiki](https://wiki.archlinux.org/index.php/Installation_guide_(Portugu%C3%AAs))
 
+[Aprenda a instalar o novo ArchLinux passo a passo](https://pplware.sapo.pt/tutoriais/aprenda-instalar-novo-archlinux-passo-passo/)
+
+[Instalando o Arch Linux! – Blog do Gio](https://oblogdogio.com/arch-linux/instalando-o-archlinux/)
+
+```
+Instalando Codecs:
+# pacman -S gstreamer0.10 gstreamer0.10-plugins gstreamer0.10-base gstreamer0.10-good gstreamer0.10-python gstreamer0.10-ugly ffmpeg
+
+Utilidades
+
+#pacman -S tar gzip bzip2 unzip unrar p7zip gparted filezilla vim vlc skype firefox chromium flashplugin rhythmbox transmission-cli transmission-gtk 
+```
 
 
