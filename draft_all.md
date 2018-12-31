@@ -1443,6 +1443,16 @@ https://arcolinux.com
 https://arcolinuxd.com
 https://arcolinuxforum.co
 
+[ArchMerge evolves into ArcoLinux | ERiK DuBoiS](https://erikdubois.be/archmerge-evolves-arcolinux/)
+
+![](https://erikdubois.be/wp-content/uploads/2018/06/learning-curve-byoi-v5.png)
+
+[installing fun stuff for the terminal on ArcoLinux | Arcolinux.com](https://arcolinux.com/installing-fun-stuff-for-the-terminal-on-arcolinux/)
+
+[The 7 step installation guide for ArcoLinux | Arcolinux.com](https://arcolinux.com/the-7-step-installation-guide-for-arcolinux/)
+
+[What to do after a clean installation of any ArcoLinux | Arcolinux.com](https://arcolinux.com/what-to-do-after-a-clean-installation-of-any-arcolinux/)
+
 
 
 
