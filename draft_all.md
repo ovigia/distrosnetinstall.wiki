@@ -1422,7 +1422,30 @@ or
 sgdisk -Z /dev/sda
 ```
 
+[Mapping keys in Vim - Tutorial (Part 1) | Vim Tips Wiki | FANDOM powered by Wikia](http://vim.wikia.com/wiki/Mapping_keys_in_Vim_-_Tutorial_%28Part_1%29)
 
+#### arcolinux
+
+[[INFO] What is ArcoLinux, ArcoLinuxD and ArcoLinuxB? - ArcoLinux & ArcoLinuxD Forum](https://arcolinuxforum.com/viewtopic.php?f=26&t=23)
+
+[ArcoLinux download | SourceForge.net](https://sourceforge.net/projects/arcolinux/)
+
+>Phase 1 : install ArcoLinux and learn to use Xfce, Openbox and i3
+
+>Phase 2 : install ArcoLinuxD and learn to install just Xfce or Openbox or i3 and use it
+
+>Phase 3 : install ArcoLinuxD and learn to install Awesome, Budgie, Cinnamon, Gnome, Mate, ... and learn how to use it
+
+>Phase 4 : Build your own iso on ArcoLinux or ArcoLinuxD iso - personal touch
+
+>Phase 5 : install Arch Linux and follow the Arch wiki installation guide
+
+>Phase 6 : build your own iso from scratch - how do we even start making a brand new iso/distribution
+
+>https://arcolinux.info
+https://arcolinux.com
+https://arcolinuxd.com
+https://arcolinuxforum.co
 
 
 
