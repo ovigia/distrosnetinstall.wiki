@@ -1416,9 +1416,7 @@ Utilidades
 
 ```
 wipefs -a /dev/sda
-
 or
-	
 sgdisk -Z /dev/sda
 ```
 
