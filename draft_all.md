@@ -1463,6 +1463,8 @@ https://arcolinuxforum.co
 
 [ArcoLinuxB Community Editions - Browse /bspwm at SourceForge.net](https://sourceforge.net/projects/arcolinux-community-editions/files/bspwm/)
 
+`sudo localectl set-locale LANG=“en_US.UTF-8”`
+
 
 
 
