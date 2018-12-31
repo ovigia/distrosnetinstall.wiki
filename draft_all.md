@@ -1453,6 +1453,16 @@ https://arcolinuxforum.co
 
 [What to do after a clean installation of any ArcoLinux | Arcolinux.com](https://arcolinux.com/what-to-do-after-a-clean-installation-of-any-arcolinux/)
 
+[themix-project/oomox-gtk-theme: Oomox-gtk-theme is a fork of Numix-gtk-theme. It is used in Oomox app.](https://github.com/themix-project/oomox-gtk-theme)
+
+[themix-project/oomox: Graphical application for generating different color variations of a Arc, Materia and Oomox themes (GTK2, GTK3 and others), Archdroid, Gnome-Colors and Numix icons, and terminal palette.](https://github.com/themix-project/oomox)
+
+[arcolinux](https://github.com/arcolinux)
+
+[arcolinuxd](https://github.com/arcolinuxd)
+
+[ArcoLinuxB Community Editions - Browse /bspwm at SourceForge.net](https://sourceforge.net/projects/arcolinux-community-editions/files/bspwm/)
+
 
 
 
