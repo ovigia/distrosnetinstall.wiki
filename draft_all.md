@@ -1474,6 +1474,8 @@ export LANG=pt_BR.UTF-8
 
 [Linux dicas e suporte: Instalação do Arch Linux](https://linuxdicasesuporte.blogspot.com/2017/04/instalacao-do-arch-linux.html)
 
+[Sup3r-Us3r/Arch-Install: Complete installation of Arch Linux](https://github.com/Sup3r-Us3r/Arch-Install)
+
 
 
 
