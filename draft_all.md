@@ -1465,6 +1465,15 @@ https://arcolinuxforum.co
 
 `sudo localectl set-locale LANG=“en_US.UTF-8”`
 
+```
+echo LANG=pt_BR.UTF-8 > /etc/locale.conf
+export LANG=pt_BR.UTF-8
+```
+
+[Arch Linux – Instalação e Pós-Instalação do Início ao Fim – Nova Mídia | Clécio Oliveira](https://cleciooliveira.eti.br/blog/2013/03/20/arch-linux-instalacao-e-pos-instalacao-do-inicio-ao-fim-nova-midia/)
+
+[Linux dicas e suporte: Instalação do Arch Linux](https://linuxdicasesuporte.blogspot.com/2017/04/instalacao-do-arch-linux.html)
+
 
 
 
