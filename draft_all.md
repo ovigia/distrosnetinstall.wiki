@@ -1410,3 +1410,27 @@ Utilidades
 
 [powerline/fonts: Patched fonts for Powerline users.](https://github.com/powerline/fonts)
 
+[installing fun stuff for the terminal on ArcoLinux | Arcolinux.com](https://arcolinux.com/installing-fun-stuff-for-the-terminal-on-arcolinux/)
+
+[How to completely destroy the content of your disk and start installing with a clean slate | Arcolinux.com](https://arcolinux.com/how-to-completely-destroy-the-content-of-your-disk-and-start-installing-with-a-clean-slate/)
+
+```
+wipefs -a /dev/sda
+
+or
+	
+sgdisk -Z /dev/sda
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
