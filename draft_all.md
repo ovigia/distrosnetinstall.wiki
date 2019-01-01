@@ -1476,6 +1476,8 @@ export LANG=pt_BR.UTF-8
 
 [Sup3r-Us3r/Arch-Install: Complete installation of Arch Linux](https://github.com/Sup3r-Us3r/Arch-Install)
 
+[Telinkrin- Arrongin themes - www.opendesktop.org](https://www.opendesktop.org/p/1215199/)
+
 
 
 
