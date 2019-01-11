@@ -1481,7 +1481,7 @@ export LANG=pt_BR.UTF-8
 -nice dotfiles
 [Files - dotfiles - Configuration files for Linux/Unix workspace](https://git.notthebe.ee/dotfiles/)
 
-
+[cdown/clipmenu: Clipboard management using dmenu](https://github.com/cdown/clipmenu)
 
 
 
