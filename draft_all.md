@@ -1483,7 +1483,7 @@ export LANG=pt_BR.UTF-8
 
 [cdown/clipmenu: Clipboard management using dmenu](https://github.com/cdown/clipmenu)
 
-
+[rudyghill/st: My fork of suckless terminal (st).](https://github.com/rudyghill/st)
 
 
 
