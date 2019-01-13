@@ -1499,6 +1499,8 @@ If you are on Linux, i915 driver is supplied via mesa package. If you are on Fre
 
 [Derek Taylor / dotfiles · GitLab](https://gitlab.com/dwt1/dotfiles)
 
+[GitHub - AuditeMarlow/base16-manager: A command line tool to install base16 templates and set themes globally.](https://github.com/AuditeMarlow/base16-manager)
+
 
 
 
