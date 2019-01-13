@@ -1485,6 +1485,20 @@ export LANG=pt_BR.UTF-8
 
 [rudyghill/st: My fork of suckless terminal (st).](https://github.com/rudyghill/st)
 
+![](https://preview.redd.it/b6jk0ct902821.png?width=1024&auto=webp&s=27ed969b22f9b1bee3117a942d737ec2f4175bb5)
+
+[[bspwm] Keeping it simple : unixporn](https://old.reddit.com/r/unixporn/comments/abw4qg/bspwm_keeping_it_simple/)
+
+What are those colored borders around your terminal?
+```
+bspc config focused_border_color "#CC0000" 
+bspc config normal_border_color "#4c7899"
+```
+
+If you are on Linux, i915 driver is supplied via mesa package. If you are on FreeBSD, i915 is supplied via drm-kmod.
+
+[Derek Taylor / dotfiles · GitLab](https://gitlab.com/dwt1/dotfiles)
+
 
 
 
