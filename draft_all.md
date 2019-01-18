@@ -1503,5 +1503,5 @@ If you are on Linux, i915 driver is supplied via mesa package. If you are on Fre
 
 [Files · master · John Allbritten / dotfiles · GitLab](https://gitlab.com/jallbrit/dotfiles/tree/master)
 
-
+[Manage Your Dotfiles With Style! - YouTube](https://www.youtube.com/watch?v=MJBVA4LeJKA)
 
