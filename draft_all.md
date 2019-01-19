@@ -1524,6 +1524,8 @@ shadow-opacity = 0.3
 
 [DAVE'S WAVS](http://pro8dave.tripod.com/wavs.html)
 
+[Base16 Themix Tutorial](https://gist.github.com/actionless/f9ad9e5ab9eac414dac8a3392beb3ad5)
+
 
 
 
