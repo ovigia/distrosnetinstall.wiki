@@ -1528,6 +1528,10 @@ shadow-opacity = 0.3
 
 [VivaCaligula/DOTFILES: caligula@rome dotfiles](https://github.com/VivaCaligula/DOTFILES)
 
+[bolimage/Ultimate-Maia-Icons: Blue, Green, Brown, Orange, Grey, Red, Black, Violet folders icon themes for Plasma and Gnome.](https://github.com/bolimage/Ultimate-Maia-Icons)
+
+[Screenshots · Issue #1395 · awesomeWM/awesome](https://github.com/awesomeWM/awesome/issues/1395)
+
 
 
 
