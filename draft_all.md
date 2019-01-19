@@ -1532,6 +1532,10 @@ shadow-opacity = 0.3
 
 [Screenshots · Issue #1395 · awesomeWM/awesome](https://github.com/awesomeWM/awesome/issues/1395)
 
+[ddnexus/equilux-theme: A Material Design-like theme for GNOME/GTK+ based desktop environments.](https://github.com/ddnexus/equilux-theme)
+
+[voidpin/awesome-wm-netbsd: Configuration files for awesome wm](https://github.com/voidpin/awesome-wm-netbsd)
+
 
 
 
