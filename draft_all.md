@@ -1507,4 +1507,11 @@ If you are on Linux, i915 driver is supplied via mesa package. If you are on Fre
 
 [GitHub - tijn/awesome-password-store: A collection of awesome pass extensions and interfaces (for zx2c4's pass)](https://github.com/tijn/awesome-password-store)
 
+>compton.conf
+```
+shadow = true;
+shadow-radius = 12;
+shadow-opacity = 0.3
+```
+
 
