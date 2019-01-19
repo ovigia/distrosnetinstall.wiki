@@ -1505,3 +1505,6 @@ If you are on Linux, i915 driver is supplied via mesa package. If you are on Fre
 
 [Manage Your Dotfiles With Style! - YouTube](https://www.youtube.com/watch?v=MJBVA4LeJKA)
 
+[GitHub - tijn/awesome-password-store: A collection of awesome pass extensions and interfaces (for zx2c4's pass)](https://github.com/tijn/awesome-password-store)
+
+
