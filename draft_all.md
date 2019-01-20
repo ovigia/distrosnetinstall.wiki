@@ -1614,8 +1614,21 @@ $HOME/.config/polybar/launch.sh
 bspc config single_monocle true
 bspc config gapless_monocle true
 ```
+[[SXHKD & BSPWM] Strange key binding : bspwm](https://old.reddit.com/r/bspwm/comments/9sgulc/sxhkd_bspwm_strange_key_binding/)
 
+>There's a keybind in your 'sxhkdrc' that is causing the behaviour you're describing. The section you need to modify is:
 
+`super + {_,shift + q}`
+
+to
+
+`super + {_,shift + }q`
+
+[Youtube video in fullscreen tiled mode : bspwm](https://old.reddit.com/r/bspwm/comments/a4ju19/youtube_video_in_fullscreen_tiled_mode/)
+
+[AaReH.webm](https://u.teknik.io/AaReH.webm)
+
+>I just ran across the same issue. It works for me with Firefox if I enable the `full-screen-api.ignore-widgets` option
 
 
 
