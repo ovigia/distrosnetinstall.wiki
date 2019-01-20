@@ -1628,9 +1628,9 @@ to
 
 [AaReH.webm](https://u.teknik.io/AaReH.webm)
 
->I just ran across the same issue. It works for me with Firefox if I enable the `full-screen-api.ignore-widgets` option
+>I just ran across the same issue. It works for me with Firefox if I enable the **full-screen-api.ignore-widgets** option
 
-
+>have you checked that the bspwm option **ignore_ewmh_fullscreen** is set to false?
 
 
 
