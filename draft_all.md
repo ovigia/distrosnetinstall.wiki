@@ -1536,8 +1536,10 @@ shadow-opacity = 0.3
 
 [voidpin/awesome-wm-netbsd: Configuration files for awesome wm](https://github.com/voidpin/awesome-wm-netbsd)
 
+#### get console font info
 
-
+`fc-match monospace`
+>DejaVuSansMono.ttf: "DejaVu Sans Mono" "Book"
 
 
 
