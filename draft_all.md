@@ -1557,6 +1557,31 @@ super + m
 ```
 >You can hide a window with bspc node -g hidden and then show them with bspc node {,$(bspc query -N -n .hidden | tail -n1)} -g hidden=off
 
+[bspwm for dummies · windelicato/dotfiles Wiki](https://github.com/windelicato/dotfiles/wiki/bspwm-for-dummies)
+
+[baskerville/bspwm: A tiling window manager based on binary space partitioning](https://github.com/baskerville/bspwm)
+
+[Resizing all terminal windows together? : bspwm](https://old.reddit.com/r/bspwm/comments/9mlhkk/resizing_all_terminal_windows_together/)
+> mudar os gaps
+
+```
+# adjust gap size
+alt + {minus,equal}
+bspc config window_gap $((\bspc config window_gap` {-,+} 20))`
+```
+
+```
+## super & mouse scroll
+
+# Focused desktop window gap
+super + button{4,5}
+    bspc config -d focused window_gap $((`bspc config -d focused window_gap` {-,+} 2 ))
+
+# Global window gaps
+super + ctrl + button{4,5}
+    bspc config window_gap $(( $(bspc config window_gap) {-,+} 2 ))
+```
+
 
 
 
