@@ -1541,6 +1541,21 @@ shadow-opacity = 0.3
 `fc-match monospace`
 >DejaVuSansMono.ttf: "DejaVu Sans Mono" "Book"
 
+>I just tried it. Seems to be the same for me. But i use bash in vi-mode and nvim for text editing so I didn't notice it until now.
+Arch wiki says this: Add the following to ~/.inputrc or /etc/inputrc if Delete is not working properly in some applications:
+
+`set enable-keypad on`
+
+https://wiki.archlinux.org/index.php/St
+
+[Is there any way to minimize/maximize windows? : bspwm](https://old.reddit.com/r/bspwm/comments/99xzae/is_there_any_way_to_minimizemaximize_windows/)
+
+```
+# alternate between the tiled and monocle layout
+super + m
+    bspc desktop -l next
+```
+>You can hide a window with bspc node -g hidden and then show them with bspc node {,$(bspc query -N -n .hidden | tail -n1)} -g hidden=off
 
 
 
