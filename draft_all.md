@@ -1581,11 +1581,39 @@ super + button{4,5}
 super + ctrl + button{4,5}
     bspc config window_gap $(( $(bspc config window_gap) {-,+} 2 ))
 ```
+[Any way to make a programs secondary windows floating? : bspwm](https://old.reddit.com/r/bspwm/comments/9mwjt4/any_way_to_make_a_programs_secondary_windows/)
 
+```
+bspc rule -a Firefox state=floating
+bspc rule -a Firefox:Navigator state=tiled
+```
+>because the main window has a secondary class. But if you're looking for a general solution many other applications usually have only one WM_CLASS
 
+>For Firefox, you can just check if WM_WINDOW_ROLE is "browser" in external_rules and if it isn't, set it to floating.
 
+>exemplo bspwmrc
+```
+pkill compton
+compton -b &
 
+nm-applet &
 
+pkill sxhkd
+sxhkd &
+
+pkill redshift
+redshift &
+
+nitrogen --restore &
+
+$HOME/.config/polybar/launch.sh
+```
+[Smart gaps? : bspwm](https://old.reddit.com/r/bspwm/comments/9q7oo8/smart_gaps/)
+
+```
+bspc config single_monocle true
+bspc config gapless_monocle true
+```
 
 
 
