@@ -81,6 +81,9 @@ _included_ssh_config_files()
         local -a tmpkh
 ```
 
+- [Display output of shell commands in new window | Vim Tips Wiki | FANDOM powered by Wikia](https://vim.fandom.com/wiki/Display_output_of_shell_commands_in_new_window)
+
+`:read !command`
 
 
 
