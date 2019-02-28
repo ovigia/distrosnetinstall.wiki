@@ -1645,4 +1645,6 @@ to
 * scrollback with mouse
 * external pipe
 
+- [Debuggex: Online visual regex tester. JavaScript, Python, and PCRE.](https://www.debuggex.com/)
+
 
