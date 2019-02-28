@@ -118,4 +118,8 @@ That's it. The most useful commands for working with folds are:
 ```
 
 * [Using the Vim editor](http://www.tldp.org/LDP/intro-linux/html/sect_06_02.html)
+* [Display output of shell commands in new window | Vim Tips Wiki | FANDOM powered by Wikia](https://vim.fandom.com/wiki/Display_output_of_shell_commands_in_new_window)
 
+```
+:read !command
+```
