@@ -1649,4 +1649,6 @@ to
 
 - [How to install virtualbox 6 on W10 and set the correct settings to install ArcoLinux in virtualbox | Arcolinux.com](https://arcolinux.com/how-to-install-virtualbox-6-on-w10-and-set-the-correct-settings-to-install-arcolinux-in-virtualbox/)
 
+- [Pywal - Void Linux Wiki](https://wiki.voidlinux.org/Pywal)
+- [Polybar - Void Linux Wiki](https://wiki.voidlinux.org/Polybar)
 
