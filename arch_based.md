@@ -76,6 +76,7 @@ systemctl enable dhcpcd@placa de rede dada pelo ip a show
 
 
 ## PACOTES INSTALADOS
+```
 pacman -S \
 	\htop
 	\neofetch
@@ -125,7 +126,7 @@ pacman -S \
 	\sl
 	\lemonbar-xft-git >via yay, para o panel funcionar
 	
-	
+```	
 	
 	
 	
