@@ -367,6 +367,11 @@ add to .xinitrc
 xsetroot -cursor_name left_ptr
 ```
 
+### XFCE4-TERMINAL
+- [afg984/base16-xfce4-terminal](https://github.com/afg984/base16-xfce4-terminal)
+>Put the prebuilt *.theme files from colorschemes/ into ~/.local/share/xfce4/terminal/colorschemes/ (create this directory if it does not exist), and the themes will be available under Edit > Preferences... > Colors > Presets
+
+
 
 
 
