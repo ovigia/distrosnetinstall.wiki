@@ -402,7 +402,8 @@ Environment variables can be referenced using $. You may have noticed the $HOME 
 echo $XDG_CONFIG_HOME
 It will produce an output similar to /home/username/.config.
 
-
+### Termite
+- [thestinger/termite: A keyboard-centric VTE-based terminal, aimed at use within a window manager with tiling and/or tabbing support.](https://github.com/thestinger/termite/)
 
 
 
