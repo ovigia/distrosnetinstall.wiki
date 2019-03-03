@@ -1,1 +1,384 @@
-# arch based
+# ARCH BASED DISTROS
+
+## ARCH LINUX INSTALAÇÃO
+
+- [585 best Bspwm images on Pholder | Unixporn, Cyberpunk and Unixart](https://pholder.com/bspwm)
+- [Arch Linux - Downloads](https://www.archlinux.org/download/)
+- [Installation guide - ArchWiki](https://wiki.archlinux.org/index.php/Installation_guide)
+- [5 The actual installation of Arch Linux Phase 1 UEFI | Arcolinuxd.com](https://arcolinuxd.com/5-the-actual-installation-of-arch-linux-phase-1-uefi/)
+- [6 The actual installation of Arch Linux Phase 2 | Arcolinuxd.com](https://arcolinuxd.com/6-the-actual-installation-of-arch-linux-phase-2)
+- [bspwm - ArchWiki](https://wiki.archlinux.org/index.php/Bspwm)
+- [bspwm](https://madnight.github.io/bspwm/)
+- [ryanoasis/nerd-fonts: Iconic font aggregator, collection, and patcher. 40+ patched fonts, over 3,600 glyph/icons, includes popular collections such as Font Awesome & fonts such as Hack](https://github.com/ryanoasis/nerd-fonts)
+- [Aprenda a instalar o novo ArchLinux passo a passo](https://pplware.sapo.pt/tutoriais/aprenda-instalar-novo-archlinux-passo-passo/)
+- [How to Install Arch Linux in 2017 [Step by Step Guide](https://itsfoss.com/install-arch-linux/)
+- [7 Essential Things To Do After Installing Arch Linux  - It's FOSS](https://itsfoss.com/things-to-do-after-installing-arch-linux/)
+- [Mirrors - ArchWiki](https://wiki.archlinux.org/index.php/Mirrors)
+- [pacman/Tips and tricks - ArchWiki](https://wiki.archlinux.org/index.php/Pacman/Tips_and_tricks)
+- [Getting Started with Arch Linux (Second Edition) Part 4: Generating a mirrorlist - YouTube](https://www.youtube.com/watch?v=E12ej-ZIJLU&list=PLT98CRl2KxKHkndp1f35xfxgs4fXkN_Ex&index=4)
+- [How to install software from the Arch Linux AUR - YouTube](https://www.youtube.com/watch?v=Yfxnl1qQgbY)
+- [Arch Linux Package Management: What you need to know - YouTube](https://www.youtube.com/watch?v=SckNg11n3MY)
+- [Installing git and Yay on Arch Linux](https://www.bitchute.com/video/Fu4Yvnhav1s/)
+- [Installing Arch Linux in less than 10 minutes - YouTube](https://www.youtube.com/watch?v=GKdPSGb9f5s)
+- [How to install AUR packages (manually + helpers) - YouTube](https://www.youtube.com/watch?v=CMA1l4bGxog)
+- [software that sucks less | suckless.org software that sucks less](https://suckless.org/rocks/)
+- [Home · easysid/ricing-wiki Wiki](https://github.com/easysid/ricing-wiki/wiki)
+>Terminal colors are numbered 0-7, for black, red, green, yellow, blue, magenta, cyan, and white respectively, and 8-15 for the corresponding bold colors.
+- [How to clean Arch Linux - YouTube](https://www.youtube.com/watch?v=3OoMvyHYWDY)
+- [10 Things to do first in Arch Linux - YouTube](https://www.youtube.com/watch?v=jW4GFGOIUjc)
+- [Arch Linux Package Management: What you need to know - YouTube](https://www.youtube.com/watch?v=SckNg11n3MY)
+- [Full Arch Linux Install (SAVAGE Edition!) - YouTube](https://www.youtube.com/watch?v=4PBqpX0_UOc&t=5s)
+- [arcolinuxd/arco-bspwm: All scripts necessary to have an awesome deskop experience on ArcoLinux or vanilla Arch Linux installation](https://github.com/arcolinuxd/arco-bspwm)
+- [bspwm framed](http://thedarnedestthing.com/bspwm%20framed)
+- [ricing](http://thedarnedestthing.com/ricing)
+- [addy-dclxvi/void-bspwm-dotfiles: My personal backup of my dotfiles (Void Linux).](https://github.com/addy-dclxvi/void-bspwm-dotfiles)
+- [LukeSmithxyz/voidrice: My dotfiles (deployed by LARBS)](https://github.com/LukeSmithxyz/voidrice)
+- [How to configure a bspwm panel - YouTube](https://www.youtube.com/watch?v=P9FU_F5g6hA)
+- [Japorized / dotfiles · GitLab](https://gitlab.com/japorized/dotfiles)
+- [Change the radius of Blur · Issue #104 · chjj/compton](https://github.com/chjj/compton/issues/104#issuecomment-17171338)
+- [bspwm Arch Linux Install - YouTube](https://www.youtube.com/watch?v=ZbXQUOwcH08)
+- [https://raw.githubusercontent.com/midfingr/youtube_notes/master/bsp_wm](https://raw.githubusercontent.com/midfingr/youtube_notes/master/bsp_wm)
+- [Debuggex: Online visual regex tester. JavaScript, Python, and PCRE.](https://www.debuggex.com/)
+
+
+
+
+- [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/)
+- [Color Palette FX - Create Color Palettes from Images](http://www.palettefx.com/)
+- [Paletton - The Color Scheme Designer](http://www.paletton.com/#uid=1000u0kllllaFw0g0qFqFg0w0aF)
+- [z3bra.org - monochromatic blog](http://blog.z3bra.org/2014/04/meeting-at-the-bar.html)
+- [Introduction to the world of ricing](https://zoug.top/2016/12/26/introduction-to-ricing/#Xresources)
+- [#rice - list o' resources](https://rizonrice.github.io/resources)
+- [Polybar: A Better WM Panel for your Linux system - LinuxConfig.org](https://linuxconfig.org/polybar-a-better-wm-panel-for-your-linux-system)
+- [Category:Eye candy - ArchWiki](https://wiki.archlinux.org/index.php/Category:Eye_candy)
+- [deviantfero/wpgtk: a colorscheme, wallpaper and template manager for *nix](https://github.com/deviantfero/wpgtk)
+- [dylanaraps/pywal: 🎨 Generate and change color-schemes on the fly.](https://github.com/dylanaraps/pywal)
+- [reddit: the front page of the internet](https://www.reddit.com/r/unixporn/wiki/index?utm_source=reddit&utm_medium=usertext&utm_name=unixporn&utm_content=t1_ehml0s9)
+
+
+
+
+#### optimizar mirror.list
+
+```
+pacman -S reflector
+
+reflector -c "Portugal" -f 12 -l 10 -n 12 --save /etc/pacman.d/mirror.list
+```
+
+#### ligar o dhcp 
+
+```
+systemctl enable dhcpcd@placa de rede dada pelo ip a show
+```
+
+
+
+
+## PACOTES INSTALADOS
+pacman -S \
+	\htop
+	\neofetch
+	\vim
+	\spice-vdagent
+	\git
+	\bash-completion
+	\w3m
+	\xdg-user-dirs >xdg-user-dirs-update
+	\pulseaudio
+	\pulseaudio-alsa
+	\pavucontrol
+	\alsa-utils alsa-plugins alsa-lib alsa-firmware
+	\gstreamer
+	\gst-plugins-good gst-plugins-bad gst-plugins-base gst-plugins-ugly
+	\volumeicon
+	\playerctl
+	\xorg
+	\xorg-xinit
+	\bspwm
+	\sxhkd
+	\xdo
+	\rxvt-unicode
+	\dmenu
+	\compton
+	\lxappearance
+	\lxrandr
+	\pcmanfm
+	\mate-backgrounds
+	\mate-themes
+	\mate-icon-theme-faenza
+	\nitrogen
+	\feh
+	\sxiv
+	\firefox >escolhida a família de fontes Ubuntu
+	\font-manager
+	\mlocate
+	\mpv
+	\youtube-dl
+	\ttf-inconsolata
+	\dzen2
+	\net-tools
+	\xf86-video-qxl
+	\asciiquarium
+	\toilet
+	\cmatrix
+	\sl
+	\lemonbar-xft-git >via yay, para o panel funcionar
+	
+	
+	
+	
+	
+### INSTALAR O YAY - AUR
+
+```
+git clone https://aur.archlinux.org/yay.git
+
+cd yay
+
+makepkg -si
+```
+
+### INSTALAR BSPWM
+
+```
+pacman -S xorg xorg-xinit bspwm sxhkd xdo rxvt-unicode
+
+copiar exemplos e chmod u+x
+
+echo "exec bspwm" > ~/.xinitrc
+```
+
+### PANEL
+- [dmenu and panel not working ! help ! : bspwm](https://www.reddit.com/r/bspwm/comments/3jc5gu/dmenu_and_panel_not_working_help/)
+- 
+
+```
+ps aux | grep panel
+pkill panel
+~/.config/panel/panel
+
+xset +fp /path/to/terminus/font
+xset fp rehash
+```
+
+
+#### FONTS
+- [budRich/rofi-fontawesome: fontawesome icon list for rofi dmenu](https://github.com/budRich/rofi-fontawesome)
+- [powerline/fonts: Patched fonts for Powerline users.](https://github.com/powerline/fonts)
+- [ryanoasis/nerd-fonts: Iconic font aggregator, collection, and patcher. 40+ patched fonts, over 3,600 glyph/icons, includes popular collections such as Font Awesome & fonts such as Hack](https://github.com/ryanoasis/nerd-fonts)
+
+
+>Some of us hate downloadable web fonts so here's how you can stop websites (including techpowerup) from forcing their glorious fonts down your throat.
+
+```
+1) Mozilla Firefox
+
+Open about:config
+Set "gfx.downloadable_fonts.enabled" to false.
+
+2) Google Chrome
+Right Click Chrome's launcher icon, click "Properties".
+
+At the end of the launcher string add the following:
+
+" --disable-remote-fonts" (without quotes).
+```
+
+#### Janelas
+- [(No Title)](https://old.reddit.com/r/unixporn/comments/asrwcq/bspwm_indulgences_of_a_student/egwe6zn/)
+
+>You can indeed have persistent floating windows in bspwm. They are called sticky windows. You can toggle the sticky flag for a window using bspc node -g sticky.
+
+
+#### TERMINAL
+- [Let's Linux #021: urxvt reload-config - YouTube](https://www.youtube.com/watch?v=37jo_x6bXBk&list=PLt6-rPpOpkb1uJmWgOPQ0pPMigL6ywV4G)
+
+```
+! special
+*.foreground:   #c5c8c6
+*.background:   #1d1f21
+*.cursorColor:  #c5c8c6
+
+! black
+*.color0:       #282a2e
+*.color8:       #373b41
+
+! red
+*.color1:       #a54242
+*.color9:       #cc6666
+
+! green
+*.color2:       #8c9440
+*.color10:      #b5bd68
+
+! yellow
+*.color3:       #de935f
+*.color11:      #f0c674
+
+! blue
+*.color4:       #5f819d
+*.color12:      #81a2be
+
+! magenta
+*.color5:       #85678f
+*.color13:      #b294bb
+
+! cyan
+*.color6:       #5e8d87
+*.color14:      #8abeb7
+
+! white
+*.color7:       #707880
+*.color15:      #c5c8c6
+
+#### exemplo autostart
+(sleep 1s && nitrogen --restore) &
+(sleep 3s && conky) &
+(sleep 1s && tint2) &
+(sleep 1s && nm-applet) &
+(sleep 1s && xfce4-power-manager) &
+(sleep 1s && clipit) &
+(sleep 1s && pnmixer) &
+```
+
+#### exemplo sxhkd
+- [Pomf Paste - Uguu~](https://web.archive.org/web/20150614020333/http://p.pomf.se/5307)
+
+#### exemplo bspwmrc
+- [Pomf Paste - Uguu~](https://web.archive.org/web/20150614094632/http://p.pomf.se/5308)
+
+#### RHEL .Xresources
+
+```
+URxvt*shading: 15
+URxvt*scrollBar: false
+URxvt*scrollBar_right: false
+URxvt*scrollstyle: plain
+
+URxvt.depth:                32
+URxvt.loginShell:           true
+URxvt.internalBorder:       3
+URxvt.lineSpace:            0
+URxvt*transparent: true
+URxvt.geometry:             90x30
+URxvt.keysym.Shift-Control-V: eval:paste_clipboard
+URxvt.keysym.Shift-Control-C: eval:selection_to_clipboard
+
+URxvt*saveLines: 25000
+
+urxvt*letterSpace: -1
+
+urxvt*color0:   		#0E160D
+urxvt*color1:			#B53A0B
+urxvt*color2:			#9D640F
+urxvt*color3:			#6E882F
+urxvt*color4:			#5F9152
+urxvt*color5:			#A39B21
+urxvt*color6:			#CEA212
+urxvt*color7:			#d8d997
+urxvt*color8:			#979769
+urxvt*color9:			#B53A0B
+urxvt*color10:			#9D640F
+urxvt*color11:			#6E882F
+urxvt*color12:			#5F9152
+urxvt*color13:			#A39B21
+urxvt*color14:			#CEA212
+urxvt*color15:			#d8d997
+urxvt*foreground:       	#aaaaaa
+#urxvt*cursorColor:		#5F9152    	
+urxvt*font:                     xft:TerminessTTFNerdFontMono:size=12
+#urxvt*font 			xft:DroidSansMonoForPowerline:size=12	
+#urxvt*font 			xft:DroidSansMono:style=Regular
+```
+
+#### DICAS
+>I see that you've used pywal to set a colorscheme in TTY, but do you know what file it's configured in and how?
+
+```
+Try adding this to your .bashrc file.
+
+async apply to terminal emulator
+(cat ~/.cache/wal/sequences &)
+
+synchronous alternative
+cat ~/.cache/wal/sequences
+
+apply color scheme to TTY
+source ~/.cache/wal/colors-tty.sh 
+```
+
+- [https://raw.githubusercontent.com/midfingr/youtube_notes/master/bsp_wm](https://raw.githubusercontent.com/midfingr/youtube_notes/master/bsp_wm)
+
+```
+Binary Space Partitioning Window Manager = bspwm
+
+Youtube Video: https://youtu.be/ZbXQUOwcH08
+
+bspwm install
+
+pacman packages:
+
+bspwm
+sxhkd
+terminus-font
+xorg-xset
+xorg-xsetroot
+dmenu
+termite (optional)
+rxvt-unicode (urxvt)
+trayer (optional)
+stalonetray (optional)
+
+
+AUR packages:
+xtitle-git
+sutils-git
+lemonbar-xft-git
+
+.xinitrc
+sxhkd &
+exec bspwm
+
+configuration:
+mkdir -p .config/bspwm
+mkdir .config/sxhkd
+cp /usr/share/doc/bspwn/examples/bspwmrc .config/bspwm
+cp /usr/share/doc/bspwn/examples/sxkhdrc .config/sxhkd
+NOTE: edit sxkhdrc if using termite
+
+add to .bashrc
+export PANEL_FIFO=/tmp/panel-fifo
+export PATH=$PATH:/home/midfingr/Documents/panel
+then: source ~/.bashrc
+
+cp -r /usr/share/doc/bspwn/examples/panel /home/midfingr/Documents
+add to .config/bspwm/bspwmrc
+panel &
+
+startx
+
+dmenu colors
+https://github.com/Cesura/dotfiles
+
+mouse cursor
+add to .xinitrc
+xsetroot -cursor_name left_ptr
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
