@@ -372,7 +372,16 @@ xsetroot -cursor_name left_ptr
 - [afg984/base16-xfce4-terminal](https://github.com/afg984/base16-xfce4-terminal)
 >Put the prebuilt *.theme files from colorschemes/ into ~/.local/share/xfce4/terminal/colorschemes/ (create this directory if it does not exist), and the themes will be available under Edit > Preferences... > Colors > Presets
 
+### Wallpapers
+- [Profectium: How To: Change your desktop background in BSPWM](https://profectium.blogspot.com/2016/07/how-to-change-your-desktop-background.html)
+>mostra a configuração do **feh**
 
+`feh --bg-center ~/Pictures/background.jpg`
+
+`feh --bg-center $(find ~/Pictures/Backgrounds -type f | shuf -n 1)` 
+
+### Reload sxhkd
+`super + escape | [reload sxhkd configuration]`
 
 
 
