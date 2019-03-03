@@ -1652,3 +1652,5 @@ to
 - [Pywal - Void Linux Wiki](https://wiki.voidlinux.org/Pywal)
 - [Polybar - Void Linux Wiki](https://wiki.voidlinux.org/Polybar)
 
+- [OpenBSD Jumpstart](http://www.openbsdjumpstart.org/#/)
+
