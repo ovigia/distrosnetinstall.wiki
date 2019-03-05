@@ -405,6 +405,21 @@ It will produce an output similar to /home/username/.config.
 ### Termite
 - [thestinger/termite: A keyboard-centric VTE-based terminal, aimed at use within a window manager with tiling and/or tabbing support.](https://github.com/thestinger/termite/)
 
+### Pacman comandos
+- [Pacman/Rosetta - ArchWiki](https://wiki.archlinux.org/index.php/Pacman/Rosetta)
+- [DistroWatch.com: Put the fun back into computing. Use Linux, BSD.](https://distrowatch.com/dwres.php?resource=package-management)
+- [Rosetta stone - Void Linux Wiki](https://wiki.voidlinux.org/Rosetta_stone)
+
+
+>update e instalar
+`pacman -Syyuw` >o **w** faz download mas não instala
+
+>fazer busca
+`pacman -Ss ^emacs`
+
+>remover todas as dependências e ficheiros de config
+`pacman -Rsn`
+
 
 
 
