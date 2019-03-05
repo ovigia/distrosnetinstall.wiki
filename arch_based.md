@@ -429,6 +429,10 @@ It will produce an output similar to /home/username/.config.
 >mostra orfãos
 `pacman -Qdt`
 
+>limpar o cache do Pacman
+`pacman -Sc`
+
+
 
 
 
