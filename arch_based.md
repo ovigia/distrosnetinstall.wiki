@@ -40,7 +40,7 @@
 - [https://raw.githubusercontent.com/midfingr/youtube_notes/master/bsp_wm](https://raw.githubusercontent.com/midfingr/youtube_notes/master/bsp_wm)
 - [Debuggex: Online visual regex tester. JavaScript, Python, and PCRE.](https://www.debuggex.com/)
 - [How to: BSPWM on Debian Sid | Protesilaos Stavrou](https://protesilaos.com/codelog/how-to-bspwm-debian-sid/)
-
+- [ArcoLinux : 617 analyze a github from today with the same github from months ago with meld - YouTube](https://www.youtube.com/watch?v=RrsfKGcuV0g)
 
 
 
