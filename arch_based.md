@@ -129,9 +129,34 @@ reflector -c "Portugal" -f 12 -l 10 -n 12 --save /etc/pacman.d/mirror.list
 
 `locale-gen`
 
-11.4. 
+11.4. idioma para PT
 
+`LANG="pt_PT.UTF-8" > /etc/locale.conf`
+`export LANG="pt_PT.UTF-8"`
 
+11.5. definição do teclado da consola
+
+`echo "KEYMAP=pt-latin9" > /etc/vconsole.conf`
+
+11.6. configuração do hostname e hosts
+
+```
+echo Archlinux > /etc/hostname
+
+nano /etc/hosts
+
+127.0.0.1 localhost
+::1     localhost
+127.0.0.1 Archlinux.localdomain Archlinux
+```
+
+11.7. configuração da rede
+
+```
+pacman -S networkmanager
+
+systemctl enable NetworkManager
+```
 
 
 
