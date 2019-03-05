@@ -58,6 +58,15 @@
 - [How to install rofi on Gentoo and create shortcut for it on bspwm](https://terroo.github.io/2018/09/14/how-to-install-rofi-in-gentoo-and-create-shortcut-for-it-in-bspwm.html)
 
 
+#### Instalação via qemu-kvm
+
+>criar imagem/filesystem
+`qemu-img create archlinux.img -f qcow2 10G`
+
+>arrancar iso com hd/archlinux.img - http://www.linux-kvm.org/page/SPICE
+`kvm -cdrom net-inst.iso -hda debian.img -m 512 -boot d -vga std (qxl) -full-screen -name "fbsd"`
+
+`kvm -cdrom /dev/cdrom -hda debian.img -m 512 -boot d`
 
 #### optimizar mirror.list
 
