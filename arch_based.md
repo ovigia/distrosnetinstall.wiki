@@ -11,7 +11,7 @@
 - [bspwm](https://madnight.github.io/bspwm/)
 - [ryanoasis/nerd-fonts: Iconic font aggregator, collection, and patcher. 40+ patched fonts, over 3,600 glyph/icons, includes popular collections such as Font Awesome & fonts such as Hack](https://github.com/ryanoasis/nerd-fonts)
 - [Aprenda a instalar o novo ArchLinux passo a passo](https://pplware.sapo.pt/tutoriais/aprenda-instalar-novo-archlinux-passo-passo/)
-- [How to Install Arch Linux in 2017 [Step by Step Guide](https://itsfoss.com/install-arch-linux/)
+- [How to Install Arch Linux in 2017 (Step by Step Guide)](https://itsfoss.com/install-arch-linux/)
 - [7 Essential Things To Do After Installing Arch Linux  - It's FOSS](https://itsfoss.com/things-to-do-after-installing-arch-linux/)
 - [Mirrors - ArchWiki](https://wiki.archlinux.org/index.php/Mirrors)
 - [pacman/Tips and tricks - ArchWiki](https://wiki.archlinux.org/index.php/Pacman/Tips_and_tricks)
