@@ -207,6 +207,12 @@ pacman -S os-prober
 systemctl enable dhcpcd@placa de rede dada pelo ip a show
 ```
 
+- [General recommendations - ArchWiki](https://wiki.archlinux.org/index.php/General_recommendations)
+- [List of applications - ArchWiki](https://wiki.archlinux.org/index.php/List_of_applications)
+- [The first things you do after installing Arch? : archlinux](https://www.reddit.com/r/archlinux/comments/4x3vzw/the_first_things_you_do_after_installing_arch/)
+- [Arch Linux Post Installation (30 Things to do after Installing Arch Linux) | 2daygeek.com](https://www.2daygeek.com/arch-linux-post-installation-30-things-to-do-after-installing-arch-linux/)
+- [Pick A Suitable Desktop Environment For Arch Linux | 2daygeek.com](https://www.2daygeek.com/install-xfce-mate-kde-gnome-cinnamon-lxqt-lxde-budgie-deepin-enlightenment-desktop-environment-on-arch-linux/)
+- 
 
 
 
