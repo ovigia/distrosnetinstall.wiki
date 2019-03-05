@@ -1654,3 +1654,8 @@ to
 
 - [OpenBSD Jumpstart](http://www.openbsdjumpstart.org/#/)
 
+- [virtualization - Is there something like "VirtualBox Guest Additions" for QEMU/KVM? - Ask Ubuntu](https://askubuntu.com/questions/819773/is-there-something-like-virtualbox-guest-additions-for-qemu-kvm)
+
+>Yes, the SPICE guest additions
+http://www.spice-space.org/download.html
+
