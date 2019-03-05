@@ -61,9 +61,11 @@
 #### Instalação via qemu-kvm
 
 >criar imagem/filesystem
+
 `qemu-img create archlinux.img -f qcow2 10G`
 
 >arrancar iso com hd/archlinux.img - http://www.linux-kvm.org/page/SPICE
+
 `kvm -cdrom archlinux.iso -hda archlinux.img -m 512 -boot d -vga std (qxl) -full-screen -name "fbsd"`
 
 `kvm -cdrom /dev/cdrom -hda archlinux.img -m 512 -boot d`
