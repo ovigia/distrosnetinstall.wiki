@@ -406,6 +406,7 @@ It will produce an output similar to /home/username/.config.
 - [thestinger/termite: A keyboard-centric VTE-based terminal, aimed at use within a window manager with tiling and/or tabbing support.](https://github.com/thestinger/termite/)
 
 ### Pacman comandos
+- [pacman - ArchWiki](https://wiki.archlinux.org/index.php/Pacman)
 - [Pacman/Rosetta - ArchWiki](https://wiki.archlinux.org/index.php/Pacman/Rosetta)
 - [DistroWatch.com: Put the fun back into computing. Use Linux, BSD.](https://distrowatch.com/dwres.php?resource=package-management)
 - [Rosetta stone - Void Linux Wiki](https://wiki.voidlinux.org/Rosetta_stone)
@@ -431,6 +432,10 @@ It will produce an output similar to /home/username/.config.
 
 >limpar o cache do Pacman
 `pacman -Sc`
+
+>/etc/pacman-conf
+
+`ILoveCandy`
 
 
 
