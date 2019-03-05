@@ -420,6 +420,15 @@ It will produce an output similar to /home/username/.config.
 >remover todas as dependências e ficheiros de config
 `pacman -Rsn`
 
+>listar os pacotes instalados que foram explicitamente instalados por nós
+`pacman -Qeq` >o **q** retira a versão, só dá o nome dos pacotes
+
+>listar programas instalados do AUR
+`pacman -Qm`
+
+>mostra orfãos
+`pacman -Qdt`
+
 
 
 
