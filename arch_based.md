@@ -213,6 +213,7 @@ systemctl enable dhcpcd@placa de rede dada pelo ip a show
 - [Arch Linux Post Installation (30 Things to do after Installing Arch Linux) | 2daygeek.com](https://www.2daygeek.com/arch-linux-post-installation-30-things-to-do-after-installing-arch-linux/)
 - [Pick A Suitable Desktop Environment For Arch Linux | 2daygeek.com](https://www.2daygeek.com/install-xfce-mate-kde-gnome-cinnamon-lxqt-lxde-budgie-deepin-enlightenment-desktop-environment-on-arch-linux/)
 - [10 Things to do first after installing Arch Linux - Average Linux User](https://averagelinuxuser.com/10-things-to-do-first-in-arch-linux/)
+- [Top things to do after installing Arch Linux | Unixmen](https://www.unixmen.com/top-things-installing-arch-linux/)
 
 
 
@@ -310,6 +311,7 @@ xset fp rehash
 - [budRich/rofi-fontawesome: fontawesome icon list for rofi dmenu](https://github.com/budRich/rofi-fontawesome)
 - [powerline/fonts: Patched fonts for Powerline users.](https://github.com/powerline/fonts)
 - [ryanoasis/nerd-fonts: Iconic font aggregator, collection, and patcher. 40+ patched fonts, over 3,600 glyph/icons, includes popular collections such as Font Awesome & fonts such as Hack](https://github.com/ryanoasis/nerd-fonts)
+- [How to make fonts look good on Arch Linux | Peter Y. Chuang - Novelist, Short Story Writer](https://novelist.xyz/tech/improve-font-rendering-arch-linux-no-infinality/)
 
 
 >Some of us hate downloadable web fonts so here's how you can stop websites (including techpowerup) from forcing their glorious fonts down your throat.
