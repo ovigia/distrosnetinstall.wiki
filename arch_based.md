@@ -278,7 +278,7 @@ makepkg -si
 ### INSTALAR BSPWM
 
 ```
-pacman -S xorg xorg-xinit xterm bspwm sxhkd xdo rxvt-unicode git
+pacman -S xorg xorg-xinit xterm bspwm sxhkd xdo rxvt-unicode arandr git
 
 copiar exemplos e chmod u+x
 
