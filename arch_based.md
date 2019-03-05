@@ -68,13 +68,72 @@
 
 `kvm -cdrom /dev/cdrom -hda archlinux.img -m 512 -boot d`
 
-#### optimizar mirror.list
+
+## Instalação
+
+1. boot via archlinux.iso
+2. `loadkeys pt-latin9` > teclado português qwerty com ç e @
+3. ver se temos rede `ping -c 3 sapo.pt`
+4. configurar a data `timedatectl set-ntp true`
+5. criar o disco virtual de 10G **sda** com o _cfdisk_ e  escolher _dos_; apenas uma partição / com 9G e 1G de swapp
+6. formatar a partição / e activar a swap
+
+```
+mkfs.ext4 /dev/sdX1
+
+mkswap /dev/sdX2
+swapon /dev/sdX2
+```
+
+7. montar os filesystems
+
+```
+mount /dev/sda1 /mnt
+mkdir /mnt/home
+mount /dev/sda3 /mnt/home
+```
+
+8. optimizar mirror.list
 
 ```
 pacman -S reflector
 
 reflector -c "Portugal" -f 12 -l 10 -n 12 --save /etc/pacman.d/mirror.list
 ```
+
+9. instalação do sistema
+
+`pacstrap -i /mnt base base-devel`
+
+10. criar o fstab
+
+`genfstab -U -p /mnt >> /mnt/etc/fstab`
+
+11. configurar sistema
+
+`arch-chroot /mnt`
+
+11.1. configurar timezone / fuso horário
+
+` ln -sf /usr/share/zoneinfo/Europe/Lisbon /etc/localtime`
+
+11.2. configurar relógio
+
+`hwclock --systohc --utc`
+
+11.3. localização, instalação do idioma
+
+`vi /etc/locale.gen`
+
+`en_GB.UTF-8`
+
+`locale-gen`
+
+11.4. 
+
+
+
+
 
 #### ligar o dhcp 
 
