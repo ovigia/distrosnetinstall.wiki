@@ -212,7 +212,8 @@ systemctl enable dhcpcd@placa de rede dada pelo ip a show
 - [The first things you do after installing Arch? : archlinux](https://www.reddit.com/r/archlinux/comments/4x3vzw/the_first_things_you_do_after_installing_arch/)
 - [Arch Linux Post Installation (30 Things to do after Installing Arch Linux) | 2daygeek.com](https://www.2daygeek.com/arch-linux-post-installation-30-things-to-do-after-installing-arch-linux/)
 - [Pick A Suitable Desktop Environment For Arch Linux | 2daygeek.com](https://www.2daygeek.com/install-xfce-mate-kde-gnome-cinnamon-lxqt-lxde-budgie-deepin-enlightenment-desktop-environment-on-arch-linux/)
-- 
+- [10 Things to do first after installing Arch Linux - Average Linux User](https://averagelinuxuser.com/10-things-to-do-first-in-arch-linux/)
+
 
 
 
@@ -569,6 +570,9 @@ It will produce an output similar to /home/username/.config.
 
 >mostra orfãos
 `pacman -Qdt`
+
+>remove orfãos
+`sudo pacman -Rns $(pacman -Qtdq)`
 
 >limpar o cache do Pacman
 `pacman -Sc`
