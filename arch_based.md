@@ -158,6 +158,45 @@ pacman -S networkmanager
 systemctl enable NetworkManager
 ```
 
+11.8. initramfs (geralmente não é necessário)
+
+`mkinitcpio -p linux`
+
+11.9. criação da passwd de root
+
+`passwd`
+
+11.10. configuração do grub
+
+```
+pacman -S grub
+grub-install /dev/sda
+grub-mkconfig -o /boot/grub/grub.cfg
+
+>caso seja necessário por haver outro OS instalado
+
+pacman -S os-prober
+```
+
+11.11. instalar bash-completion
+
+`pacman -S bash-completion`
+
+11.12. criação da conta normal
+
+`useradd -m -g users -G audio,video,network,wheel,storage -s /bin/bash rik`
+
+`passwd rik`
+
+11.13. configurar o sudo
+
+`EDITOR=vim visudo`
+
+>apagar o comentário atrás de 
+
+`%wheel ALL=(ALL) ALL`
+
+
 
 
 #### ligar o dhcp 
