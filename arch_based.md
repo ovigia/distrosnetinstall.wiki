@@ -107,6 +107,10 @@ reflector -c "Portugal" -f 12 -l 10 -n 12 --save /etc/pacman.d/mirror.list
 
 `pacstrap -i /mnt base base-devel`
 
+pode-se instalar logo mais coisas:
+
+`pacstrap base base-devel vim bash-completion`
+
 10. criar o fstab
 
 `genfstab -U -p /mnt >> /mnt/etc/fstab`
@@ -159,6 +163,8 @@ pacman -S networkmanager
 
 systemctl enable NetworkManager
 ```
+
+no portátil será necessário instalar `wpa_supplicant`
 
 11.8. initramfs (geralmente não é necessário)
 
