@@ -59,6 +59,8 @@
 
 
 #### Instalação via qemu-kvm
+- [libvirt - ArchWiki](https://wiki.archlinux.org/index.php/Libvirt)
+- [QEMU/Guest graphics acceleration - ArchWiki](https://wiki.archlinux.org/index.php/QEMU/Guest_graphics_acceleration)
 
 >criar imagem/filesystem
 
