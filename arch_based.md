@@ -210,6 +210,12 @@ ou
 
 11.14. Enable SSD Trim
 - [Solid state drive - ArchWiki](https://wiki.archlinux.org/index.php/Solid_state_drive#TRIM)
+- [Solid state drive - ArchWiki](https://wiki.archlinux.org/index.php/Solid_state_drive#Continuous_TRIM)
+
+> https://old.reddit.com/r/archlinux/comments/4x3vzw/the_first_things_you_do_after_installing_arch/d6cl2ak/
+
+`sudo systemctl enable fstrim.timer`
+
 
 11.15. configuração da tmpfs
 - [tmpfs - ArchWiki](https://wiki.archlinux.org/index.php/Tmpfs)
