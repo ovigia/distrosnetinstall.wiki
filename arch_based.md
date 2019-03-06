@@ -198,7 +198,11 @@ pacman -S os-prober
 
 `%wheel ALL=(ALL) ALL`
 
+11.14. Enable SSD Trim
+- [Solid state drive - ArchWiki](https://wiki.archlinux.org/index.php/Solid_state_drive#TRIM)
 
+11.15. configuração da tmpfs
+- [tmpfs - ArchWiki](https://wiki.archlinux.org/index.php/Tmpfs)
 
 
 #### ligar o dhcp 
@@ -268,7 +272,11 @@ pacman -S \
 	\cmatrix
 	\sl
 	\lemonbar-xft-git >via yay, para o panel funcionar
-	
+	\intel-ucode
+        \p7zip
+        \acpi
+        \lm_sensors
+
 ```	
 	
 	
@@ -312,6 +320,7 @@ xset fp rehash
 - [powerline/fonts: Patched fonts for Powerline users.](https://github.com/powerline/fonts)
 - [ryanoasis/nerd-fonts: Iconic font aggregator, collection, and patcher. 40+ patched fonts, over 3,600 glyph/icons, includes popular collections such as Font Awesome & fonts such as Hack](https://github.com/ryanoasis/nerd-fonts)
 - [How to make fonts look good on Arch Linux | Peter Y. Chuang - Novelist, Short Story Writer](https://novelist.xyz/tech/improve-font-rendering-arch-linux-no-infinality/)
+- [Font configuration - ArchWiki](https://wiki.archlinux.org/index.php/Infinality)
 
 
 >Some of us hate downloadable web fonts so here's how you can stop websites (including techpowerup) from forcing their glorious fonts down your throat.
