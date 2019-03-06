@@ -204,6 +204,10 @@ pacman -S os-prober
 
 `%wheel ALL=(ALL) ALL`
 
+ou
+
+`%wheel         ALL = (ALL) NOPASSWD: ALL`
+
 11.14. Enable SSD Trim
 - [Solid state drive - ArchWiki](https://wiki.archlinux.org/index.php/Solid_state_drive#TRIM)
 
@@ -282,6 +286,8 @@ pacman -S \
         \p7zip
         \acpi
         \lm_sensors
+        \mlocate
+        \
 
 ```	
 	
