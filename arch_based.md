@@ -266,7 +266,17 @@ instalar termite e pcmanfm
 
 `sudo pacman -S termite pcmanfm sxiv feh vifm`
 
+configuração do compton
 
+cp /etc/xdg/compton.conf ~/.config/compton
+
+>em vbox e qemu comentar o #vsync = "opengl"
+
+configuração de fontconfig usando github de luke smith
+
+configuração de polybar
+
+`yay -S polybar`
 
 
 
