@@ -250,6 +250,14 @@ instalar fontes favoritas
 
 `yay -S nerd-fonts-complete` 
 
+instalar windowmanager bspwm e lightdm
+
+`sudo pacman bspwm sxhkd compton`
+
+instalar icones e themes
+
+`sudo pacman -S lxappearance arandr mate-backgrounds mate-icon-theme-faenza mate-themes`
+
 
 
 ---
