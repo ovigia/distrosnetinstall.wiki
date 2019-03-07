@@ -252,11 +252,18 @@ instalar fontes favoritas
 
 instalar windowmanager bspwm e lightdm
 
-`sudo pacman bspwm sxhkd compton`
+`sudo pacman bspwm sxhkd compton dmenu`
 
 instalar icones e themes
 
 `sudo pacman -S lxappearance arandr mate-backgrounds mate-icon-theme-faenza mate-themes`
+
+instalar termite e pcmanfm
+
+`sudo pacman -S termite pcmanfm sxiv feh vifm`
+
+
+
 
 
 
