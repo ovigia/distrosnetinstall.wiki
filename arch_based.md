@@ -381,6 +381,8 @@ copiar exemplos e chmod u+x
 echo "exec bspwm" > ~/.xinitrc
 ```
 
+bspc config focus_follows_pointer true
+
 ### PANEL
 - [dmenu and panel not working ! help ! : bspwm](https://www.reddit.com/r/bspwm/comments/3jc5gu/dmenu_and_panel_not_working_help/)
 - 
