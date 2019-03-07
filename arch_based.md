@@ -28,6 +28,7 @@
 - [10 Things to do first in Arch Linux - YouTube](https://www.youtube.com/watch?v=jW4GFGOIUjc)
 - [Arch Linux Package Management: What you need to know - YouTube](https://www.youtube.com/watch?v=SckNg11n3MY)
 - [Full Arch Linux Install (SAVAGE Edition!) - YouTube](https://www.youtube.com/watch?v=4PBqpX0_UOc&t=5s)
+- [After a Minimal Linux Install: Graphical Envionment and Users - YouTube](https://www.youtube.com/watch?v=nSHOb8YU9Gw)
 - [arcolinuxd/arco-bspwm: All scripts necessary to have an awesome deskop experience on ArcoLinux or vanilla Arch Linux installation](https://github.com/arcolinuxd/arco-bspwm)
 - [bspwm framed](http://thedarnedestthing.com/bspwm%20framed)
 - [ricing](http://thedarnedestthing.com/ricing)
