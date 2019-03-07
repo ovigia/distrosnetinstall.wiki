@@ -222,6 +222,10 @@ ou
 11.15. configuração da tmpfs
 - [tmpfs - ArchWiki](https://wiki.archlinux.org/index.php/Tmpfs)
 
+12. ambiente gráfico
+
+
+
 
 #### ligar o dhcp 
 
@@ -314,7 +318,7 @@ makepkg -si
 ### INSTALAR BSPWM
 
 ```
-pacman -S xorg xorg-xinit xterm xdg-user-dirs bspwm sxhkd xdo rxvt-unicode arandr git
+pacman -S xorg xorg-xinit xterm xdg-user-dirs bspwm sxhkd compton xdo lxappearance rxvt-unicode arandr git
 
 copiar exemplos e chmod u+x
 
