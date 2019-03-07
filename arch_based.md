@@ -67,6 +67,10 @@
 
 `qemu-img create archlinux.img -f qcow2 10G`
 
+>converter img qcow2 em vbox vdi
+
+`qemu-img convert -O vdi test.qcow2 test.vdi`
+
 >arrancar iso com hd/archlinux.img - http://www.linux-kvm.org/page/SPICE
 
 `kvm -cdrom archlinux.iso -hda archlinux.img -m 512 -boot d -vga std (qxl) -full-screen -name "fbsd"`
