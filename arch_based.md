@@ -225,8 +225,34 @@ ou
 
 12. ambiente gráfico
 
+`pacman -S pulseaudio pulseaudio-alsa xorg xorg-xinit`
+
+como backup, instalar o linux-lts
+
+`pacman -S linux-lts`
+
+`sudo grub-mkconfig -o /boot/grub/grub.cfg`
+
+pode-se depois remover o kernel anterior
+
+`sudo pacman -Rs linux`
+
+instalar microcódigo
+
+```
+sudo pacman -S intel-ucode
+sudo grub-mkconfig -o /boot/grub/grub.cfg`
+```
+
+instalar fontes favoritas
+
+`sudo pacman -S ttf-linux-libertine ttf-inconsolata ttf-ubuntu-font-family`
+
+`yay -S nerd-fonts-complete` 
 
 
+
+---
 
 #### ligar o dhcp 
 
