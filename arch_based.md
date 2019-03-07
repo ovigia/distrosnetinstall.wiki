@@ -567,6 +567,9 @@ cp /usr/share/doc/bspwn/examples/bspwmrc .config/bspwm
 cp /usr/share/doc/bspwn/examples/sxkhdrc .config/sxhkd
 NOTE: edit sxkhdrc if using termite
 
+cp -R /etc/xdg/termite ~/.config
+
+
 add to .bashrc
 export PANEL_FIFO=/tmp/panel-fifo
 export PATH=$PATH:/home/midfingr/Documents/panel
