@@ -680,6 +680,13 @@ It will produce an output similar to /home/username/.config.
 
 
 
+### dmenu
+- [GitHub - gRastello/dotfiles: My dotfiles](https://github.com/gRastello/dotfiles)
+- [Quickly opening files with dmenu - YouTube](https://www.youtube.com/watch?v=UBqL9v_y8Fo)
+- [GitHub - gotbletu/shownotes: notes for youtube videos](https://github.com/gotbletu/shownotes)
+- 
+
+
 
 
 
