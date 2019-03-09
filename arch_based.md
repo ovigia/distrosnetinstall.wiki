@@ -371,6 +371,15 @@ cd yay
 makepkg -si
 ```
 
+```
+yay -S compton-conf
+
+\nerd-fonts-complete
+\polybar
+
+```
+
+
 ### INSTALAR BSPWM
 
 ```
