@@ -688,6 +688,10 @@ It will produce an output similar to /home/username/.config.
 
 
 
+### scripts
+- [Linux Desktop Setup · HookRace Blog](https://hookrace.net/blog/linux-desktop-setup/)
+
+>In order to keep terminals alive I use dtach, which is just the detach feature of screen. In order to make every terminal on my computer detachable I wrote a small wrapper script. This means that even if I had to restart my X server I could keep all my terminals running just fine, both local and remote.
 
 
 
