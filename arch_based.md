@@ -703,6 +703,14 @@ It will produce an output similar to /home/username/.config.
 >In order to keep terminals alive I use dtach, which is just the detach feature of screen. In order to make every terminal on my computer detachable I wrote a small wrapper script. This means that even if I had to restart my X server I could keep all my terminals running just fine, both local and remote.
 
 
+### Themes
+- [The Best Linux Terminal Color Schemes For 2019 - LinuxConfig.org](https://linuxconfig.org/the-best-linux-terminal-color-schemes-for-2019)
+- [base16](http://chriskempson.com/projects/base16/)
+- [morhetz/gruvbox: Retro groove color scheme for Vim](https://github.com/morhetz/gruvbox)
+- [Solarized](https://ethanschoonover.com/solarized/)
+- [Dracula — A dark theme for Atom, Alfred, Brackets, Emacs, iTerm, Mintty, Notepad++, Slack, Sequel Pro, Sublime Text, Telegram, Textmate, Terminal.app, Ulysses, Vim, Visual Studio Code, Wox, Xcode, and Zsh](https://draculatheme.com/)
+- [NLKNguyen/papercolor-theme: Light & Dark Vim color schemes inspired by Google's Material Design](https://github.com/NLKNguyen/papercolor-theme)
+
 
 
 
