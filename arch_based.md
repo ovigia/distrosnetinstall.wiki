@@ -704,6 +704,7 @@ It will produce an output similar to /home/username/.config.
 
 
 ### Themes
+- [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/)
 - [The Best Linux Terminal Color Schemes For 2019 - LinuxConfig.org](https://linuxconfig.org/the-best-linux-terminal-color-schemes-for-2019)
 - [base16](http://chriskempson.com/projects/base16/)
 - [morhetz/gruvbox: Retro groove color scheme for Vim](https://github.com/morhetz/gruvbox)
