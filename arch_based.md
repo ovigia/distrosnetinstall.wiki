@@ -415,6 +415,9 @@ xset fp rehash
 - [How to Change Your Linux Console Fonts | Linux.com | The source for Linux information](https://www.linux.com/learn/intro-to-linux/2018/1/how-change-your-linux-console-fonts)
 - [console - Can I change the font of terminal? - Unix & Linux Stack Exchange](https://unix.stackexchange.com/questions/49779/can-i-change-the-font-of-terminal)
 - [linux - How to find out how fc-match matches? - Unix & Linux Stack Exchange](https://unix.stackexchange.com/questions/42228/how-to-find-out-how-fc-match-matches#42257)
+- [Linux console fonts screenshots — Alexandre de Verteuil](http://alexandre.deverteuil.net/pages/consolefonts/)
+
+
 
 >Some of us hate downloadable web fonts so here's how you can stop websites (including techpowerup) from forcing their glorious fonts down your throat.
 
