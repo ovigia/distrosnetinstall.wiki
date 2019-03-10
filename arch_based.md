@@ -413,9 +413,23 @@ xset fp rehash
 - [How to make fonts look good on Arch Linux | Peter Y. Chuang - Novelist, Short Story Writer](https://novelist.xyz/tech/improve-font-rendering-arch-linux-no-infinality/)
 - [Font configuration - ArchWiki](https://wiki.archlinux.org/index.php/Infinality)
 - [How to Change Your Linux Console Fonts | Linux.com | The source for Linux information](https://www.linux.com/learn/intro-to-linux/2018/1/how-change-your-linux-console-fonts)
+- [console - Can I change the font of terminal? - Unix & Linux Stack Exchange](https://unix.stackexchange.com/questions/49779/can-i-change-the-font-of-terminal)
 - 
 
 >Some of us hate downloadable web fonts so here's how you can stop websites (including techpowerup) from forcing their glorious fonts down your throat.
+
+```
+CHARMAP="UTF-8"
+CODESET="Lat7"
+FONTFACE="Terminus"
+FONTSIZE="28x14"
+```
+
+> ~/.Xresources - invoke in ~/.xinitrc with xrdb
+
+>If you have installed the fonts into ~/.fonts and issued the command fc-cache -f -v
+
+
 
 ```
 1) Mozilla Firefox
