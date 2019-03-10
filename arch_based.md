@@ -427,9 +427,11 @@ FONTSIZE="28x14"
 
 > ~/.Xresources - invoke in ~/.xinitrc with xrdb
 
->If you have installed the fonts into ~/.fonts and issued the command fc-cache -f -v
+> If you have installed the fonts into ~/.fonts and issued the command fc-cache -f -v
 
+>  I call the terminals in a graphical session X terminals, and terminal emulators is my catch-all name for both console and X terminals.
 
+>
 
 ```
 1) Mozilla Firefox
@@ -795,7 +797,8 @@ urxvt*font:             xft:TerminessTTFNerdFontMono:size=12
 ![urxvt(7) - Linux man page](https://linux.die.net/man/7/urxvt)
 ```
 
-
+### vfm
+- [src.gnu-darwin.org/ports/misc/vifm/work/vifm-0.3a/src/vifm.txt](http://src.gnu-darwin.org/ports/misc/vifm/work/vifm-0.3a/src/vifm.txt)
 
 
 
