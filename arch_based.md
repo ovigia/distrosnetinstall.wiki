@@ -278,7 +278,7 @@ configuração de polybar
 
 `yay -S polybar`
 
-
+- [Let's Linux #019: fonts are awesome with polybar - YouTube](https://www.youtube.com/watch?v=DK6aun1FbhM)
 
 
 ---
