@@ -713,6 +713,73 @@ It will produce an output similar to /home/username/.config.
 - [NLKNguyen/papercolor-theme: Light & Dark Vim color schemes inspired by Google's Material Design](https://github.com/NLKNguyen/papercolor-theme)
 
 
+### urxvt
+
+```
+cat .Xresources
+URxvt*shading: 15
+URxvt*scrollBar: false
+URxvt*scrollBar_right: false
+URxvt*scrollstyle: plain
+
+URxvt.depth:                32
+URxvt.loginShell:           true
+URxvt.internalBorder:       3
+URxvt.lineSpace:            0
+URxvt*transparent:          true
+URxvt.geometry:             80x30
+URxvt.keysym.Shift-Control-V: eval:paste_clipboard
+URxvt.keysym.Shift-Control-C: eval:selection_to_clipboard
+
+URxvt*saveLines: 25000
+urxvt*letterSpace: -1
+
+!####
+urxvt.perl-ext-common:  default,tabbed,matcher,searchable-scrollback
+urxvt*cutchars:         '"()*,<>[]{}|'
+urxvt*termName:         rxvt-unicode
+urxvt*urlLauncher:     /opt/firefox/firefox 
+urxvt*matcher.button:   1
+urxvt*keysym.S-Prior:   ^[[5;2~
+urxvt*keysym.S-Next:    ^[[6;2~
+
+urxvt*highlightSelection: true
+!URxvt*scrollstyle: rxvt
+
+URxvt*colorUL: #86a2be
+irt.perl-ext-common: selection-to-clipboard
+
+
+!######
+!colors
+!######
+
+urxvt*color0:   		#0E160D
+urxvt*color1:			#B53A0B
+urxvt*color2:			#9D640F
+urxvt*color3:			#6E882F
+urxvt*color4:			#5F9152
+urxvt*color5:			#A39B21
+urxvt*color6:			#CEA212
+urxvt*color7:			#d8d997
+urxvt*color8:			#979769
+urxvt*color9:			#B53A0B
+urxvt*color10:			#9D640F
+urxvt*color11:			#6E882F
+urxvt*color12:			#5F9152
+urxvt*color13:			#A39B21
+urxvt*color14:			#CEA212
+urxvt*color15:			#d8d997
+urxvt*foreground:       #aaaaaa
+urxvt*cursorColor:		#5F9152    	
+urxvt*font:             xft:TerminessTTFNerdFontMono:size=12
+!urxvt*font 			xft:DroidSansMonoForPowerline:size=12	
+!urxvt*font 			xft:DroidSansMono:style=Regular
+
+![rxvt-unicode for gnome-terminal refugees : Inside 245-5D](http://blog.ezyang.com/2010/01/rxvt-unicode-for-gnome-terminal-refugees/)
+!
+![urxvt(7) - Linux man page](https://linux.die.net/man/7/urxvt)
+```
 
 
 
