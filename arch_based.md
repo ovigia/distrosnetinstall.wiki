@@ -418,6 +418,7 @@ xset fp rehash
 
 >Some of us hate downloadable web fonts so here's how you can stop websites (including techpowerup) from forcing their glorious fonts down your throat.
 
+>sem systemd usando console-setup
 ```
 CHARMAP="UTF-8"
 CODESET="Lat7"
