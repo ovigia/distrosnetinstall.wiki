@@ -435,7 +435,7 @@ FONTSIZE="28x14"
 
 >  I call the terminals in a graphical session X terminals, and terminal emulators is my catch-all name for both console and X terminals.
 
->
+>ver as fontes com **gucharmap**
 
 ```
 1) Mozilla Firefox
