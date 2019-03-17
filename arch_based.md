@@ -459,6 +459,8 @@ At the end of the launcher string add the following:
 
 #### TERMINAL
 - [Let's Linux #021: urxvt reload-config - YouTube](https://www.youtube.com/watch?v=37jo_x6bXBk&list=PLt6-rPpOpkb1uJmWgOPQ0pPMigL6ywV4G)
+- [bash - Colorizing your terminal and shell environment? - Unix & Linux Stack Exchange](https://unix.stackexchange.com/questions/148/colorizing-your-terminal-and-shell-environment)
+- [Colorize your stdout with xcol – Own your bits](https://ownyourbits.com/2017/01/23/colorize-your-stdout-with-xcol/)
 
 ```
 ! special
