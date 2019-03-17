@@ -731,7 +731,7 @@ It will produce an output similar to /home/username/.config.
 - [Solarized](https://ethanschoonover.com/solarized/)
 - [Dracula — A dark theme for Atom, Alfred, Brackets, Emacs, iTerm, Mintty, Notepad++, Slack, Sequel Pro, Sublime Text, Telegram, Textmate, Terminal.app, Ulysses, Vim, Visual Studio Code, Wox, Xcode, and Zsh](https://draculatheme.com/)
 - [NLKNguyen/papercolor-theme: Light & Dark Vim color schemes inspired by Google's Material Design](https://github.com/NLKNguyen/papercolor-theme)
-
+- [Syntax highlighting custom colour themes - CodeBlocks](http://wiki.codeblocks.org/index.php/Syntax_highlighting_custom_colour_themes)
 
 ### urxvt
 
