@@ -811,6 +811,7 @@ urxvt*font:             xft:TerminessTTFNerdFontMono:size=12
 - [GitHub - Eloston/ungoogled-chromium: Google Chromium, sans integration with Google](https://github.com/Eloston/ungoogled-chromium)
 - [Installing extensions simply · Issue #226 · Eloston/ungoogled-chromium](https://github.com/Eloston/ungoogled-chromium/issues/226)
 - [Start | Chrome Extension Downloader](https://chrome-extension-downloader.com/)
+- [Chromium forks : privacytoolsIO](https://www.reddit.com/r/privacytoolsIO/comments/9zdq5c/chromium_forks/ea8r4t8/)
 
 https://gitlab.com/krathalan/firefox-tweaks/blob/master/user.js
 
