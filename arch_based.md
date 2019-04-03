@@ -806,6 +806,9 @@ urxvt*font:             xft:TerminessTTFNerdFontMono:size=12
 ### vfm
 - [src.gnu-darwin.org/ports/misc/vifm/work/vifm-0.3a/src/vifm.txt](http://src.gnu-darwin.org/ports/misc/vifm/work/vifm-0.3a/src/vifm.txt)
 
-
-
+### BROWSERS
+- [GitHub - intika/Librefox: Librefox: Firefox with privacy enhancements](https://github.com/intika/Librefox)
+- [GitHub - Eloston/ungoogled-chromium: Google Chromium, sans integration with Google](https://github.com/Eloston/ungoogled-chromium)
+- [Installing extensions simply · Issue #226 · Eloston/ungoogled-chromium](https://github.com/Eloston/ungoogled-chromium/issues/226)
+- [Start | Chrome Extension Downloader](https://chrome-extension-downloader.com/)
 
