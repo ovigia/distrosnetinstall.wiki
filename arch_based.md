@@ -812,3 +812,7 @@ urxvt*font:             xft:TerminessTTFNerdFontMono:size=12
 - [Installing extensions simply · Issue #226 · Eloston/ungoogled-chromium](https://github.com/Eloston/ungoogled-chromium/issues/226)
 - [Start | Chrome Extension Downloader](https://chrome-extension-downloader.com/)
 
+https://gitlab.com/krathalan/firefox-tweaks/blob/master/user.js
+
+https://github.com/ghacksuserjs/ghacks-user.js/blob/master/user.js
+
