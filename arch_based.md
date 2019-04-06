@@ -813,8 +813,11 @@ urxvt*font:             xft:TerminessTTFNerdFontMono:size=12
 - [Start | Chrome Extension Downloader](https://chrome-extension-downloader.com/)
 - [Chromium forks : privacytoolsIO](https://www.reddit.com/r/privacytoolsIO/comments/9zdq5c/chromium_forks/ea8r4t8/)
 - [Get .CRX Chrome Extension file, it's source code and download .CRX to your computer.](https://crxextractor.com/)
+- [Get CRX - Chrome Web Store](https://chrome.google.com/webstore/detail/get-crx/dijpllakibenlejkbajahncialkbdkjc)
 
 https://gitlab.com/krathalan/firefox-tweaks/blob/master/user.js
 
 https://github.com/ghacksuserjs/ghacks-user.js/blob/master/user.js
 
+### emoji
+- [📙 Emojipedia — 😃 Home of Emoji Meanings 💁👌🎍😍](https://emojipedia.org/)
