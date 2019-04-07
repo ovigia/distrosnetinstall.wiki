@@ -1683,5 +1683,10 @@ http://www.spice-space.org/download.html
     base0F - Deprecated, Opening/Closing Embedded Language Tags, e.g. <?php ?>
 ```
 
+![](https://kkovacs.eu/v/1464120111/img/terminal-tools-screenshots/dstat_screenshot.png)
+
 - [Cool, but obscure unix tools :: Software architect Kristof Kovacs](https://kkovacs.eu/cool-but-obscure-unix-tools)
+- [Index 0-K | Inconsolation](https://inconsolation.wordpress.com/index/)
+- [Motho ke motho ka botho | K.Mandla's blog of Linux experiences](https://kmandla.wordpress.com/)
+
 
