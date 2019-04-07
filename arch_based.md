@@ -807,6 +807,8 @@ urxvt*font:             xft:TerminessTTFNerdFontMono:size=12
 - [src.gnu-darwin.org/ports/misc/vifm/work/vifm-0.3a/src/vifm.txt](http://src.gnu-darwin.org/ports/misc/vifm/work/vifm-0.3a/src/vifm.txt)
 
 ### BROWSERS
+![](https://www.themebeta.com/media/cache/728/files/chrome/images/201709/03/7215918862cef8d001ff88282affd785.png)
+
 - [GitHub - intika/Librefox: Librefox: Firefox with privacy enhancements](https://github.com/intika/Librefox)
 - [GitHub - Eloston/ungoogled-chromium: Google Chromium, sans integration with Google](https://github.com/Eloston/ungoogled-chromium)
 - [Installing extensions simply · Issue #226 · Eloston/ungoogled-chromium](https://github.com/Eloston/ungoogled-chromium/issues/226)
@@ -814,6 +816,10 @@ urxvt*font:             xft:TerminessTTFNerdFontMono:size=12
 - [Chromium forks : privacytoolsIO](https://www.reddit.com/r/privacytoolsIO/comments/9zdq5c/chromium_forks/ea8r4t8/)
 - [Get .CRX Chrome Extension file, it's source code and download .CRX to your computer.](https://crxextractor.com/)
 - [Get CRX - Chrome Web Store](https://chrome.google.com/webstore/detail/get-crx/dijpllakibenlejkbajahncialkbdkjc)
+- [Fox Mountain Chrome Theme - ThemeBeta](https://www.themebeta.com/chrome/theme/1182788)
+- [Autumn Lake Reflection Chrome Theme - ThemeBeta](https://www.themebeta.com/chrome/theme/819716)
+
+
 
 https://gitlab.com/krathalan/firefox-tweaks/blob/master/user.js
 
