@@ -818,7 +818,8 @@ urxvt*font:             xft:TerminessTTFNerdFontMono:size=12
 - [Get CRX - Chrome Web Store](https://chrome.google.com/webstore/detail/get-crx/dijpllakibenlejkbajahncialkbdkjc)
 - [Fox Mountain Chrome Theme - ThemeBeta](https://www.themebeta.com/chrome/theme/1182788)
 - [Autumn Lake Reflection Chrome Theme - ThemeBeta](https://www.themebeta.com/chrome/theme/819716)
-
+- [The Original (((Coincidence Detector)))](https://coincidencedetector.com/)
+- [Watching Youtube Videos with MPV Youtube dl Vimium on Linux - YouTube](https://www.youtube.com/watch?v=FsQuGplQvrw)
 
 
 https://gitlab.com/krathalan/firefox-tweaks/blob/master/user.js
