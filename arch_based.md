@@ -42,8 +42,10 @@
 - [Debuggex: Online visual regex tester. JavaScript, Python, and PCRE.](https://www.debuggex.com/)
 - [How to: BSPWM on Debian Sid | Protesilaos Stavrou](https://protesilaos.com/codelog/how-to-bspwm-debian-sid/)
 - [ArcoLinux : 617 analyze a github from today with the same github from months ago with meld - YouTube](https://www.youtube.com/watch?v=RrsfKGcuV0g)
-
-
+- [Hacking Wishlist](https://lukesmith.xyz/wishlist.html)
+- [Programs and Equipment](https://lukesmith.xyz/programs.html)
+- [LukeSmithxyz/mutt-wizard: A system for automatically configuring mutt and offlineIMAP with a simple interface and safe passwords](https://github.com/lukesmithxyz/mutt-wizard)
+- [Wanna lean LaTeX?](https://lukesmith.xyz/latex.html)
 
 - [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/)
 - [Color Palette FX - Create Color Palettes from Images](http://www.palettefx.com/)
