@@ -9,3 +9,24 @@
 
 - [The Beginner’s Guide to Nano, the Linux Command-Line Text Editor](https://www.howtogeek.com/howto/42980/the-beginners-guide-to-nano-the-linux-command-line-text-editor/)
 - [GNU Nano With Improved Syntax Highlighting - YouTube](https://www.youtube.com/watch?v=b-vLeZLGPtA)
+
+
+```
+# set element fgcolor,bgcolor
+
+set titlecolor brightwhite,blue
+
+set statuscolor brightwhite,green
+
+set errorcolor brightwhite,red
+
+set selectedcolor brightwhite,magenta
+
+set stripecolor ,yellow
+
+set numbercolor cyan
+
+set keycolor cyan
+
+set functioncolor green
+```
