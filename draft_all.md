@@ -1,4 +1,4 @@
-# draft all
+ll
 info que vou descobrindo, enquanto não coloco nas páginas correctas.
 
 [DistroWatch.com: Put the fun back into computing. Use Linux, BSD.](https://distrowatch.com/)
@@ -1689,4 +1689,6 @@ http://www.spice-space.org/download.html
 - [Index 0-K | Inconsolation](https://inconsolation.wordpress.com/index/)
 - [Motho ke motho ka botho | K.Mandla's blog of Linux experiences](https://kmandla.wordpress.com/)
 
+#abrir youtube links no browser com vimium e mpv
 
+[Watching Youtube Videos with MPV Youtube dl Vimium on Linux - YouTube](https://www.youtube.com/watch?v=FsQuGplQvrw)
