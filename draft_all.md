@@ -1692,3 +1692,6 @@ http://www.spice-space.org/download.html
 #abrir youtube links no browser com vimium e mpv
 
 [Watching Youtube Videos with MPV Youtube dl Vimium on Linux - YouTube](https://www.youtube.com/watch?v=FsQuGplQvrw)
+
+# cheat sheet curl
+- [GitHub - chubin/cheat.sh: the only cheat sheet you need](https://github.com/chubin/cheat.sh)
