@@ -1695,3 +1695,8 @@ http://www.spice-space.org/download.html
 
 # cheat sheet curl
 - [GitHub - chubin/cheat.sh: the only cheat sheet you need](https://github.com/chubin/cheat.sh)
+
+- [How to: Linux Kill and Logout Users - nixCraft](https://www.cyberciti.biz/tips/howto-linux-kill-and-logout-users.html)
+
+>There is a package called procps. It includes various useful and nifty utilities. One of such utility is skill which is responsible to send a signal to users and process such as:
+Halt user terminal; Kill user and logout
