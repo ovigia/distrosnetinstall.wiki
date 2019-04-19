@@ -711,7 +711,9 @@ It will produce an output similar to /home/username/.config.
 
 `ILoveCandy`
 
-
+#### cylon
+- [gavinlyonsrepo/cylon: Updates, maintenance, backups and system checks in a TUI menu driven bash shell script for an Arch based Linux distro](https://github.com/gavinlyonsrepo/cylon)
+- [smxi/inxi: inxi is a full featured CLI system information tool. It is available in most Linux distribution repositories, and does its best to support the BSDs.](https://github.com/smxi/inxi)
 
 ### dmenu
 - [GitHub - gRastello/dotfiles: My dotfiles](https://github.com/gRastello/dotfiles)
@@ -805,7 +807,7 @@ urxvt*font:             xft:TerminessTTFNerdFontMono:size=12
 ![urxvt(7) - Linux man page](https://linux.die.net/man/7/urxvt)
 ```
 
-### vfm
+### vifm
 - [src.gnu-darwin.org/ports/misc/vifm/work/vifm-0.3a/src/vifm.txt](http://src.gnu-darwin.org/ports/misc/vifm/work/vifm-0.3a/src/vifm.txt)
 
 ### BROWSERS
