@@ -1700,3 +1700,19 @@ http://www.spice-space.org/download.html
 
 >There is a package called procps. It includes various useful and nifty utilities. One of such utility is skill which is responsible to send a signal to users and process such as:
 Halt user terminal; Kill user and logout
+
+.aliases
+
+```
+# Enable aliases to be sudo’ed
+alias sudo='sudo '
+```
+
+.profile
+
+```
+#Git auto-complete
+if [ -f ~/.git-completion.bash ]; then
+    source ~/.git-completion.bash
+fi
+```
