@@ -61,6 +61,11 @@
 - [How to install rofi on Gentoo and create shortcut for it on bspwm](https://terroo.github.io/2018/09/14/how-to-install-rofi-in-gentoo-and-create-shortcut-for-it-in-bspwm.html)
 
 
+#### Instaladores
+- [helmuthdu/aui: Archlinux Ultimate Install](https://github.com/helmuthdu/aui)
+- [ArcoLinux : 431 what is ArcoLinux and what is Arch Linux - difference - YouTube](https://www.youtube.com/watch?v=zR5XlpWPbXg)
+- [ArcoLinux in a nutshell | ArcoLinux.info](https://arcolinux.info/arcolinux-in-a-nutshell/)
+
 #### Instalação via qemu-kvm
 - [libvirt - ArchWiki](https://wiki.archlinux.org/index.php/Libvirt)
 - [QEMU/Guest graphics acceleration - ArchWiki](https://wiki.archlinux.org/index.php/QEMU/Guest_graphics_acceleration)
