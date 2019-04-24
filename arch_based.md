@@ -1,5 +1,12 @@
 # ARCH BASED DISTROS
 
+- [Arch Linux](https://www.archlinux.org/)
+- [SwagArch GNU/Linux | A simple and beautiful Everyday Arch Desktop](https://swagarch.github.io/)
+- [Namib GNU/Linux](https://www.namiblinux.org/)
+- [Manjaro - enjoy the simplicity](https://manjaro.org/)
+- [Antergos | Your Linux. Always Fresh. Never Frozen.](https://antergos.com/)
+
+
 ## ARCH LINUX INSTALAÇÃO
 
 - [585 best Bspwm images on Pholder | Unixporn, Cyberpunk and Unixart](https://pholder.com/bspwm)
