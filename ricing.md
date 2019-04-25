@@ -15,7 +15,8 @@
 - 
 - [Color Themes](http://color-themes.com/?view=index)
 - [morhetz/gruvbox: Retro groove color scheme for Vim](https://github.com/morhetz/gruvbox)
-- 
+- [16 Best VIM color-schemes as of 2019 - Slant](https://www.slant.co/topics/480/~best-vim-color-schemes)
+- [46 Best color themes for text editors as of 2019 - Slant](https://www.slant.co/topics/358/~best-color-themes-for-text-editors)
 
 ### Icons
 - [10 Of The Best Linux Icon Themes Compared](https://www.devpy.me/10-of-the-best-linux-icon-themes-compared/)
