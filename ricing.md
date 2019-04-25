@@ -1,5 +1,9 @@
 # RICING...one step at a time!
 
+![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/dceba660-49fa-4583-a3a2-e53bce965f65/d9ynt9d-47b7e291-abe3-4adc-8f71-69ed9a15c9c7.png/v1/fill/w_977,h_818,q_70,strp/_bspwm___arch__april_2016_by_f_s0ciety_d9ynt9d-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9Mjg4MCIsInBhdGgiOiJcL2ZcL2RjZWJhNjYwLTQ5ZmEtNDU4My1hM2EyLWU1M2JjZTk2NWY2NVwvZDl5bnQ5ZC00N2I3ZTI5MS1hYmUzLTRhZGMtOGY3MS02OWVkOWExNWM5YzcucG5nIiwid2lkdGgiOiI8PTM0NDAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.3A2l_GTWPIxPdhcFx_mVJRDMV3Iettsr-duE9dCqILc)
+
+[[bspwm] [arch] april 2016 by f-s0ciety on DeviantArt](https://www.deviantart.com/f-s0ciety/art/bspwm-arch-april-2016-602413537)
+
 ![](https://preview.redd.it/7la6zw2a4c721.png?auto=webp&s=b1ca0b97c10a915e4d3e94e6250513e242bb417d)
 
 
@@ -31,6 +35,10 @@
 - [bennyguitar/Colours: A beautiful set of predefined colors and a set of color methods to make your iOS/OSX development life easier.](https://github.com/bennyguitar/Colours)
 - [whatyouhide/vim-gotham: Code never sleeps in Gotham City.](https://github.com/whatyouhide/vim-gotham)
 - [rafi/awesome-vim-colorschemes: Collection of awesome color schemes for Neo/vim, merged for quick use.](https://github.com/rafi/awesome-vim-colorschemes)
-
+- [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/#GRcW2rqLDw4NhFM2V1U8oX4-Q0VPYEhIXGZSoYtiODMyjE9KiYRxyLSRZXiPdV5KcYBivJ1m)
+- [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/#AAAA09PTGRknKC9eK0WTNEJ2TjpPYTcva0hMdEU3kFdJlEMcn1gqo4aH4XUP6q8l-o4I_KgG)
+- [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/#OzIo0MjGOzIoy2B3vrVb9LyHirO1qJu5e72k0MjGfnBay2B3vrVb9LyHirO1qJu5e72k9e7r)
+- [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/#ACs2k6GhACs23DIvhZkAtYkAJovSbHHEKqGYk6GhZXuD3DIvhZkAtYkAJovSbHHEKqGY_fbj)
+- 
 
 
