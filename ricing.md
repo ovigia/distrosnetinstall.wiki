@@ -20,6 +20,8 @@
 - [Solarized](https://ethanschoonover.com/solarized/)
 - [Solarized - Precision colors for machines and people](https://github.com/solarized)
 - [base16](https://chriskempson.com/projects/base16/)
+- [With Sufficient Thrust, Pigs Fly Just Fine — Zenburn](https://kippura.org/zenburnpage/)
+- [twerth/ir_black: The original IR_Black color scheme for vim](https://github.com/twerth/ir_black)
 - [morhetz/gruvbox: Retro groove color scheme for Vim](https://github.com/morhetz/gruvbox)
 - [Color Themes](http://color-themes.com/?view=index)
 - [16 Best VIM color-schemes as of 2019 - Slant](https://www.slant.co/topics/480/~best-vim-color-schemes)
@@ -50,6 +52,12 @@
 ![](https://preview.redd.it/itvwz6ixw6u21.png?width=1024&auto=webp&s=98f791abb35c04b5b67945b8ef0178e879cd4b83)
 
 [[Plasma] Dark Spice. : unixporn](https://old.reddit.com/r/unixporn/comments/bgt0c4/plasma_dark_spice/)
+
+
+### fonts
+- [Top 10 Programming Fonts](http://hivelogic.com/articles/top-10-programming-fonts/)
+- [ryanoasis/nerd-fonts: Iconic font aggregator, collection, and patcher. 40+ patched fonts, over 3,600 glyph/icons, includes popular collections such as Font Awesome & fonts such as Hack](https://github.com/ryanoasis/nerd-fonts)
+
 
 ### github exemplos
 - [bennyguitar/Colours: A beautiful set of predefined colors and a set of color methods to make your iOS/OSX development life easier.](https://github.com/bennyguitar/Colours)
