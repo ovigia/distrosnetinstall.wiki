@@ -1,6 +1,6 @@
 # RICING...one step at a time!
 
-
+![](https://preview.redd.it/7la6zw2a4c721.png?auto=webp&s=b1ca0b97c10a915e4d3e94e6250513e242bb417d)
 
 
 ### sites
