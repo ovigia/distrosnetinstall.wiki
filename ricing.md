@@ -18,6 +18,7 @@
 - [Color Palette FX - Create Color Palettes from Images](http://www.palettefx.com/)
 - [Paletton - The Color Scheme Designer](http://www.paletton.com/#uid=1000u0kllllaFw0g0qFqFg0w0aF)
 - [Solarized](https://ethanschoonover.com/solarized/)
+- [Solarized - Precision colors for machines and people](https://github.com/solarized)
 - [base16](https://chriskempson.com/projects/base16/)
 - [morhetz/gruvbox: Retro groove color scheme for Vim](https://github.com/morhetz/gruvbox)
 - [Color Themes](http://color-themes.com/?view=index)
