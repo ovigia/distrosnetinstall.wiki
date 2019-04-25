@@ -6,9 +6,14 @@
 ### sites
 - [unixporn](https://unixporn.github.io/)
 - [r/unixporn - the home for *NIX customization!](https://old.reddit.com/r/unixporn/)
+- [472 best Dwm images on Pholder | Unixporn, Doctorwho and Gun Porn](https://pholder.com/dwm)
+
+### palettes e cores
 - [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/)
-
-
+- [Solarized](https://ethanschoonover.com/solarized/)
+- [base16](https://chriskempson.com/projects/base16/)
+- 
+- [Color Themes](http://color-themes.com/?view=index)
 - [morhetz/gruvbox: Retro groove color scheme for Vim](https://github.com/morhetz/gruvbox)
 - 
 
