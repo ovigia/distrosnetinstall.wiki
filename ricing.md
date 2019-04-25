@@ -1,4 +1,4 @@
-# Palettes e cores
+# RICING...one step at a time!
 
 
 
