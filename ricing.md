@@ -24,6 +24,7 @@
 - [twerth/ir_black: The original IR_Black color scheme for vim](https://github.com/twerth/ir_black)
 - [morhetz/gruvbox: Retro groove color scheme for Vim](https://github.com/morhetz/gruvbox)
 - [Color Themes](http://color-themes.com/?view=index)
+- [Let's talk about colorschemes : vim](https://www.reddit.com/r/vim/comments/8r1fdm/lets_talk_about_colorschemes/)
 - [16 Best VIM color-schemes as of 2019 - Slant](https://www.slant.co/topics/480/~best-vim-color-schemes)
 - [46 Best color themes for text editors as of 2019 - Slant](https://www.slant.co/topics/358/~best-color-themes-for-text-editors)
 - [The Best Linux Terminal Color Schemes For 2019 - LinuxConfig.org](https://linuxconfig.org/the-best-linux-terminal-color-schemes-for-2019)
