@@ -42,7 +42,10 @@
 - [Moka Project - snwh.org](https://snwh.org/moka)
 - [PapirusDevelopmentTeam/papirus-icon-theme: Papirus icon theme for Linux](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme)
 - [Numix - Products](https://numixproject.github.io/products.html)
-- 
+
+![](https://preview.redd.it/itvwz6ixw6u21.png?width=1024&auto=webp&s=98f791abb35c04b5b67945b8ef0178e879cd4b83)
+
+[[Plasma] Dark Spice. : unixporn](https://old.reddit.com/r/unixporn/comments/bgt0c4/plasma_dark_spice/)
 
 ### github exemplos
 - [bennyguitar/Colours: A beautiful set of predefined colors and a set of color methods to make your iOS/OSX development life easier.](https://github.com/bennyguitar/Colours)
