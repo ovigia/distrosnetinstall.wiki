@@ -1,7 +1,11 @@
 # Palettes e cores
 
-### sites
 
+
+### sites
+- [unixporn](https://unixporn.github.io/)
+- [r/unixporn - the home for *NIX customization!](https://old.reddit.com/r/unixporn/)
+- [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/)
 
 
 - [morhetz/gruvbox: Retro groove color scheme for Vim](https://github.com/morhetz/gruvbox)
