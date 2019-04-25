@@ -12,6 +12,7 @@
 - [585 best Bspwm images on Pholder | Unixporn, Cyberpunk and Unixart](https://pholder.com/bspwm)
 - [Arch Linux - Downloads](https://www.archlinux.org/download/)
 - [Installation guide - ArchWiki](https://wiki.archlinux.org/index.php/Installation_guide)
+- [reddit: the front page of the internet](https://www.reddit.com/r/unixporn/wiki/archbasic)
 - [5 The actual installation of Arch Linux Phase 1 UEFI | Arcolinuxd.com](https://arcolinuxd.com/5-the-actual-installation-of-arch-linux-phase-1-uefi/)
 - [6 The actual installation of Arch Linux Phase 2 | Arcolinuxd.com](https://arcolinuxd.com/6-the-actual-installation-of-arch-linux-phase-2)
 - [bspwm - ArchWiki](https://wiki.archlinux.org/index.php/Bspwm)
@@ -53,6 +54,7 @@
 - [Programs and Equipment](https://lukesmith.xyz/programs.html)
 - [LukeSmithxyz/mutt-wizard: A system for automatically configuring mutt and offlineIMAP with a simple interface and safe passwords](https://github.com/lukesmithxyz/mutt-wizard)
 - [Wanna lean LaTeX?](https://lukesmith.xyz/latex.html)
+
 
 - [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/)
 - [Color Palette FX - Create Color Palettes from Images](http://www.palettefx.com/)
