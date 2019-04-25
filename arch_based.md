@@ -1,7 +1,7 @@
 # ARCH BASED DISTROS
 
 - [Arch Linux](https://www.archlinux.org/)
-- [SwagArch GNU/Linux | A simple and beautiful Everyday Arch Desktop](https://swagarch.github.io/)
+- [SwagArch GNU/Linux | A simple and beautiful Everyday Arch Desktop](https://swagarch.gitlab.io/)
 - [Namib GNU/Linux](https://www.namiblinux.org/)
 - [Manjaro - enjoy the simplicity](https://manjaro.org/)
 - [Antergos | Your Linux. Always Fresh. Never Frozen.](https://antergos.com/)
