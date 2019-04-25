@@ -36,12 +36,15 @@
 
 
 
-### Icons
+### Icons e gtk themes
 - [10 Of The Best Linux Icon Themes Compared](https://www.devpy.me/10-of-the-best-linux-icon-themes-compared/)
+- [themix-project/oomox: Graphical application for generating different color variations of a Arc, Materia and Oomox themes (GTK2, GTK3 and others), Archdroid, Gnome-Colors, Numix, Papirus, Suru++ icons, and terminal palette.](https://github.com/themix-project/oomox)
 - [reddit: gtk themes](https://www.reddit.com/r/unixporn/wiki/gtk_themes)
 - [Moka Project - snwh.org](https://snwh.org/moka)
 - [PapirusDevelopmentTeam/papirus-icon-theme: Papirus icon theme for Linux](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme)
 - [Numix - Products](https://numixproject.github.io/products.html)
+- [Darker-Spice - OpenDesktop.org](https://www.opendesktop.org/p/1302030/)
+
 
 ![](https://preview.redd.it/itvwz6ixw6u21.png?width=1024&auto=webp&s=98f791abb35c04b5b67945b8ef0178e879cd4b83)
 
