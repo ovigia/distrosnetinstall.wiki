@@ -15,6 +15,8 @@
 
 ### palettes e cores
 - [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/)
+- [Color Palette FX - Create Color Palettes from Images](http://www.palettefx.com/)
+- [Paletton - The Color Scheme Designer](http://www.paletton.com/#uid=1000u0kllllaFw0g0qFqFg0w0aF)
 - [Solarized](https://ethanschoonover.com/solarized/)
 - [base16](https://chriskempson.com/projects/base16/)
 - [morhetz/gruvbox: Retro groove color scheme for Vim](https://github.com/morhetz/gruvbox)
@@ -22,6 +24,17 @@
 - [16 Best VIM color-schemes as of 2019 - Slant](https://www.slant.co/topics/480/~best-vim-color-schemes)
 - [46 Best color themes for text editors as of 2019 - Slant](https://www.slant.co/topics/358/~best-color-themes-for-text-editors)
 - [The Best Linux Terminal Color Schemes For 2019 - LinuxConfig.org](https://linuxconfig.org/the-best-linux-terminal-color-schemes-for-2019)
+- [z3bra.org - monochromatic blog](http://blog.z3bra.org/2014/04/meeting-at-the-bar.html)
+- [Introduction to the world of ricing](https://zoug.top/2016/12/26/introduction-to-ricing/#Xresources)
+- [#rice - list o' resources](https://rizonrice.github.io/resources)
+- [Polybar: A Better WM Panel for your Linux system - LinuxConfig.org](https://linuxconfig.org/polybar-a-better-wm-panel-for-your-linux-system)
+- [Category:Eye candy - ArchWiki](https://wiki.archlinux.org/index.php/Category:Eye_candy)
+- [deviantfero/wpgtk: a colorscheme, wallpaper and template manager for *nix](https://github.com/deviantfero/wpgtk)
+- [dylanaraps/pywal: 🎨 Generate and change color-schemes on the fly.](https://github.com/dylanaraps/pywal)
+- [reddit: the front page of the internet](https://www.reddit.com/r/unixporn/wiki/index?utm_source=reddit&utm_medium=usertext&utm_name=unixporn&utm_content=t1_ehml0s9)
+- [How to install rofi on Gentoo and create shortcut for it on bspwm](https://terroo.github.io/2018/09/14/how-to-install-rofi-in-gentoo-and-create-shortcut-for-it-in-bspwm.html)
+
+
 
 ### Icons
 - [10 Of The Best Linux Icon Themes Compared](https://www.devpy.me/10-of-the-best-linux-icon-themes-compared/)
