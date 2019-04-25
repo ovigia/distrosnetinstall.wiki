@@ -6,17 +6,18 @@
 ### sites
 - [unixporn](https://unixporn.github.io/)
 - [r/unixporn - the home for *NIX customization!](https://old.reddit.com/r/unixporn/)
+- [#bspwm | Explore bspwm on DeviantArt](https://www.deviantart.com/tag/bspwm)
 - [472 best Dwm images on Pholder | Unixporn, Doctorwho and Gun Porn](https://pholder.com/dwm)
 
 ### palettes e cores
 - [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/)
 - [Solarized](https://ethanschoonover.com/solarized/)
 - [base16](https://chriskempson.com/projects/base16/)
-- 
-- [Color Themes](http://color-themes.com/?view=index)
 - [morhetz/gruvbox: Retro groove color scheme for Vim](https://github.com/morhetz/gruvbox)
+- [Color Themes](http://color-themes.com/?view=index)
 - [16 Best VIM color-schemes as of 2019 - Slant](https://www.slant.co/topics/480/~best-vim-color-schemes)
 - [46 Best color themes for text editors as of 2019 - Slant](https://www.slant.co/topics/358/~best-color-themes-for-text-editors)
+- [The Best Linux Terminal Color Schemes For 2019 - LinuxConfig.org](https://linuxconfig.org/the-best-linux-terminal-color-schemes-for-2019)
 
 ### Icons
 - [10 Of The Best Linux Icon Themes Compared](https://www.devpy.me/10-of-the-best-linux-icon-themes-compared/)
