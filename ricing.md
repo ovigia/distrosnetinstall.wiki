@@ -27,6 +27,7 @@
 - [With Sufficient Thrust, Pigs Fly Just Fine — Zenburn](https://kippura.org/zenburnpage/)
 - [twerth/ir_black: The original IR_Black color scheme for vim](https://github.com/twerth/ir_black)
 - [morhetz/gruvbox: Retro groove color scheme for Vim](https://github.com/morhetz/gruvbox)
+- [Sonho theme | Protesilaos Stavrou](https://protesilaos.com/sonho/)
 - [Color Themes](http://color-themes.com/?view=index)
 - [**How to Stop Eye Strain**: Tips, Tricks, and Apps | WIRED](https://www.wired.com/2013/09/flux-eyestrain/)
 - [Let's talk about colorschemes : vim](https://www.reddit.com/r/vim/comments/8r1fdm/lets_talk_about_colorschemes/)
