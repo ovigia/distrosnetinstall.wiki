@@ -16,6 +16,7 @@
 - [GitHub does dotfiles - dotfiles.github.io](https://dotfiles.github.io/)
 - [DotFiles - Greg's Wiki](https://mywiki.wooledge.org/DotFiles)
 - [Dotfiles · hacker tools](https://hacker-tools.github.io/dotfiles/)
+- [code.xero.nu](https://code.xero.nu/dotfiles)
 
 ### palettes e cores
 - [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/)
