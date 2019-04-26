@@ -23,6 +23,7 @@
 - [Nord](https://www.nordtheme.com/)
 - [base16](https://chriskempson.com/projects/base16/)
 - [Dracula — A dark theme for Vim and 50+ apps](https://draculatheme.com/vim/)
+- [whatyouhide/vim-gotham: Code never sleeps in Gotham City.](https://github.com/whatyouhide/vim-gotham)
 - [With Sufficient Thrust, Pigs Fly Just Fine — Zenburn](https://kippura.org/zenburnpage/)
 - [twerth/ir_black: The original IR_Black color scheme for vim](https://github.com/twerth/ir_black)
 - [morhetz/gruvbox: Retro groove color scheme for Vim](https://github.com/morhetz/gruvbox)
@@ -79,6 +80,6 @@
 - [fcpg/vim-farout: Dark retro base16 theme for gvim and 24-bit color terminals](https://github.com/fcpg/vim-farout)
 - [lifepillar/vim-gruvbox8: A simplified and optimized Gruvbox colorscheme for Vim](https://github.com/lifepillar/vim-gruvbox8)
 - [lifepillar/vim-solarized8: Optimized Solarized colorschemes. Best served with true-color terminals!](https://github.com/lifepillar/vim-solarized8)
-- 
-
+- [trevordmiller/nova-vim: Nova color scheme plugin for Vim](https://github.com/trevordmiller/nova-vim)
+- [nightsense/**carbonized**: vim theme inspired by the Carbon keycap set](https://github.com/nightsense/carbonized)
 
