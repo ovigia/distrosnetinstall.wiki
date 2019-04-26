@@ -21,8 +21,9 @@
 - [sindresorhus/awesome: 😎 **Awesome lists** about all kinds of interesting topics](https://github.com/sindresorhus/awesome)
 - [webpro/awesome-dotfiles: **A curated list of dotfiles resources**.](https://github.com/webpro/awesome-dotfiles)
 - [alebcay/**awesome-shell**: A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php.](https://github.com/alebcay/awesome-shell)
-
-
+- [z3bra.org - monochromatic blog](https://blog.z3bra.org/2013/10/home-sweet-home.html)
+- [z3bra.org - monochromatic blog](https://blog.z3bra.org/2014/04/pop-it-up.html)
+- [z3bra.org - monochromatic blog](https://blog.z3bra.org/2015/06/vomiting-colors.html)
 
 
 
