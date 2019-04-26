@@ -19,11 +19,13 @@
 - [Paletton - The Color Scheme Designer](http://www.paletton.com/#uid=1000u0kllllaFw0g0qFqFg0w0aF)
 - [Solarized](https://ethanschoonover.com/solarized/)
 - [Solarized - Precision colors for machines and people](https://github.com/solarized)
+- [Nord](https://www.nordtheme.com/)
 - [base16](https://chriskempson.com/projects/base16/)
 - [With Sufficient Thrust, Pigs Fly Just Fine — Zenburn](https://kippura.org/zenburnpage/)
 - [twerth/ir_black: The original IR_Black color scheme for vim](https://github.com/twerth/ir_black)
 - [morhetz/gruvbox: Retro groove color scheme for Vim](https://github.com/morhetz/gruvbox)
 - [Color Themes](http://color-themes.com/?view=index)
+- [**How to Stop Eye Strain**: Tips, Tricks, and Apps | WIRED](https://www.wired.com/2013/09/flux-eyestrain/)
 - [Let's talk about colorschemes : vim](https://www.reddit.com/r/vim/comments/8r1fdm/lets_talk_about_colorschemes/)
 - [16 Best VIM color-schemes as of 2019 - Slant](https://www.slant.co/topics/480/~best-vim-color-schemes)
 - [46 Best color themes for text editors as of 2019 - Slant](https://www.slant.co/topics/358/~best-color-themes-for-text-editors)
@@ -68,6 +70,7 @@
 - [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/#AAAA09PTGRknKC9eK0WTNEJ2TjpPYTcva0hMdEU3kFdJlEMcn1gqo4aH4XUP6q8l-o4I_KgG)
 - [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/#OzIo0MjGOzIoy2B3vrVb9LyHirO1qJu5e72k0MjGfnBay2B3vrVb9LyHirO1qJu5e72k9e7r)
 - [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/#ACs2k6GhACs23DIvhZkAtYkAJovSbHHEKqGYk6GhZXuD3DIvhZkAtYkAJovSbHHEKqGY_fbj)
+- [fcpg/vim-farout: Dark retro base16 theme for gvim and 24-bit color terminals](https://github.com/fcpg/vim-farout)
 - 
 
 
