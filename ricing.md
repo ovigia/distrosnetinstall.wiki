@@ -64,6 +64,10 @@
 - [ryanoasis/nerd-fonts: Iconic font aggregator, collection, and patcher. 40+ patched fonts, over 3,600 glyph/icons, includes popular collections such as Font Awesome & fonts such as Hack](https://github.com/ryanoasis/nerd-fonts)
 
 
+
+### tools
+- [lifepillar/vim-colortemplate: The Toolkit for Vim Colorscheme Designers!](https://github.com/lifepillar/vim-colortemplate)
+
 ### github exemplos
 - [bennyguitar/Colours: A beautiful set of predefined colors and a set of color methods to make your iOS/OSX development life easier.](https://github.com/bennyguitar/Colours)
 - [whatyouhide/vim-gotham: Code never sleeps in Gotham City.](https://github.com/whatyouhide/vim-gotham)
@@ -73,6 +77,8 @@
 - [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/#OzIo0MjGOzIoy2B3vrVb9LyHirO1qJu5e72k0MjGfnBay2B3vrVb9LyHirO1qJu5e72k9e7r)
 - [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/#ACs2k6GhACs23DIvhZkAtYkAJovSbHHEKqGYk6GhZXuD3DIvhZkAtYkAJovSbHHEKqGY_fbj)
 - [fcpg/vim-farout: Dark retro base16 theme for gvim and 24-bit color terminals](https://github.com/fcpg/vim-farout)
+- [lifepillar/vim-gruvbox8: A simplified and optimized Gruvbox colorscheme for Vim](https://github.com/lifepillar/vim-gruvbox8)
+- [lifepillar/vim-solarized8: Optimized Solarized colorschemes. Best served with true-color terminals!](https://github.com/lifepillar/vim-solarized8)
 - 
 
 
