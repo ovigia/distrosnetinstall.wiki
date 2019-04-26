@@ -20,6 +20,11 @@
 - [**mathiasbynens/dotfiles**: .files, including ~/.macos — sensible hacker defaults for macOS](https://github.com/mathiasbynens/dotfiles)
 - [sindresorhus/awesome: 😎 **Awesome lists** about all kinds of interesting topics](https://github.com/sindresorhus/awesome)
 - [webpro/awesome-dotfiles: **A curated list of dotfiles resources**.](https://github.com/webpro/awesome-dotfiles)
+- [alebcay/**awesome-shell**: A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php.](https://github.com/alebcay/awesome-shell)
+
+
+
+
 
 ### palettes e cores
 - [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/)
