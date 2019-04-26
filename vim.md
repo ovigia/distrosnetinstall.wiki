@@ -38,7 +38,7 @@
 * [My vi/vim cheatsheet](http://www.worldtimzone.com/res/vi.html)
 * [Vim Text Objects: The Definitive Guide](https://blog.carbonfive.com/2011/10/17/vim-text-objects-the-definitive-guide/)
 * [Newest - Vim Colors](http://vimcolors.com/)
-
+* [Vim: Tabs and Buffers | Terminally Incoherent](http://www.terminally-incoherent.com/blog/2013/05/01/vim-tabs-and-buffers/)
 
 
 
