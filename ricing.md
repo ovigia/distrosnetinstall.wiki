@@ -12,6 +12,10 @@
 - [r/unixporn - the home for *NIX customization!](https://old.reddit.com/r/unixporn/)
 - [#bspwm | Explore bspwm on DeviantArt](https://www.deviantart.com/tag/bspwm)
 - [472 best Dwm images on Pholder | Unixporn, Doctorwho and Gun Porn](https://pholder.com/dwm)
+- [dotfiles: share the dots](https://old.reddit.com/r/dotfiles/)
+- [GitHub does dotfiles - dotfiles.github.io](https://dotfiles.github.io/)
+- [DotFiles - Greg's Wiki](https://mywiki.wooledge.org/DotFiles)
+- [Dotfiles · hacker tools](https://hacker-tools.github.io/dotfiles/)
 
 ### palettes e cores
 - [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/)
