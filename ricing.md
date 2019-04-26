@@ -104,6 +104,11 @@
 - [nightsense/**carbonized**: vim theme inspired by the Carbon keycap set](https://github.com/nightsense/carbonized)
 
 
+### bars
+- [jaagr/polybar: A fast and easy-to-use status bar](https://github.com/jaagr/polybar)
+- [adi1090x/polybar-themes: A collection of polybar themes/configs with different styles, colors and variants](https://github.com/adi1090x/polybar-themes)
+- [robm/dzen: Dzen is a general purpose messaging, notification and menuing program for X11.](https://github.com/robm/dzen)
+
 
 
 ![](https://i.imgur.com/bZegioR.gif)
