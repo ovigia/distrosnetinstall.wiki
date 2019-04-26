@@ -103,3 +103,8 @@
 - [trevordmiller/nova-vim: Nova color scheme plugin for Vim](https://github.com/trevordmiller/nova-vim)
 - [nightsense/**carbonized**: vim theme inspired by the Carbon keycap set](https://github.com/nightsense/carbonized)
 
+
+
+
+![](https://i.imgur.com/bZegioR.gif)
+- [z3bra.org - monochromatic blog](https://blog.z3bra.org/2014/04/meeting-at-the-bar.html)
