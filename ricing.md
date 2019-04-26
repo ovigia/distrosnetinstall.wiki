@@ -74,6 +74,11 @@
 ### tools
 - [lifepillar/vim-colortemplate: The Toolkit for Vim Colorscheme Designers!](https://github.com/lifepillar/vim-colortemplate)
 
+
+
+![](https://preview.redd.it/jdvi7r90pkk21.png?width=1024&auto=webp&s=be6c7fe34f634efe1d3945f78638c23af27b408b)
+[[arch][2bwm] nord | https://git.io/nord-scrot : unixart](https://old.reddit.com/r/unixart/comments/ay4rf0/arch2bwm_nord_httpsgitionordscrot/)
+
 ### github exemplos
 - [bennyguitar/Colours: A beautiful set of predefined colors and a set of color methods to make your iOS/OSX development life easier.](https://github.com/bennyguitar/Colours)
 - [whatyouhide/vim-gotham: Code never sleeps in Gotham City.](https://github.com/whatyouhide/vim-gotham)
