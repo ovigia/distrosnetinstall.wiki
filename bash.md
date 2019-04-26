@@ -39,7 +39,8 @@
 
 
 #### dicas
-
+- [My 5 Favorite Linux Shell Tricks for SPEEEEEED (and efficiency) - YouTube](https://www.youtube.com/watch?v=V8EUdia_kOE)
+- 
 
 
 
