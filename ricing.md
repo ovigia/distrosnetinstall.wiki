@@ -113,3 +113,25 @@
 
 ![](https://i.imgur.com/bZegioR.gif)
 - [z3bra.org - monochromatic blog](https://blog.z3bra.org/2014/04/meeting-at-the-bar.html)
+
+#### other
+
+```
+#0E160D
+#B53A0B
+#9D640F
+#6E882F
+#5F9152
+#A39B21
+#CEA212
+#d8d997
+#979769
+#B53A0B
+#9D640F
+#6E882F
+#5F9152
+#A39B21
+#CEA212
+#d8d997
+urxvt*foreground:               #aaaaaa
+```
