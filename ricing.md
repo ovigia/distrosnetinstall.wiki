@@ -29,6 +29,9 @@
 
 ### palettes e cores
 - [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/)
+- [Convert between color formats (HEX, RGB, HSL, HSV, CMYK)](https://html-color-codes.info/convert-color-format/#)
+- [Colors on the Web > Color Tools > Color Wizard](http://www.colorsontheweb.com/Color-Tools/Color-Wizard)
+- [Color Schemes](https://www.w3schools.com/colors/colors_schemes.asp)
 - [Color Palette FX - Create Color Palettes from Images](http://www.palettefx.com/)
 - [Paletton - The Color Scheme Designer](http://www.paletton.com/#uid=1000u0kllllaFw0g0qFqFg0w0aF)
 - [Solarized](https://ethanschoonover.com/solarized/)
