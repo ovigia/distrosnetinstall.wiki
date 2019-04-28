@@ -257,6 +257,11 @@ pode-se depois remover o kernel anterior
 
 `sudo pacman -Rs linux`
 
+>Your screen resolution may be incorrect. Run xrandr and identify your display. Then run _**xrandr --output <source_name> --mode 2560x1440 --rate <refresh_rate>**_ For me it is xrandr --output DP1-8 --mode 2560x1440 --rate 59.95. If you have multiple monitors, check out the documentation. The xrandr setting isn't permanent for now, we'll get to that later.
+
+
+
+
 instalar microcódigo
 
 ```
