@@ -151,6 +151,10 @@ urxvt*foreground:               #aaaaaa
 - [opsxcq/ansible-role-linux-desktop: Ansible role for a Debian desktop](https://github.com/opsxcq/ansible-role-linux-desktop)
 - [A Ricer's Top Picks - tools/softwares & your favorites for each type : archlinux](https://old.reddit.com/r/archlinux/comments/3x66aj/a_ricers_top_picks_toolssoftwares_your_favorites/)
 - [anoopar112/dotfiles: my dotfiles repository](https://github.com/anoopar112/dotfiles)
+- [Aliases for your terminal - Configs, Scripts, Tutorials & Tips - ArchLabs Linux](https://forum.archlabslinux.com/t/aliases-for-your-terminal/263/2)
+
+
+
 
 ### videos
 - [bspwm + polybar + urxvt + rancher + pywal + termpalette + ncmpcpp - YouTube](https://www.youtube.com/watch?v=AZNt6Wa_F7c)
