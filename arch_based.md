@@ -851,3 +851,10 @@ https://github.com/ghacksuserjs/ghacks-user.js/blob/master/user.js
 
 ### emoji
 - [📙 Emojipedia — 😃 Home of Emoji Meanings 💁👌🎍😍](https://emojipedia.org/)
+
+
+### other
+- [Aliases for your terminal - Configs, Scripts, Tutorials & Tips - ArchLabs Linux](https://forum.archlabslinux.com/t/aliases-for-your-terminal/263/2)
+
+
+
