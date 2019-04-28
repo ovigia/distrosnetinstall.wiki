@@ -64,6 +64,7 @@
 - [reddit: the front page of the internet](https://www.reddit.com/r/unixporn/wiki/index?utm_source=reddit&utm_medium=usertext&utm_name=unixporn&utm_content=t1_ehml0s9)
 - [How to install rofi on Gentoo and create shortcut for it on bspwm](https://terroo.github.io/2018/09/14/how-to-install-rofi-in-gentoo-and-create-shortcut-for-it-in-bspwm.html)
 - [Getting solarized colors right with urxvt, st, tmux and vim / Artwork and Screenshots / Arch Linux Forums](https://bbs.archlinux.org/viewtopic.php?id=164108)
+- [sseemayer/**TermPalette**: Terminal ANSI color palette previewer](https://github.com/sseemayer/TermPalette)
 
 
 ### Icons e gtk themes
