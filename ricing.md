@@ -147,4 +147,5 @@ urxvt*foreground:               #aaaaaa
 ```
 
 - [opsxcq/ansible-role-linux-desktop: Ansible role for a Debian desktop](https://github.com/opsxcq/ansible-role-linux-desktop)
+- [A Ricer's Top Picks - tools/softwares & your favorites for each type : archlinux](https://old.reddit.com/r/archlinux/comments/3x66aj/a_ricers_top_picks_toolssoftwares_your_favorites/)
 
