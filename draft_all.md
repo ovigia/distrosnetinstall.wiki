@@ -1720,3 +1720,5 @@ fi
 #multiboot
 - [netboot.xyz :: netboot.xyz](https://netboot.xyz/)
 - [HackMD - Collaborative markdown notes](https://hackmd.io/)
+
+- [intika/Librefox: Librefox: Firefox with privacy enhancements](https://github.com/intika/Librefox#features)
