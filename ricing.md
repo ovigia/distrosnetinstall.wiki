@@ -14,6 +14,7 @@
 - [r/unixporn - the home for *NIX customization!](https://old.reddit.com/r/unixporn/)
 - [#bspwm | Explore bspwm on DeviantArt](https://www.deviantart.com/tag/bspwm)
 - [472 best Dwm images on Pholder | Unixporn, Doctorwho and Gun Porn](https://pholder.com/dwm)
+- [Topic: ricing](https://github.com/topics/ricing)
 - [dotfiles: share the dots](https://old.reddit.com/r/dotfiles/)
 - [GitHub does dotfiles - dotfiles.github.io](https://dotfiles.github.io/)
 - [DotFiles - Greg's Wiki](https://mywiki.wooledge.org/DotFiles)
@@ -113,6 +114,10 @@
 - [jaagr/polybar: A fast and easy-to-use status bar](https://github.com/jaagr/polybar)
 - [adi1090x/polybar-themes: A collection of polybar themes/configs with different styles, colors and variants](https://github.com/adi1090x/polybar-themes)
 - [robm/dzen: Dzen is a general purpose messaging, notification and menuing program for X11.](https://github.com/robm/dzen)
+- [odknt/bspwmbar: A lightweight status bar for bspwm.](https://github.com/odknt/bspwmbar)
+- [LemonBoy/bar: A featherweight, lemon-scented, bar based on xcb](https://github.com/LemonBoy/bar)
+- [jiji606/dwm-status: Simple statusbar script for dwm written in bash](https://github.com/jiji606/dwm-status)
+- 
 
 
 
@@ -140,3 +145,6 @@
 #d8d997
 urxvt*foreground:               #aaaaaa
 ```
+
+- [opsxcq/ansible-role-linux-desktop: Ansible role for a Debian desktop](https://github.com/opsxcq/ansible-role-linux-desktop)
+
