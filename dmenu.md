@@ -18,7 +18,7 @@
 * [dmenu - ArchWiki](https://wiki.archlinux.org/index.php/dmenu)
 * [dmenu | urukrama's weblog](https://urukrama.wordpress.com/category/dmenu/)
 * [DMenu](https://hackage.haskell.org/package/dmenu-0.1.0.1/candidate/docs/DMenu.html)
-
+* [cdown/clipmenu: Clipboard management using dmenu](https://github.com/cdown/clipmenu)
 
 
 
