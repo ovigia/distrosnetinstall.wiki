@@ -17,7 +17,7 @@
 #### links
 * [DaveDavenport/rofi: Rofi: A window switcher, application launcher and dmenu replacement](https://github.com/DaveDavenport/rofi)
 * [Rofi - ArchWiki](https://wiki.archlinux.org/index.php/Rofi)
-
+* [erebe/greenclip: Simple clipboard manager to be integrated with rofi - Static binary available](https://github.com/erebe/greenclip)
 
 
 
