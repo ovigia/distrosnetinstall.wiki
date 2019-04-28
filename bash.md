@@ -33,7 +33,7 @@
 * [Easy Bash Prompt Generator](http://ezprompt.net/)
 * [We all <3 Terminals. - Terminals Are Sexy](https://terminalsare.sexy/)
 * [EnglishFrontPage - Greg's Wiki](https://mywiki.wooledge.org/)
-
+* [Understanding file permissions](https://lyngvaer.no/log/file-permissions)
 
 
 
