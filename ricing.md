@@ -151,3 +151,37 @@ urxvt*foreground:               #aaaaaa
 - [opsxcq/ansible-role-linux-desktop: Ansible role for a Debian desktop](https://github.com/opsxcq/ansible-role-linux-desktop)
 - [A Ricer's Top Picks - tools/softwares & your favorites for each type : archlinux](https://old.reddit.com/r/archlinux/comments/3x66aj/a_ricers_top_picks_toolssoftwares_your_favorites/)
 
+
+### videos
+- [bspwm + polybar + urxvt + rancher + pywal + termpalette + ncmpcpp - YouTube](https://www.youtube.com/watch?v=AZNt6Wa_F7c)
+- [[Bspwm] Some of My Bspwm Workflow - YouTube](https://www.youtube.com/watch?v=2k8JoW44GdY)
+
+```
+WM : Bspwm
+Distro : No matter what distro, You can achieve this ;)
+Panel : Lemonbar (with xdo for clickable workspace indicator) and stalonetray for system tray
+Network Manager Front-End : nm-applet
+Clipboard Manager : Clipit
+Volume Control Front-End : volumeicon
+Terminal : URxvt
+Terminal Colour Scheme : Nord
+Music Player : ncmpcpp, with some slick trick ;D
+Visualizer : CAVA
+Text Editor : vim
+Alternative Text Editor : Geany, sometimes life is too short for exiting vim :D
+File Manager : Ranger, with w3m image previewer
+Alternative File Manager : Thunar
+Screen Recorder : ffmpeg, launched and ended using some simple script. Still can't find lag-less configuration :(
+Program Launcher : rofi
+Clock Screensaver : tty-clock
+Info Fetcher : Neofetch
+GTK Theme : Arc, slightly modified
+Icons : Arc, slightly modified. Moka as fallback
+CLI Shell Intepreter : zsh
+Zsh Plugin : oh-my-zsh
+Compositor : compton
+Notification Daemon : dunst
+Music Daemon : mpd
+Mpd Controller : mpc
+Web Browser : Firefox with my own custom hardcoded startpage
+```
