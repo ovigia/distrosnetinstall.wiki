@@ -89,7 +89,8 @@
 
 ### tools
 - [lifepillar/vim-colortemplate: The Toolkit for Vim Colorscheme Designers!](https://github.com/lifepillar/vim-colortemplate)
-
+- [dylanaraps/pywal: 🎨 Generate and change color-schemes on the fly.](https://github.com/dylanaraps/pywal)
+- [themix-project/oomox: Graphical application for generating different color variations of a Arc, Materia and Oomox themes (GTK2, GTK3 and others), Archdroid, Gnome-Colors, Numix, Papirus, Suru++ icons, and terminal palette.](https://github.com/themix-project/oomox)
 
 
 ![](https://preview.redd.it/jdvi7r90pkk21.png?width=1024&auto=webp&s=be6c7fe34f634efe1d3945f78638c23af27b408b)
@@ -148,4 +149,4 @@ urxvt*foreground:               #aaaaaa
 
 - [opsxcq/ansible-role-linux-desktop: Ansible role for a Debian desktop](https://github.com/opsxcq/ansible-role-linux-desktop)
 - [A Ricer's Top Picks - tools/softwares & your favorites for each type : archlinux](https://old.reddit.com/r/archlinux/comments/3x66aj/a_ricers_top_picks_toolssoftwares_your_favorites/)
-- [dylanaraps/pywal: 🎨 Generate and change color-schemes on the fly.](https://github.com/dylanaraps/pywal)
+
