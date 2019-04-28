@@ -6,6 +6,7 @@
 - [Manjaro - enjoy the simplicity](https://manjaro.org/)
 - [Antergos | Your Linux. Always Fresh. Never Frozen.](https://antergos.com/)
 - [Anarchy Linux – Arch Linux installer](https://www.anarchylinux.org/)
+- [Artix Linux - Home](https://artixlinux.org/)
 
 ## ARCH LINUX INSTALAÇÃO
 
