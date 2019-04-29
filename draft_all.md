@@ -1722,3 +1722,4 @@ fi
 - [HackMD - Collaborative markdown notes](https://hackmd.io/)
 
 - [intika/Librefox: Librefox: Firefox with privacy enhancements](https://github.com/intika/Librefox#features)
+- [bash Cookbook - pdf - Free IT eBooks Download](https://www.allitebooks.com/bash-cookbook/)
