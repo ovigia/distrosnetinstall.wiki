@@ -189,3 +189,7 @@ Music Daemon : mpd
 Mpd Controller : mpc
 Web Browser : Firefox with my own custom hardcoded startpage
 ```
+- [Vim screencast #4: Color - Invidious](https://invidio.us/watch?v=QcOxU1sOOuw)
+
+
+
