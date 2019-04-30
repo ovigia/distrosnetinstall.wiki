@@ -152,7 +152,7 @@ urxvt*foreground:               #aaaaaa
 - [A Ricer's Top Picks - tools/softwares & your favorites for each type : archlinux](https://old.reddit.com/r/archlinux/comments/3x66aj/a_ricers_top_picks_toolssoftwares_your_favorites/)
 - [anoopar112/dotfiles: my dotfiles repository](https://github.com/anoopar112/dotfiles)
 - [Aliases for your terminal - Configs, Scripts, Tutorials & Tips - ArchLabs Linux](https://forum.archlabslinux.com/t/aliases-for-your-terminal/263/2)
-
+- [How to Use The Solarized Color Scheme to Prevent Eyes Strain - Make Tech Easier](https://www.maketecheasier.com/use-solarized-color-scheme-protect-eyes/)
 
 
 
