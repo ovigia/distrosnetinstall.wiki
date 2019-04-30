@@ -39,10 +39,15 @@
 
 
 #### dicas
+- [bash - Colorizing your terminal and shell environment? - Unix & Linux Stack Exchange](https://unix.stackexchange.com/questions/148/colorizing-your-terminal-and-shell-environment)
+
+`man dircolors`
+
 - [My 5 Favorite Linux Shell Tricks for SPEEEEEED (and efficiency) - YouTube](https://www.youtube.com/watch?v=V8EUdia_kOE)
+- [How to Customize Bash Colors and Content in Linux Terminal Prompt](https://www.tecmint.com/customize-bash-colors-terminal-prompt-linux/)
+- [Linux Commando: grep with color output](https://linuxcommando.blogspot.com/2007/10/grep-with-color-output.html)
+
+`export GREP_OPTIONS='--color=always'`
+
 - 
-
-
-
-
 
