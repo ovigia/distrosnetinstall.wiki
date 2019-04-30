@@ -124,6 +124,8 @@ That's it. The most useful commands for working with folds are:
 :read !command
 ```
 
+- [How to set and use a vim color scheme | alvinalexander.com](https://alvinalexander.com/linux/vi-vim-editor-color-scheme-colorscheme)
+- [vim editor: How do I enable and disable vim syntax highlighting? | alvinalexander.com](https://alvinalexander.com/linux/vi-vim-editor-syntax-highlighting)
 
 
 
