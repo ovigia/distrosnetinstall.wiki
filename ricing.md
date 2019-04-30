@@ -110,7 +110,7 @@
 - [lifepillar/vim-solarized8: Optimized Solarized colorschemes. Best served with true-color terminals!](https://github.com/lifepillar/vim-solarized8)
 - [trevordmiller/nova-vim: Nova color scheme plugin for Vim](https://github.com/trevordmiller/nova-vim)
 - [nightsense/**carbonized**: vim theme inspired by the Carbon keycap set](https://github.com/nightsense/carbonized)
-
+- [nkulikov/mc-solarized-skin: My solarized **Midnight Commander** skin (unfinished)](https://github.com/nkulikov/mc-solarized-skin)
 
 ### bars
 - [jaagr/polybar: A fast and easy-to-use status bar](https://github.com/jaagr/polybar)
