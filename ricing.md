@@ -153,7 +153,7 @@ urxvt*foreground:               #aaaaaa
 - [anoopar112/dotfiles: my dotfiles repository](https://github.com/anoopar112/dotfiles)
 - [Aliases for your terminal - Configs, Scripts, Tutorials & Tips - ArchLabs Linux](https://forum.archlabslinux.com/t/aliases-for-your-terminal/263/2)
 - [How to Use The Solarized Color Scheme to Prevent Eyes Strain - Make Tech Easier](https://www.maketecheasier.com/use-solarized-color-scheme-protect-eyes/)
-
+- [Switching from solarized to gruvbox | Jeaye’s Blog](https://blog.jeaye.com/2018/02/01/gruvbox/)
 
 
 ### videos
