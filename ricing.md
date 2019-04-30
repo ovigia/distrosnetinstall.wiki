@@ -191,5 +191,50 @@ Web Browser : Firefox with my own custom hardcoded startpage
 ```
 - [Vim screencast #4: Color - Invidious](https://invidio.us/watch?v=QcOxU1sOOuw)
 
+```
+@namespace url(http://www.w3.org/1999/xhtml);
 
+@-moz-document url-prefix("about:reader") {
+  body.light {
+    color: #657b83; /* base00 */
+    background-color: #fdf6e3; /* base3 */
+  }
+
+  body.dark {
+    color: #839496; /* base0 */
+    background-color: #002b36; /* base03 */
+  }
+  
+  a,
+  a:visited,
+  a:hover,
+  a:active {
+    color: #268bd2; /* blue */
+  }
+
+  *::-moz-selection {
+    background-color: #b58900; /* orange */
+    color: #fdf6e3; /* base3 */
+    text-shadow: none;
+  }
+
+  /* Override some controls and content styles based on color scheme */
+
+  body.light > .container > .header > .domain {
+    border-bottom-color: #657b83 !important; /* base00 */
+  }
+
+  body.dark > .container > .header > .domain {
+    border-bottom-color: #839496 !important; /* base0 */
+  }
+
+  body.light blockquote {
+    -moz-border-start: 2px solid #657b83 !important; /* base00 */
+  }
+
+  body.dark blockquote {
+    -moz-border-start: 2px solid #839496 !important; /* base0 */
+  }
+}
+```
 
