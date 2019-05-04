@@ -120,7 +120,9 @@
 - [awesome-urxvt/readme.md at master · bookercodes/awesome-urxvt](https://github.com/bookercodes/awesome-urxvt/blob/master/readme.md)
 - [ANSI colorschemes scripts (Page 1) / Tips, Tricks & Scripts / CrunchBang Linux Forums](https://crunchbang.org/forums/viewtopic.php?id=13645)
 - [epsi / ansi-color — Bitbucket](https://bitbucket.org/epsi/ansi-color/src/master/)
-
+- [Oh My Bash](https://ohmybash.github.io/)
+- [Tmux and Vim - even better together | Bugsnag Blog](https://www.bugsnag.com/blog/tmux-and-vim)
+- 
 
 ### bars
 - [jaagr/polybar: A fast and easy-to-use status bar](https://github.com/jaagr/polybar)
