@@ -85,7 +85,7 @@
 ### fonts
 - [Top 10 Programming Fonts](http://hivelogic.com/articles/top-10-programming-fonts/)
 - [ryanoasis/nerd-fonts: Iconic font aggregator, collection, and patcher. 40+ patched fonts, over 3,600 glyph/icons, includes popular collections such as Font Awesome & fonts such as Hack](https://github.com/ryanoasis/nerd-fonts)
-
+- [powerline/fonts: Patched fonts for Powerline users.](https://github.com/powerline/fonts)
 
 
 ### tools
