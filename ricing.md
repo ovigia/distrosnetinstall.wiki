@@ -92,6 +92,7 @@
 - [lifepillar/vim-colortemplate: The Toolkit for Vim Colorscheme Designers!](https://github.com/lifepillar/vim-colortemplate)
 - [dylanaraps/pywal: 🎨 Generate and change color-schemes on the fly.](https://github.com/dylanaraps/pywal)
 - [themix-project/oomox: Graphical application for generating different color variations of a Arc, Materia and Oomox themes (GTK2, GTK3 and others), Archdroid, Gnome-Colors, Numix, Papirus, Suru++ icons, and terminal palette.](https://github.com/themix-project/oomox)
+- [myugan/awesome-linux-customization: An awesome list of customization tools for your UN*X/Linux desktop.](https://github.com/myugan/awesome-linux-customization)
 
 
 ![](https://preview.redd.it/jdvi7r90pkk21.png?width=1024&auto=webp&s=be6c7fe34f634efe1d3945f78638c23af27b408b)
