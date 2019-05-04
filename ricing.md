@@ -115,7 +115,11 @@
 - [Bytefluent | Vivify](https://bytefluent.com/vivify/)
 - [riobard/bash-powerline: Powerline-style Bash prompt in pure Bash script. See also https://github.com/riobard/zsh-powerline](https://github.com/riobard/bash-powerline)
 - [FilippoBovo/bash_powerline: Bash Powerline Command Prompt](https://github.com/FilippoBovo/bash_powerline)
-- 
+- [Linux - Terminal Customization](https://epsi-rns.github.io/desktop/2018/08/07/terminal-ricing.html)
+- [DotShare.it](http://dotshare.it/)
+- [awesome-urxvt/readme.md at master · bookercodes/awesome-urxvt](https://github.com/bookercodes/awesome-urxvt/blob/master/readme.md)
+- [ANSI colorschemes scripts (Page 1) / Tips, Tricks & Scripts / CrunchBang Linux Forums](https://crunchbang.org/forums/viewtopic.php?id=13645)
+- [epsi / ansi-color — Bitbucket](https://bitbucket.org/epsi/ansi-color/src/master/)
 
 
 ### bars
