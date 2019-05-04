@@ -65,7 +65,7 @@
 - [How to install rofi on Gentoo and create shortcut for it on bspwm](https://terroo.github.io/2018/09/14/how-to-install-rofi-in-gentoo-and-create-shortcut-for-it-in-bspwm.html)
 - [Getting solarized colors right with urxvt, st, tmux and vim / Artwork and Screenshots / Arch Linux Forums](https://bbs.archlinux.org/viewtopic.php?id=164108)
 - [sseemayer/**TermPalette**: Terminal ANSI color palette previewer](https://github.com/sseemayer/TermPalette)
-
+- [How to Jazz Up Your Bash Terminal — A Step By Step Guide With Pictures](https://medium.freecodecamp.org/jazz-up-your-bash-terminal-a-step-by-step-guide-with-pictures-80267554cb22)
 
 ### Icons e gtk themes
 - [10 Of The Best Linux Icon Themes Compared](https://www.devpy.me/10-of-the-best-linux-icon-themes-compared/)
@@ -112,7 +112,9 @@
 - [nightsense/**carbonized**: vim theme inspired by the Carbon keycap set](https://github.com/nightsense/carbonized)
 - [nkulikov/mc-solarized-skin: My solarized **Midnight Commander** skin (unfinished)](https://github.com/nkulikov/mc-solarized-skin)
 - [Bytefluent | Vivify](https://bytefluent.com/vivify/)
-
+- [riobard/bash-powerline: Powerline-style Bash prompt in pure Bash script. See also https://github.com/riobard/zsh-powerline](https://github.com/riobard/bash-powerline)
+- [FilippoBovo/bash_powerline: Bash Powerline Command Prompt](https://github.com/FilippoBovo/bash_powerline)
+- 
 
 
 ### bars
