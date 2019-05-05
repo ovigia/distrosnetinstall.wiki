@@ -1727,6 +1727,6 @@ fi
 - [Is there a way to force enable Reader View in Firefox on pages where the icon doesn't appear? - Super User](https://superuser.com/questions/1113362/is-there-a-way-to-force-enable-reader-view-in-firefox-on-pages-where-the-icon-do)
 >criar directoria `chrome` no profile do user e colocar o `userContent.css`
 
-
+- [jarun/Buku: Browser-independent bookmark manager](https://github.com/jarun/Buku)
 
 
