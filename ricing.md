@@ -250,3 +250,10 @@ Web Browser : Firefox with my own custom hardcoded startpage
 }
 ```
 
+zathura transparent
+
+```
+set recolor true
+set recolor-lightcolor '#somedarkcolorhex'
+```
+
