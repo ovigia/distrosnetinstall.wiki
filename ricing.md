@@ -131,7 +131,7 @@
 - [odknt/bspwmbar: A lightweight status bar for bspwm.](https://github.com/odknt/bspwmbar)
 - [LemonBoy/bar: A featherweight, lemon-scented, bar based on xcb](https://github.com/LemonBoy/bar)
 - [jiji606/dwm-status: Simple statusbar script for dwm written in bash](https://github.com/jiji606/dwm-status)
-- 
+- [Home · tobi-wan-kenobi/bumblebee-status Wiki · GitHub](https://github.com/tobi-wan-kenobi/bumblebee-status/wiki)
 
 
 
