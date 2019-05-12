@@ -257,3 +257,13 @@ set recolor true
 set recolor-lightcolor '#somedarkcolorhex'
 ```
 
+### BASH
+- [How to make the bash prompt sexy – any desktop | Arcolinux.com](https://arcolinux.com/how-to-make-the-bash-prompt-sexy-any-desktop/)
+- [.bashrc generator: create your .bashrc PS1 with a drag and drop interface](http://bashrcgenerator.com/)
+- [Easy Bash Prompt Generator](https://ezprompt.net/)
+
+
+
+
+
+
