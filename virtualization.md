@@ -45,7 +45,7 @@ sudo apt install **gir1.2-spiceclientgtk-3.0**
 
 
 ### vbox
-- [vbox]()
-
+- [Oracle VM VirtualBox](https://www.virtualbox.org/)
+- [How to increase Virtualbox disk size Ubuntu/Windows/MacOS | H2S Media](https://www.how2shout.com/how-to/increase-virtualbox-disk-size-ubuntu-macos-windows.html)
 
 
