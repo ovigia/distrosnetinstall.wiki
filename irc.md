@@ -1,6 +1,9 @@
 # irc
 
-- Hexchat: https://hexchat.github.io/
+- [Irssi](https://irssi.org/)
+- [WeeChat, the extensible chat client](https://weechat.org/)
+- [Home – HexChat](https://hexchat.github.io/)
+
 
 >Set your nickname
 
