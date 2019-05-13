@@ -5,6 +5,9 @@
 - [Home – HexChat](https://hexchat.github.io/)
 
 
+- [How to use IRC - Fedora Project Wiki](https://fedoraproject.org/wiki/How_to_use_IRC)
+- [Arch IRC channels - ArchWiki](https://wiki.archlinux.org/index.php/Arch_IRC_channels)
+
 >Set your nickname
 
 `/nick dasgeek`
