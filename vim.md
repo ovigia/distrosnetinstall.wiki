@@ -40,7 +40,7 @@
 * [Newest - Vim Colors](http://vimcolors.com/)
 * [Vim: Tabs and Buffers | Terminally Incoherent](http://www.terminally-incoherent.com/blog/2013/05/01/vim-tabs-and-buffers/)
 * [thefrugalcomputerguy || VIM](https://thefrugalcomputerguy.com/linux/seriespg.php?ser=10002)
-
+* [Vimways ~ From .vimrc to .vim](https://vimways.org/2018/from-vimrc-to-vim/)
 
 
 
