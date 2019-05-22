@@ -865,4 +865,12 @@ https://github.com/ghacksuserjs/ghacks-user.js/blob/master/user.js
 - [Aliases for your terminal - Configs, Scripts, Tutorials & Tips - ArchLabs Linux](https://forum.archlabslinux.com/t/aliases-for-your-terminal/263/2)
 - [erebe/greenclip: Simple clipboard manager to be integrated with rofi - Static binary available](https://github.com/erebe/greenclip)
 
+`alias cleanup='sudo pacman -Rns $(pacman -Qtdq)'`
 
+`wipefs -a /dev/sda`
+
+`sgdisk -Z /dev/sda`
+
+>delete pacman cache
+
+`sudo pacman -Scc`
