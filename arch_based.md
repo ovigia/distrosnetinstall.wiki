@@ -14,6 +14,7 @@
 ## ARCH LINUX INSTALAÇÃO
 
 - [585 best Bspwm images on Pholder | Unixporn, Cyberpunk and Unixart](https://pholder.com/bspwm)
+- [Frequent Asked Questions - ArcoLinux -D -B Forum](https://arcolinuxforum.com/viewforum.php?f=79&sid=a9a4bc167229eaca6fee9377b39a94f7)
 - [Arch Linux - Downloads](https://www.archlinux.org/download/)
 - [Installation guide - ArchWiki](https://wiki.archlinux.org/index.php/Installation_guide)
 - [reddit: the front page of the internet](https://www.reddit.com/r/unixporn/wiki/archbasic)
