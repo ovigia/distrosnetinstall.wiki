@@ -9,6 +9,7 @@
 - [Anarchy Linux – Arch Linux installer](https://www.anarchylinux.org/)
 - [Artix Linux - Home](https://artixlinux.org/)
 - [MatMoul/archfi: Arch Linux Fast Installer : tutorial installer](https://github.com/MatMoul/archfi)
+- [arcolinuxd/arco-bspwm: All scripts necessary to have an awesome deskop experience on ArcoLinux or vanilla Arch Linux installation](https://github.com/arcolinuxd/arco-bspwm)
 
 ## ARCH LINUX INSTALAÇÃO
 
