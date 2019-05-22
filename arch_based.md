@@ -1,12 +1,14 @@
 # ARCH BASED DISTROS
 
 - [Arch Linux](https://www.archlinux.org/)
+- [ArcoLinux.info | Linux Made Easy and Beautiful](https://arcolinux.info/)
 - [SwagArch GNU/Linux | A simple and beautiful Everyday Arch Desktop](https://swagarch.gitlab.io/)
 - [Namib GNU/Linux](https://www.namiblinux.org/)
 - [Manjaro - enjoy the simplicity](https://manjaro.org/)
 - [Antergos | Your Linux. Always Fresh. Never Frozen.](https://antergos.com/)
 - [Anarchy Linux – Arch Linux installer](https://www.anarchylinux.org/)
 - [Artix Linux - Home](https://artixlinux.org/)
+- [MatMoul/archfi: Arch Linux Fast Installer : tutorial installer](https://github.com/MatMoul/archfi)
 
 ## ARCH LINUX INSTALAÇÃO
 
