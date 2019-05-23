@@ -37,7 +37,9 @@
 * [GitHub - jlevy/the-art-of-command-line: Master the command line, in one page](https://github.com/jlevy/the-art-of-command-line)
 *[Advanced Bash-Scripting Guide](https://www.tldp.org/LDP/abs/html/)
 * [The Bash Hackers Wiki [Bash Hackers Wiki]](https://wiki.bash-hackers.org/)
-
+* [TLDR pages](https://tldr.sh/)
+* curl cheat.sh/bash
+* 
 
 
 
