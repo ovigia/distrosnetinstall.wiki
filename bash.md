@@ -34,6 +34,9 @@
 * [We all <3 Terminals. - Terminals Are Sexy](https://terminalsare.sexy/)
 * [EnglishFrontPage - Greg's Wiki](https://mywiki.wooledge.org/)
 * [Understanding file permissions](https://lyngvaer.no/log/file-permissions)
+* [GitHub - jlevy/the-art-of-command-line: Master the command line, in one page](https://github.com/jlevy/the-art-of-command-line)
+*[Advanced Bash-Scripting Guide](https://www.tldp.org/LDP/abs/html/)
+* [The Bash Hackers Wiki [Bash Hackers Wiki]](https://wiki.bash-hackers.org/)
 
 
 
