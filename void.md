@@ -4,5 +4,7 @@
 ### Links
 - [Michael Was Here - Very Old Void System Updates](https://michaelwashere.net/post/2017-09-24-upgrading-the-ancient/)
 - [Michael Was Here - Into The Void](https://michaelwashere.net/post/2017-09-18-into-the-void/)
+- [Why Void Linux?](http://www.troubleshooters.com/linux/void/whyvoid.htm)
+- [LukeSmithxyz/LARBS: Luke's Auto-Rice Bootstrapping Scripts: Installation Scripts for My Arch Linux Meta-Distribution](https://github.com/LukeSmithxyz/LARBS)
 - 
 
