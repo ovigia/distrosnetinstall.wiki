@@ -1729,4 +1729,6 @@ fi
 
 - [jarun/Buku: Browser-independent bookmark manager](https://github.com/jarun/Buku)
 
-
+- [The world after systemd](https://the-world-after-systemd.ungleich.ch/)
+- [ungleich blog - Linux distros without systemd](https://ungleich.ch/en-us/cms/blog/2019/05/20/linux-distros-without-systemd/)
+- 
