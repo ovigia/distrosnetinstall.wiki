@@ -6,5 +6,6 @@
 - [Michael Was Here - Into The Void](https://michaelwashere.net/post/2017-09-18-into-the-void/)
 - [Why Void Linux?](http://www.troubleshooters.com/linux/void/whyvoid.htm)
 - [LukeSmithxyz/LARBS: Luke's Auto-Rice Bootstrapping Scripts: Installation Scripts for My Arch Linux Meta-Distribution](https://github.com/LukeSmithxyz/LARBS)
+- [Rosetta stone - Void Linux Wiki](https://wiki.voidlinux.org/Rosetta_stone)
 - 
 
