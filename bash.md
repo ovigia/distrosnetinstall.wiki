@@ -39,6 +39,9 @@
 * [The Bash Hackers Wiki [Bash Hackers Wiki]](https://wiki.bash-hackers.org/)
 * [TLDR pages](https://tldr.sh/)
 * curl cheat.sh/bash
+* [BashGuide - Greg's Wiki](https://mywiki.wooledge.org/BashGuide)
+* [All commands](https://www.commandlinefu.com/commands/browse)
+* [Bash scripting cheatsheet](https://devhints.io/bash)
 * 
 
 
