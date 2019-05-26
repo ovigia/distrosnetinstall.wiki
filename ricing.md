@@ -123,6 +123,9 @@
 - [Oh My Bash](https://ohmybash.github.io/)
 - [Tmux and Vim - even better together | Bugsnag Blog](https://www.bugsnag.com/blog/tmux-and-vim)
 - [myugan/awesome-linux-customization: An awesome list of customization tools for your UN*X/Linux desktop.](https://github.com/myugan/awesome-linux-customization)
+- [GitHub - juacq97/dotfiles-lap: Un respaldo de mis dotfiles más importantes en mi laptop](https://github.com/juacq97/dotfiles-lap)
+
+![](https://github.com/juacq97/dotfiles-lap/raw/master/screenshot.png)
 
 ### bars
 - [jaagr/polybar: A fast and easy-to-use status bar](https://github.com/jaagr/polybar)
