@@ -1,5 +1,6 @@
 # void install
 - [void linux](https://www.voidlinux.eu/)
+- [polkit: Local installation leaves dangling rules file. · Issue #69 · void-linux/void-mklive](https://github.com/void-linux/void-mklive/issues/69)
 
 ### Links
 - [Michael Was Here - Very Old Void System Updates](https://michaelwashere.net/post/2017-09-24-upgrading-the-ancient/)
