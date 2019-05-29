@@ -31,6 +31,7 @@ info que vou descobrindo, enquanto não coloco nas páginas correctas.
 * [dist-upgrade helium to sid (unofficial) / BL & General Linux Discussion / BunsenLabs Linux Forums](https://forums.bunsenlabs.org/viewtopic.php?id=4741)
 * [Stuff that rocks | suckless.org software that sucks less](https://suckless.org/rocks/)
 * [Careful with systemd update](https://forum.siduction.org/index.php?topic=7222.0)
+* [Minimal Debian • Daniel Wayne Armstrong](https://www.circuidipity.com/minimal-debian/)
 
 As mega tools para lidar com as versões **testing** e **unstable** da Debian e derivadas desde que 100% compatíveis, como a [Kali Linux | Penetration Testing and Ethical Hacking Linux Distribution](https://www.kali.org/) ou [Parrot Project - The best choice for security experts, developers and crypto-addicted people.](https://www.parrotsec.org/index.php).
 
