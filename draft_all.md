@@ -1733,4 +1733,8 @@ fi
 
 - [The world after systemd](https://the-world-after-systemd.ungleich.ch/)
 - [ungleich blog - Linux distros without systemd](https://ungleich.ch/en-us/cms/blog/2019/05/20/linux-distros-without-systemd/)
-- 
+
+
+### laptops linux
+- [Buy a Linux Laptop – Mason Bee](https://masonbee.nz/buy-a-linux-laptop/)
+- [A curated list of linux laptop and desktop vendors](https://linuxpreloaded.com/) 
