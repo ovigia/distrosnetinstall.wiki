@@ -8,6 +8,16 @@
 
 
 ### top sites
+- [stratcom ($1720172) · Snippets · GitLab](https://gitlab.com/snippets/1720172)
+- [ovigia (ovigia)](https://github.com/ovigia)
+- [Gmail](https://mail.google.com/mail/u/0/#inbox)
+- [(*) ovigia (@ovigia) | Minds](https://www.minds.com/ovigia)
+- [ovigia (@ovigia) | gab](https://gab.com/ovigia)
+- [ovigia](https://pluspora.com/people/dc6a8ca0c33b0136b8d600505608f9fe)
+- [Notifications - BitChute](https://www.bitchute.com/notifications/)
+- [r/unixporn - the home for *NIX customization!](https://old.reddit.com/r/unixporn/)
+- [Login - MEGA](https://mega.nz/login)
+- [snowfl](https://snowfl.com/)
 
 ### software
 - [software that sucks less | suckless.org software that sucks less](https://suckless.org/rocks/)
