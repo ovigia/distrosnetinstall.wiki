@@ -3,12 +3,17 @@
 
 ## topics
 - [top sites](#top-sites)
+- [software] (#software)
 - [research](#research)
 
 
 ### top sites
 
-
+### software
+- [software that sucks less | suckless.org software that sucks less](https://suckless.org/rocks/)
+- [guides/ALTERNATIVES.md at master · mayfrost/guides](https://github.com/mayfrost/guides/blob/master/ALTERNATIVES.md)
+- [Free Software Directory](https://directory.fsf.org/wiki/Main_Page)
+- [List of recommended GNU/Linux software - InstallGentoo Wiki](https://wiki.installgentoo.com/index.php/List_of_recommended_GNU/Linux_software)
 
 ### research
 - [Architects & Engineers for 9/11 Truth | WTC Twin Towers and Building 7](https://www.ae911truth.org/)
