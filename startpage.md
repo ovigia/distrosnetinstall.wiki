@@ -9,7 +9,7 @@
 
 ### top sites
 - [stratcom ($1720172) · Snippets · GitLab](https://gitlab.com/snippets/1720172)
-- [ovigia (ovigia)](https://github.com/ovigia)
+- [Github |ovigia](https://github.com/ovigia)
 - [Gmail](https://mail.google.com/mail/u/0/#inbox)
 - [(*) ovigia (@ovigia) | Minds](https://www.minds.com/ovigia)
 - [ovigia (@ovigia) | gab](https://gab.com/ovigia)
