@@ -3,7 +3,7 @@
 
 ## topics
 - [top sites](#top-sites)
-- [software] (#software)
+- [software](#software)
 - [research](#research)
 
 
