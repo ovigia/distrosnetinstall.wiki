@@ -1738,3 +1738,12 @@ fi
 ### laptops linux
 - [Buy a Linux Laptop – Mason Bee](https://masonbee.nz/buy-a-linux-laptop/)
 - [A curated list of linux laptop and desktop vendors](https://linuxpreloaded.com/) 
+
+### appimage
+- [Releases · TheAssassin/AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher/releases)
+- [Releases · AppImage/AppImageUpdate](https://github.com/AppImage/AppImageUpdate/releases)
+
+
+
+
+
