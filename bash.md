@@ -16,6 +16,7 @@
 
 #### links
 * [Bash - GNU Project - Free Software Foundation](https://www.gnu.org/software/bash/)
+* [Bash Reference Manual](https://www.gnu.org/software/bash/manual/bash.html#Bash-Startup-Files)
 * [The Bash Hackers Wiki [Bash Hackers Wiki]](https://wiki.bash-hackers.org/)
 * [Bash Guide for Beginners](https://www.tldp.org/LDP/Bash-Beginners-Guide/html/Bash-Beginners-Guide.html)
 * [BASH Programming - Introduction HOW-TO](http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO.html)
