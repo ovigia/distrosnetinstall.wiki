@@ -52,6 +52,7 @@ página dedicada a dicas relativas a cliente de email
 - [Mutt, the Vim Way](https://ryanlue.com/posts/2017-05-21-mutt-the-vim-way)
 - [A Mutt journey: Mutt configuration | Blog blog("Baptiste Wicht");](https://baptiste-wicht.com/posts/2014/07/a-mutt-journey-my-mutt-configuration.html)
 - [Tips for Using Mutt | W. Caleb McDaniel](https://wcm1.web.rice.edu/mutt-tips.html)
+- [The format=flowed FAQ (Joe Clark)](https://joeclark.org/ffaq.html)
 - 
 
 
