@@ -44,7 +44,9 @@
 * [All commands](https://www.commandlinefu.com/commands/browse)
 * [Bash scripting cheatsheet](https://devhints.io/bash)
 * [Bash vs Zsh: A comparison of two command line shells (2018 Update)](https://sunlightmedia.org/bash-vs-zsh/)
-
+* [grml.org - Zsh](https://grml.org/zsh/)
+* [Zsh](https://www.zsh.org/)
+* [Oh My Zsh - a delightful & open source framework for Z-Shell](https://ohmyz.sh/)
 
 
 #### dicas
