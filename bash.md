@@ -43,7 +43,7 @@
 * [BashGuide - Greg's Wiki](https://mywiki.wooledge.org/BashGuide)
 * [All commands](https://www.commandlinefu.com/commands/browse)
 * [Bash scripting cheatsheet](https://devhints.io/bash)
-* 
+* [Bash vs Zsh: A comparison of two command line shells (2018 Update)](https://sunlightmedia.org/bash-vs-zsh/)
 
 
 
