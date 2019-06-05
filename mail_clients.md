@@ -48,7 +48,11 @@ página dedicada a dicas relativas a cliente de email
 >Trash and expunge deletions immediately  
 >Simply mark them for later deletion
 - [Mbox vs Maildir: Mail Storage Formats ‹‹ Linux Mail Server Setup and Howto Guide](https://www.linuxmail.info/mbox-maildir-mail-storage-formats/)
-
+- [Vi-key bindings for mutt · Issue #56 · neomutt/neomutt](https://github.com/neomutt/neomutt/issues/56)
+- [Mutt, the Vim Way](https://ryanlue.com/posts/2017-05-21-mutt-the-vim-way)
+- [A Mutt journey: Mutt configuration | Blog blog("Baptiste Wicht");](https://baptiste-wicht.com/posts/2014/07/a-mutt-journey-my-mutt-configuration.html)
+- [Tips for Using Mutt | W. Caleb McDaniel](https://wcm1.web.rice.edu/mutt-tips.html)
+- 
 
 
 
