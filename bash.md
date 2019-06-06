@@ -46,6 +46,7 @@
 * [Bash vs Zsh: A comparison of two command line shells (2018 Update)](https://sunlightmedia.org/bash-vs-zsh/)
 * [The musings of bluz71](https://bluz71.github.io/2018/03/15/bash-shell-tweaks-tips.html)
 * [mrzool/bash-sensible: An attempt at saner Bash defaults](https://github.com/mrzool/bash-sensible)
+* [Mattia Tezzele | Berlin](https://mrzool.cc/writing/sensible-bash/)
 * [grml.org - Zsh](https://grml.org/zsh/)
 * [Zsh](https://www.zsh.org/)
 * [Oh My Zsh - a delightful & open source framework for Z-Shell](https://ohmyz.sh/)
