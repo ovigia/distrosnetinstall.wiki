@@ -50,6 +50,15 @@
 * [grml.org - Zsh](https://grml.org/zsh/)
 * [Zsh](https://www.zsh.org/)
 * [Oh My Zsh - a delightful & open source framework for Z-Shell](https://ohmyz.sh/)
+* [What is your single most favorite command-line trick using Bash? - Stack Overflow](https://stackoverflow.com/questions/68372/what-is-your-single-most-favorite-command-line-trick-using-bash)
+* [20 Linux Command Tips and Tricks That Will Save You A Lot of Time - It's FOSS](https://itsfoss.com/linux-command-tricks/)
+* [Bash tips for everyday at the command line | Opensource.com](https://opensource.com/article/18/5/bash-tricks)
+* [Bash Shell Tricks - DEV Community 👩‍💻👨‍💻](https://dev.to/bhaskar_vk/bash-shell-tricks)
+* [SimonBaeumer/bash-tricks: Simple bash tricks which will make your life easier.](https://github.com/SimonBaeumer/bash-tricks)
+* [Unknown Bash Tips and Tricks For Linux | Linux.com | The source for Linux information](https://www.linux.com/learn/unknown-bash-tips-and-tricks-linux)
+* [Tutorial: The best tips & tricks for bash, explained - Linux Academy Blog](https://linuxacademy.com/blog/linux/tutorial-the-best-tips-tricks-for-bash-explained/)
+* [Bash Tricks](https://thepracticalsysadmin.com/bash-tricks/)
+* 
 
 
 #### dicas
