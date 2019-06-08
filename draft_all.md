@@ -1743,7 +1743,7 @@ fi
 - [Releases · TheAssassin/AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher/releases)
 - [Releases · AppImage/AppImageUpdate](https://github.com/AppImage/AppImageUpdate/releases)
 
-
+-[crimeflare/cloudflare-tor: A collaboration to deal with The Great Cloudwall (aka Cloudflare) - NotABug.org: Free code hosting](https://notabug.org/crimeflare/cloudflare-tor)
 
 
 
