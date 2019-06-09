@@ -1745,5 +1745,10 @@ fi
 
 -[crimeflare/cloudflare-tor: A collaboration to deal with The Great Cloudwall (aka Cloudflare) - NotABug.org: Free code hosting](https://notabug.org/crimeflare/cloudflare-tor)
 
+- [7 Reasons Why Firefox Is My Favorite Web Browser - YouTube](https://www.youtube.com/watch?v=bGTBH9yr8uw)
 
+with: 
+- [GitHub - intika/Librefox: Librefox: Firefox with privacy enhancements](https://github.com/intika/Librefox)
+- [Web Browsers | privacytools.io](https://www.privacytools.io/browsers/)
+- [GitHub - cowlicks/privacypossum: Privacy Possum makes tracking you less profitable](https://github.com/cowlicks/privacypossum)
 
