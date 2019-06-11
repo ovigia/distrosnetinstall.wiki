@@ -46,6 +46,7 @@ git](http://img.youtube.com/vi/4XpnKHJAok8/0.jpg)](https://www.youtube.com/watch
 19. [6 places to host your git repository | Opensource.com](https://opensource.com/article/18/8/github-alternatives)
 20. [Learn Enough Git to Be Dangerous | Learn Enough to Be Dangerous](https://www.learnenough.com/git-tutorial)
 21. [How to store dotfiles | Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials/dotfiles)
+22. [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 
 
 #### apps
