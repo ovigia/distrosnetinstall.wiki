@@ -66,6 +66,7 @@
 - [Getting solarized colors right with urxvt, st, tmux and vim / Artwork and Screenshots / Arch Linux Forums](https://bbs.archlinux.org/viewtopic.php?id=164108)
 - [sseemayer/**TermPalette**: Terminal ANSI color palette previewer](https://github.com/sseemayer/TermPalette)
 - [How to Jazz Up Your Bash Terminal — A Step By Step Guide With Pictures](https://medium.freecodecamp.org/jazz-up-your-bash-terminal-a-step-by-step-guide-with-pictures-80267554cb22)
+- [GitHub - reorr/warnai: Swiss army theme changer from .Xresources](https://github.com/reorr/warnai)
 
 ### Icons e gtk themes
 - [10 Of The Best Linux Icon Themes Compared](https://www.devpy.me/10-of-the-best-linux-icon-themes-compared/)
