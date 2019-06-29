@@ -1784,3 +1784,28 @@ curl parrot.live
 FUN WITH RICK ASTLEY
 https://github.com/keroserene/rickrollrc
 ```
+
+Monitor HP 27FW (27'' - Full HD - LED IPS)
+Vendido por Worten
+-1+€175,99
+
+MONITOR ASUS VZ279HE-W (27'')
+Vendido por Worten
+-1+€209,99
+
+Monitor ASUS VZ249HE (24'' - Full HD - LED IPS)
+Vendido por Worten
+-1+€142,99
+
+Monitor HP 24FW (24'' - Full HD - LED IPS)
+Vendido por Worten
+-1+€127,99
+
+
+- [Frequently Asked Questions (FAQ) - TFTCentral](https://www.tftcentral.co.uk/faq.htm)
+- [DPI Calculator / PPI Calculator](https://www.sven.de/dpi/)
+- [VZ279HE-W | Monitores | ASUS Portugal](https://www.asus.com/pt/Monitors/VZ279HE-W/specifications/)
+- [Monitor HP 27fw com Áudio Integrado | HP® Portugal](https://www8.hp.com/pt/pt/monitors/product-details/24896270)
+
+
+[VZ279HE-W Garantia | Monitores | ASUS Portugal](https://www.asus.com/pt/Monitors/VZ279HE-W/HelpDesk_Warranty/)
