@@ -1809,3 +1809,13 @@ Vendido por Worten
 
 
 [VZ279HE-W Garantia | Monitores | ASUS Portugal](https://www.asus.com/pt/Monitors/VZ279HE-W/HelpDesk_Warranty/)
+
+Parabéns, a sua compra foi efetuada com sucesso
+Irá receber um e-mail com informações detalhadas e um link para acompanhar o status da sua compra. Receberá igualmente um SMS com a referência multibanco para o pagamento.
+
+Nº de pedido: 31197475
+
+INFORMAÇÕES DE PAGAMENTO
+Entidade: 11589
+Referência: 195044320
+Montante: 209.99€
