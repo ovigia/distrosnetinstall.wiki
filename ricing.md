@@ -27,6 +27,7 @@
 - [z3bra.org - monochromatic blog](https://blog.z3bra.org/2013/10/home-sweet-home.html)
 - [z3bra.org - monochromatic blog](https://blog.z3bra.org/2014/04/pop-it-up.html)
 - [z3bra.org - monochromatic blog](https://blog.z3bra.org/2015/06/vomiting-colors.html)
+- [Mayccoll/Gogh: Color Scheme for Gnome Terminal and Pantheon Terminal](https://github.com/Mayccoll/Gogh)
 
 
 
