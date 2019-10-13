@@ -7,6 +7,7 @@
 - [Manjaro - enjoy the simplicity](https://manjaro.org/)
 - [Testing for bspwm-minimal - Manjaro Linux Forum](https://forum.manjaro.org/t/testing-for-bspwm-minimal/42624)
 - ~~[Antergos | Your Linux. Always Fresh. Never Frozen.](https://antergos.com/)~~
+- [Endeavour OS – An Arch-based distro with a dynamic and friendly community in its core](https://endeavouros.com/)
 - [Anarchy Linux – Arch Linux installer](https://www.anarchylinux.org/)
 - [Artix Linux - Home](https://artixlinux.org/)
 - [ArchBang Live Iso – A live distro based on archlinux™](https://archbang.org/)
