@@ -80,6 +80,7 @@
 - [reddit: the front page of the internet](https://www.reddit.com/r/unixporn/wiki/index?utm_source=reddit&utm_medium=usertext&utm_name=unixporn&utm_content=t1_ehml0s9)
 - [How to install rofi on Gentoo and create shortcut for it on bspwm](https://terroo.github.io/2018/09/14/how-to-install-rofi-in-gentoo-and-create-shortcut-for-it-in-bspwm.html)
 - [ibrahimbutt/direwolf-arch-rice: 🐺🍚 **A guide to replicating my riced Arch** Linux set-up.](https://github.com/ibrahimbutt/direwolf-arch-rice)
+- [Pacman basic commands – Endeavour OS](https://endeavouros.com/docs/pacman/pacman-basic-commands/)
 
 #### Instaladores
 - [helmuthdu/aui: Archlinux Ultimate Install](https://github.com/helmuthdu/aui)
