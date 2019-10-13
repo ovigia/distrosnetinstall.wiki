@@ -6,12 +6,13 @@
 - [Namib GNU/Linux](https://www.namiblinux.org/)
 - [Manjaro - enjoy the simplicity](https://manjaro.org/)
 - [Testing for bspwm-minimal - Manjaro Linux Forum](https://forum.manjaro.org/t/testing-for-bspwm-minimal/42624)
-- [Antergos | Your Linux. Always Fresh. Never Frozen.](https://antergos.com/)
+~~- [Antergos | Your Linux. Always Fresh. Never Frozen.](https://antergos.com/)~~
 - [Anarchy Linux – Arch Linux installer](https://www.anarchylinux.org/)
 - [Artix Linux - Home](https://artixlinux.org/)
 - [ArchBang Live Iso – A live distro based on archlinux™](https://archbang.org/)
 - [MatMoul/archfi: Arch Linux Fast Installer : tutorial installer](https://github.com/MatMoul/archfi)
 - [arcolinuxd/arco-bspwm: All scripts necessary to have an awesome deskop experience on ArcoLinux or vanilla Arch Linux installation](https://github.com/arcolinuxd/arco-bspwm)
+- [spookykidmm / zen_installer · GitLab](https://gitlab.com/spookykidmm/zen_installer)
 
 ## ARCH LINUX INSTALAÇÃO
 
