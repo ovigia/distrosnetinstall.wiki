@@ -5,6 +5,7 @@
 - [SwagArch GNU/Linux | A simple and beautiful Everyday Arch Desktop](https://swagarch.gitlab.io/)
 - [Namib GNU/Linux](https://www.namiblinux.org/)
 - [Manjaro - enjoy the simplicity](https://manjaro.org/)
+- [Testing for bspwm-minimal - Manjaro Linux Forum](https://forum.manjaro.org/t/testing-for-bspwm-minimal/42624)
 - [Antergos | Your Linux. Always Fresh. Never Frozen.](https://antergos.com/)
 - [Anarchy Linux – Arch Linux installer](https://www.anarchylinux.org/)
 - [Artix Linux - Home](https://artixlinux.org/)
