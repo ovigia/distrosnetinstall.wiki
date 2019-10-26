@@ -65,6 +65,7 @@
 - [LukeSmithxyz/mutt-wizard: A system for automatically configuring mutt and offlineIMAP with a simple interface and safe passwords](https://github.com/lukesmithxyz/mutt-wizard)
 - [Wanna lean LaTeX?](https://lukesmith.xyz/latex.html)
 - [arch vs manjaro - Random but important – Pierre Schmitz](https://pierre-schmitz.com/random-but-important/)
+- [ARCH LINUX - Download e Instalação - Pt1 - YouTube](https://www.youtube.com/watch?v=nVewKKlaGQc&feature=youtu.be)
 
 
 - [terminal.sexy - Terminal Color Scheme Designer](https://terminal.sexy/)
