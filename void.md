@@ -9,6 +9,11 @@
 - [LukeSmithxyz/LARBS: Luke's Auto-Rice Bootstrapping Scripts: Installation Scripts for My Arch Linux Meta-Distribution](https://github.com/LukeSmithxyz/LARBS)
 - [Rosetta stone - Void Linux Wiki](https://wiki.voidlinux.org/Rosetta_stone)
 - [Useful links for openbox/tint2/urxvt · GitHub](https://gist.github.com/downthecrop/ca982f8f8d906437b5932d0515e8897d)
+- [Search 'void linux' on DeviantArt - Discover The Largest Online Art Gallery and Community](https://www.deviantart.com/search?q=void%20linux)
+
+### videos
+- [Managing Packages with XBPS and Void Linux - YouTube](https://www.youtube.com/watch?v=MMJVZ48IRkM&feature=youtu.be)
+- 
 
 
 ### tips
