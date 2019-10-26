@@ -16,6 +16,12 @@
 - 
 
 
+### Applications
+- [The Ultimate Collection of Markdown Editors - Curated - codeboje](https://codeboje.de/markdown-editors/)
+- [CuteMarkEd - The open source, cross-platform Markdown editor](https://cloose.github.io/CuteMarkEd/)
+- 
+
+
 ### tips
 
 ```
