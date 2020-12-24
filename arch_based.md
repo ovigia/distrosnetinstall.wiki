@@ -123,6 +123,19 @@ mkswap /dev/sdX2
 swapon /dev/sdX2
 ```
 
+swapfile
+
+```
+dd if=/dev/zero of=swapfile bs=1M count=512
+chmod 600 swapfile
+mkswap swapfile
+swapon swapfile
+
+vim /etc/fstab
+
+/swapfile  none  swap  sw  0  0  
+```
+
 7. montar os filesystems
 
 ```
@@ -147,9 +160,6 @@ no vim
 
 `pacstrap -i /mnt base base-devel linux linux-firmware vim nano bash-completion linux-headers `
 
-pode-se instalar logo mais coisas:
-
-`pacstrap base base-devel vim bash-completion`
 
 10. criar o fstab
 
@@ -219,6 +229,9 @@ no portátil será necessário instalar `wpa_supplicant`
 ```
 pacman -S grub
 grub-install /dev/sda
+
+vim /etc/default/grub
+
 grub-mkconfig -o /boot/grub/grub.cfg
 
 >caso seja necessário por haver outro OS instalado
