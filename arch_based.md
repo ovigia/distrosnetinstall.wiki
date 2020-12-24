@@ -110,10 +110,9 @@
 ## Instalação
 
 1. boot via archlinux.iso
-2. `loadkeys pt-latin9` > teclado português qwerty com ç e @
-  2.1 `setfont /usr/share/kbd/consolefonts/sun...`
-3. ver se temos rede `ping -c 3 sapo.pt`
-4. configurar a data `timedatectl set-ntp true`
+2. `loadkeys pt-latin9` > teclado português qwerty com ç e @ ; `setfont /usr/share/kbd/consolefonts/sun...`
+3. ver se temos rede `ping -c 3 sapo.pt`; `ip addr show`
+4. configurar a data `timedatectl set-ntp true`; `
 5. criar o disco virtual de 10G **sda** com o _cfdisk_ e  escolher _dos_; apenas uma partição / com 9G e 1G de swapp
 6. formatar a partição / e activar a swap
 
@@ -139,10 +138,14 @@ pacman -S reflector
 
 reflector -c "Portugal" -f 12 -l 10 -n 12 --save /etc/pacman.d/mirror.list
 ```
+no vim
+`:%s/Server/#Server/g`
+
+`pacman -Syy`
 
 9. instalação do sistema
 
-`pacstrap -i /mnt base base-devel`
+`pacstrap -i /mnt base base-devel linux linux-firmware vim nano bash-completion linux-headers `
 
 pode-se instalar logo mais coisas:
 
