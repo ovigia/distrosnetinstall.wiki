@@ -896,3 +896,427 @@ https://github.com/ghacksuserjs/ghacks-user.js/blob/master/user.js
 >delete pacman cache
 
 `sudo pacman -Scc`
+
+
+# NOVA INSTALAÇÂO - 2020Dez25
+
+# arch instalação e config
+
+- [arch_based · ovigia/distrosnetinstall Wiki · GitHub](https://github.com/ovigia/distrosnetinstall/wiki/arch_based)
+- [Installation guide - ArchWiki](https://wiki.archlinux.org/index.php/Installation_guide)
+- [General recommendations - ArchWiki](https://wiki.archlinux.org/index.php/General_recommendations)
+- [Openbox - ArchWiki](https://wiki.archlinux.org/index.php/Openbox)
+- [How to Install & Configuring Fluxbox Window Manager on Archlinux](https://www.archlinuxuser.com/2013/05/how-to-install-configuring-fluxbox.html)
+- [Instalando o Arch Linux! – Blog do Gio](https://oblogdogio.com/arch-linux/instalando-o-archlinux/)
+- [Complete Linux Course for Beginners | Part 1 - Installing Linux - YouTube](https://www.youtube.com/watch?v=AyWlY5kFfFk&list=PLBKB9wV3CoLd8nN56AR0P_Tm2zvJ0093H)
+
+
+VirtualBox, VMware and virtual machine users in general:
+------------------------------------------------------------------------------------------------
+Make sure you ENABLE the EFI option for the virtual machine in the settings, otherwise you will receive an error when trying to install the boot loader!
+If you are using QEMU/KVM, you need to load an EFI compatible bios.
+Hyper-V users should install the xf86-video-fbdev package. More information on [Hyper-V - ArchWiki](https://wiki.archlinux.org/index.php/Hyper-V)
+
+# videos
+
+- [Arch Linux Installation (2020) | Full Guide - YouTube](https://www.youtube.com/watch?v=QMBE5Kxb8Bg)
+- [Complete Linux Course for Beginners | Part 1 - Installing Linux - YouTube](https://www.youtube.com/watch?v=AyWlY5kFfFk&list=PLBKB9wV3CoLd8nN56AR0P_Tm2zvJ0093H)
+
+## instalação base
+
+1. após boot do cd de instalação, mudar a consola para o teclado português e mudar a fonte para ficar mais visível
+
+```
+# loadkeys pt-latin9
+
+# setfont /usr/share/kbd/consolefonts/sun12x22.psfu.gz
+``` 
+
+2. testar acesso à rede, caso se use wifi usar o `wifi-menu`
+
+```
+# ping -c 4 sapo.pt
+
+# ip addr show
+
+```
+
+NOTE: In the newest Archlinux ISO ( from July 2020 ), the wifi-menu command has been removed.
+To connect to the WIFI, use the iwctl command instead. Follow these steps:
+
+1.) type the command "iwctl" and press enter ( this will bring you inside the [ iwd ] menu )
+2.) type "device list" and press enter. This will show you the wifi device ( for example wlan0 )
+3.) type "station wlan0 scan" and press enter.
+4.) type "station wlan0 get-networks" and press enter. This will list the available wifi networks.
+5.) type "station wlan0 connect YOUR-NETWORK-NAME" and press enter. This will ask you for your wifi password. Once you enter the password you will be connected to the internet.
+6.) type "exit" to leave the [ iwd ] menu and resume your arch installation.
+
+3. escolher mirrors do pacman
+
+```
+# pacman -S reflector
+
+# reflector -c "Portugal" -f 12 -l 10 -n 12 --save /etc/pacman.d/mirror.list
+```
+
+```
+# vim /etc/pacman.d/mirrorslist
+
+# pacman -Syy
+```
+
+no vim `:%s/Server/#Server/g`
+
+4. configurar disco rigido
+
+criar dirs que se desejem dentro da `/mnt/` 
+
+`/mnt/home`
+
+```
+lsblk
+
+mount /dev/vda1 /mnt
+```
+
+5. instalar base system
+
+```
+# pacstrap -i /mnt base base-devel linux linux-firmware vim nano bash-completion linux-headers
+```
+
+6. criar o fstab
+
+```
+genfstab -U -p /mnt >> /mnt/etc/fstab
+``` 
+
+7. configurar sistema
+
+```
+# arch-chroot /mnt
+```
+
+8. instalar bootloader
+
+```
+pacman -S grub os-prober networkmanager intel-ucode
+
+grub-install /dev/vda
+
+vim /etc/default/grub
+
+grub-mkconfig -o /boot/grub/grub.cfg
+
+```
+
+9. enable networkmanager
+
+```
+systemctl enable NetworkManager
+```
+
+10. mudar passwd de root
+
+`passwd`
+
+11. sair do ambiente chroot
+
+fazer `umount` de todas as partições que foram criadas
+
+`umount /mnt`
+
+12. reboot
+
+13. login como root e instalação de restante software
+
+é necessário configurar novamente o `loadkeys e setfont`
+
+14. configurar rede
+
+```
+networkctl list
+
+nmtui
+
+nmcli connection show
+
+ping -c 4 sapo.pt
+```
+
+15. hostname, timedate, locale, swap file
+
+```
+vim /etc/hostname
+
+vim /etc/hosts
+
+	127.0.0.1	localhost
+	127.0.0.1	flatearth
+
+timedatectl set-timezone Europe/Lisbon
+
+mesmo que
+
+ln -sf /usr/share/zoneinfo/Europe/Lisbon /etc/localtime
+
+timedatectl set-ntp true
+
+timedatectl status
+
+vim /etc/locale.gen
+
+escolher o que se necessita
+
+	en_GB.UTF-8
+	pt_PT.UTF-8
+
+locale-gen
+
+vim /etc/locale.conf
+
+	LANG=pt_PT.UTF-8
+
+locale-gen
+
+```
+
+```
+cd /
+
+touch swapfile
+
+dd if=/dev/zero of=swapfile bs=1M count=1000
+
+chmod 600 swapfile
+
+mkswap swapfile
+
+swapon swapfile
+
+free -m
+
+vim /etc/fstab
+
+	/swapfile	none	swap	sw	0	0
+```
+
+16. reboot
+
+17. mudar os ficheiros do skel
+
+```
+cd /etc/skel
+
+vim .bashrc
+	
+	export EDITOR=vim
+	
+	alias grep='grep --color=auto'
+	alias egrep='egrep --color=auto'
+	alias fgrep='fgrep --color=auto'
+
+	[ ! -e ~/.dircolors ] && eval $(dircolors -p > ~/.dircolors)
+	[ -e /bin/dircolors ] && eval $(dircolors -b ~/.dircolors)
+
+cp -a . ~
+
+ls -la /root
+
+exit
+
+ls -lastr /
+
+grep root /etc/passwd
+```
+
+18. criação de conta de utilizador
+
+```
+useradd --create-home rik
+
+passwd rik
+
+usermod -aG wheel,users,storage,power,lp,adm,optical rik
+
+id rik / groups rik
+
+visudo
+
+	remover o comentário em 
+	%wheel ALL = (ALL) NOPASSWD: ALL
+	
+```
+
+19. instalação do ambiente gráfico
+
+```
+pacman -S xorg xorg-xinit xorg-twm xorg-oclock
+
+pacman -S ttf-linux-libertine ttf-inconsolata ttf-ubuntu-font-family ttf-font-awesome otf-font-awesome
+
+```
+
+19.1 modificar a forma como as fontes são definidas
+
+```
+cd /etc/fonts/conf.d
+
+ls
+ls ../conf.avail/
+
+ln -s /etc/fonts/conf.avail/10-sub-pixel-rgb.conf /etc/fonts/conf.d
+	11-lcdfilter-default.conf
+	70-no-bitmaps.conf
+	
+vim /etc/profile.d/freetype2.sh
+
+	descomentar a linha #export
+```
+
+20. instalar drivers da placa gráfica
+
+```
+lspci 
+
+	**intel**
+	xf86-video-intel libgl mesa vulkan-intel
+	
+	**amd**
+	mesa xf86-video-amdgpu vulkan-radeon
+	
+	**nvidia**
+	nvidia nvidia-settings nvidia-utils mesa
+	
+	**VBox**
+	virtualbox-guest-utils 
+	virtualbox-guest-dkms (LTS kernel older than 5.6)
+	mesa mesa-libgl
+```
+
+21. exemplo para gnome
+
+```
+pacman -S gnome gnome-extra gdm
+
+systemctl enable gdm
+```
+
+22. caso haja erros nos mirrors e downloads falhados
+
+remover o cache
+
+```
+pacman -Scc
+
+pacman -Syy (deve-se fazer sempre antes de instalar software)
+```
+
+23. reboot
+
+24. instalar software com o AUR
+
+```
+vim /etc/pacman.conf
+
+	descomentar o #Color
+
+mkdir AUR
+cd AUR	
+git clone package.git
+
+cd package
+
+makepkg -si
+
+```
+
+dar cores cpu
+
+```
+vim /etc/makepkg.conf
+
+descomentar e substituir o "2" do MAKEFALGS="j$(nproc)"
+```
+
+25. adicionar outros repos
+
+- [Unofficial user repositories - ArchWiki](https://wiki.archlinux.org/index.php/Unofficial_user_repositories)
+
+são adicionados ao `/etc/makepkg.conf`
+
+26. comandos pacman
+
+- [pacman/Rosetta - ArchWiki](https://wiki.archlinux.org/index.php/Pacman/Rosetta)
+
+```
+pacman -Ss - search
+
+pacman -Si - info
+
+pacman -Q - query local
+
+pacman -Q(is) package
+
+pacman -Q|wc -l - número de pacotes instalados
+
+pacman --help
+
+pacman -R package - remove pacote sem dependências
+
+pacman -Rs package - remove tudo, tipo apt purge
+
+pacman -Qtdq - procura pacotes que já não são necessários
+
+pacman -Rs $(pacman -Qtdq) - remove os pacotes acima
+
+pacman -Syu - upgrade
+
+yay -Ps
+
+yay -Yc mesmo que o remove os pacotes desnecessários
+
+```
+
+27. limpar sistema
+
+```
+du -sh /var/cache/pacman
+
+sudo pacman -Scc
+	yay -Scc
+	
+journalctl -b ou -xe
+
+du -sh /var/log/journal/	
+
+sudo journalctl --rotate
+
+sudo journalctl --vacuum-time=1s
+
+sudo vim /etc/systemd/journald.conf
+	SystemMaxUse=500M
+	
+sudo systemctl restart systemd-journald
+sudo systemctl status systemd-journald
+```
+
+28. optimizar os SSD / trim
+
+```
+sudo systemctl enable fstrim.time fstrim.service
+
+sudo systemctl start fstrim.time fstrim.service
+
+sudo systemctl status fstrim.time fstrim.service
+
+```
+
+ou manualmente
+
+```
+sudo fstrim -av
+```
+
+
+
